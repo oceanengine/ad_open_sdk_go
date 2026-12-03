@@ -10,7 +10,7 @@ Oceanengine Open Api
 
 package models
 
-// ProjectCreateV30OptimizeGoalDeepExternalAction
+// ProjectCreateV30OptimizeGoalDeepExternalAction 深度优化目标
 type ProjectCreateV30OptimizeGoalDeepExternalAction string
 
 // List of project_create_v3.0_optimize_goal_deep_external_action
@@ -181,6 +181,7 @@ const (
 	AD_CONVERT_TYPE_WECHAT_WECOM_ADD_ProjectCreateV30OptimizeGoalDeepExternalAction            ProjectCreateV30OptimizeGoalDeepExternalAction = "AD_CONVERT_TYPE_WECHAT_WECOM_ADD"
 	AD_CONVERT_TYPE_XPATH_ProjectCreateV30OptimizeGoalDeepExternalAction                       ProjectCreateV30OptimizeGoalDeepExternalAction = "AD_CONVERT_TYPE_XPATH"
 	AD_CONVERT_TYPE_INSURANCE_PAY_ProjectCreateV30OptimizeGoalDeepExternalAction               ProjectCreateV30OptimizeGoalDeepExternalAction = "AD_CONVERT_TYPE_INSURANCE_PAY"
+	AD_CONVERT_TYPE_LT_ROI_14_D_ProjectCreateV30OptimizeGoalDeepExternalAction                 ProjectCreateV30OptimizeGoalDeepExternalAction = "AD_CONVERT_TYPE_LT_ROI_14D"
 )
 
 // Ptr returns reference to project_create_v3.0_optimize_goal_deep_external_action value

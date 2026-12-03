@@ -61,7 +61,8 @@ type StdProjectListV30ResponseDataListInnerAudience struct {
 	LaunchPrice  []int64                                        `json:"launch_price,omitempty"`
 	LocationType *StdProjectListV30DataListAudienceLocationType `json:"location_type,omitempty"`
 	//
-	Platform []*StdProjectListV30DataListAudiencePlatform `json:"platform,omitempty"`
+	Platform           []*StdProjectListV30DataListAudiencePlatform         `json:"platform,omitempty"`
+	ReactivationSwitch *StdProjectListV30DataListAudienceReactivationSwitch `json:"reactivation_switch,omitempty"`
 	//
 	RegionVersion *string `json:"region_version,omitempty"`
 	//

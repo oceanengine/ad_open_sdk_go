@@ -10,12 +10,12 @@ Oceanengine Open Api
 
 package models
 
-// StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInnerMktApiAuthorOrderCustomizedItem 定制任务一级类目
+// StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInnerMktApiAuthorOrderCustomizedItem 定制任务类目信息
 type StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInnerMktApiAuthorOrderCustomizedItem struct {
-	// 定制任务二级类目
+	// 定制任务一级类目
 	CustomCategory *int64 `json:"custom_category,omitempty"`
-	// 客户自定义二级类目名称
+	// 定制任务二级类目
 	CustomSubCategory *int64 `json:"custom_sub_category,omitempty"`
-	//
+	// 客户自定义二级类目名称
 	CustomUserDefinedSubCategoryName *string `json:"custom_user_defined_sub_category_name,omitempty"`
 }

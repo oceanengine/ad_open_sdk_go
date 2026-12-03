@@ -12,6 +12,6 @@ package models
 
 // LocalInterestCategoryV30ResponseData
 type LocalInterestCategoryV30ResponseData struct {
-	//
+	// 兴趣类目列表
 	Category []*LocalInterestCategoryV30ResponseDataCategoryInner `json:"category,omitempty"`
 }

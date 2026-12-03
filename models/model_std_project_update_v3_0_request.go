@@ -44,6 +44,8 @@ type StdProjectUpdateV30Request struct {
 	//
 	Name *string `json:"name,omitempty"`
 	//
+	ProductQualId *string `json:"product_qual_id,omitempty"`
+	//
 	ProjectId        int64                                       `json:"project_id"`
 	ProjectMaterials *StdProjectUpdateV30RequestProjectMaterials `json:"project_materials,omitempty"`
 	//

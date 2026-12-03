@@ -27,16 +27,24 @@ type ApiOpenApiV30LocalPromotionCostProtectStatusGetGetRequest struct {
 	ApiService     *LocalPromotionCostProtectStatusGetV30ApiService
 	localAccountId *int64
 	promotionIds   *[]int64
+	projectIds     *[]int64
 }
 
+// 本地推投放账户ID
 func (r *ApiOpenApiV30LocalPromotionCostProtectStatusGetGetRequest) LocalAccountId(localAccountId int64) *ApiOpenApiV30LocalPromotionCostProtectStatusGetGetRequest {
 	r.localAccountId = &localAccountId
 	return r
 }
 
-// 单元id列表
+// 单元id列表，与project_ids有且只能传入一组
 func (r *ApiOpenApiV30LocalPromotionCostProtectStatusGetGetRequest) PromotionIds(promotionIds []int64) *ApiOpenApiV30LocalPromotionCostProtectStatusGetGetRequest {
 	r.promotionIds = &promotionIds
+	return r
+}
+
+// OC项目id列表，与promotion_ids有且只能传入一组
+func (r *ApiOpenApiV30LocalPromotionCostProtectStatusGetGetRequest) ProjectIds(projectIds []int64) *ApiOpenApiV30LocalPromotionCostProtectStatusGetGetRequest {
+	r.projectIds = &projectIds
 	return r
 }
 
@@ -99,6 +107,9 @@ func (a *LocalPromotionCostProtectStatusGetV30ApiService) getExecute(r *ApiOpenA
 	parameterAddToHeaderOrQuery(localVarQueryParams, "local_account_id", r.localAccountId)
 	if r.promotionIds != nil {
 		parameterAddToHeaderOrQuery(localVarQueryParams, "promotion_ids", r.promotionIds)
+	}
+	if r.projectIds != nil {
+		parameterAddToHeaderOrQuery(localVarQueryParams, "project_ids", r.projectIds)
 	}
 	// to determine the Content-Type header
 	localVarHTTPContentTypes := []string{}

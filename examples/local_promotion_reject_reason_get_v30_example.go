@@ -24,7 +24,8 @@ import (
 
 type ApiOpenApiV30LocalPromotionRejectReasonGetGetRequestExample struct {
 	LocalAccountId int64   `json:"local_account_id"`
-	PromotionIds   []int64 `json:"promotion_ids"`
+	PromotionIds   []int64 `json:"promotion_ids,omitempty"`
+	ProjectIds     []int64 `json:"project_ids,omitempty"`
 }
 
 // url: https://api.oceanengine.com/open_api/v3.0/local/promotion/reject_reason/get/ Get
@@ -46,7 +47,7 @@ func main() {
 	resp, httpRes, err := apiClient.LocalPromotionRejectReasonGetV30Api().
 		Get(ctx).
 		AccessToken(accessToken).
-		LocalAccountId(request.LocalAccountId).PromotionIds(request.PromotionIds).
+		LocalAccountId(request.LocalAccountId).PromotionIds(request.PromotionIds).ProjectIds(request.ProjectIds).
 		Execute()
 	fmt.Println(ToJsonString(resp))
 	resBytes, _ := io.ReadAll(httpRes.Body)

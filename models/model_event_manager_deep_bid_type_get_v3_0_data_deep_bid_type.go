@@ -24,8 +24,10 @@ const (
 	DEEP_BID_TYPE_RETENTION_DAYS_EventManagerDeepBidTypeGetV30DataDeepBidType EventManagerDeepBidTypeGetV30DataDeepBidType = "DEEP_BID_TYPE_RETENTION_DAYS"
 	FIRST_AND_SEVEN_PAY_ROI_EventManagerDeepBidTypeGetV30DataDeepBidType      EventManagerDeepBidTypeGetV30DataDeepBidType = "FIRST_AND_SEVEN_PAY_ROI"
 	FORM_BID_EventManagerDeepBidTypeGetV30DataDeepBidType                     EventManagerDeepBidTypeGetV30DataDeepBidType = "FORM_BID"
+	FOURTEEN_ROI_EventManagerDeepBidTypeGetV30DataDeepBidType                 EventManagerDeepBidTypeGetV30DataDeepBidType = "FOURTEEN_ROI"
 	IAAP_ROI_24_H_AND_7_D_EventManagerDeepBidTypeGetV30DataDeepBidType        EventManagerDeepBidTypeGetV30DataDeepBidType = "IAAP_ROI_24H_AND_7D"
 	IAAP_SEVEN_ROI_COEFFICIENT_EventManagerDeepBidTypeGetV30DataDeepBidType   EventManagerDeepBidTypeGetV30DataDeepBidType = "IAAP_SEVEN_ROI_COEFFICIENT"
+	INSURANCE_PAY_ROI_EventManagerDeepBidTypeGetV30DataDeepBidType            EventManagerDeepBidTypeGetV30DataDeepBidType = "INSURANCE_PAY_ROI"
 	LOAN_ROI_EventManagerDeepBidTypeGetV30DataDeepBidType                     EventManagerDeepBidTypeGetV30DataDeepBidType = "LOAN_ROI"
 	MIN_SECOND_STAGE_EventManagerDeepBidTypeGetV30DataDeepBidType             EventManagerDeepBidTypeGetV30DataDeepBidType = "MIN_SECOND_STAGE"
 	NET_ORDER_EventManagerDeepBidTypeGetV30DataDeepBidType                    EventManagerDeepBidTypeGetV30DataDeepBidType = "NET_ORDER"
@@ -41,7 +43,6 @@ const (
 	SMARTBID_EventManagerDeepBidTypeGetV30DataDeepBidType                     EventManagerDeepBidTypeGetV30DataDeepBidType = "SMARTBID"
 	SOCIAL_ROI_EventManagerDeepBidTypeGetV30DataDeepBidType                   EventManagerDeepBidTypeGetV30DataDeepBidType = "SOCIAL_ROI"
 	THIRTY_ROI_COEFFICIENT_EventManagerDeepBidTypeGetV30DataDeepBidType       EventManagerDeepBidTypeGetV30DataDeepBidType = "THIRTY_ROI_COEFFICIENT"
-	INSURANCE_PAY_ROI_EventManagerDeepBidTypeGetV30DataDeepBidType            EventManagerDeepBidTypeGetV30DataDeepBidType = "INSURANCE_PAY_ROI"
 )
 
 // Ptr returns reference to event_manager_deep_bid_type_get_v3.0_data_deep_bid_type value

@@ -50,6 +50,8 @@ type StdProjectListV30Filtering struct {
 	ProjectCreateStartTime *string `json:"project_create_start_time,omitempty"`
 	// 项目IDs
 	ProjectIds []int64 `json:"project_ids,omitempty"`
+	// 项目素材来源
+	ProjectMaterialSource []*StdProjectListV30FilteringProjectMaterialSource `json:"project_material_source,omitempty"`
 	// 项目更新结束时间，格式yyyy-mm-dd或者yyyy-mm-dd hh:mm:ss
 	ProjectModifyEndTime *string `json:"project_modify_end_time,omitempty"`
 	// 项目更新开始时间，格式yyyy-mm-dd或者yyyy-mm-dd hh:mm:ss

@@ -49,6 +49,12 @@ type StarOrderGetInfoV2ResponseDataOrderListInnerDemandInfo struct {
 	ProductName *string `json:"product_name,omitempty"`
 	// 项目ID
 	ProjectId *int64 `json:"project_id,omitempty"`
+	// 任务优化指标目标值，与 promotion_indicator_type 对应
+	PromotionIndicatorTargetCnt *int64 `json:"promotion_indicator_target_cnt,omitempty"`
+	// 任务核心指标。枚举值 1 曝光量，2 组件点击量，3 销售量，4 应用下载量，5 应用激活量，6 应用付费数，7 线索留资量，8 店铺进店量（废弃），9 互动量，10 a3人群增长，11 影视付费金额，12 看后搜，13 广告消耗金额，14 进店人数，15 销售额，16 流水金额，17 泛进店
+	PromotionIndicatorType *int32 `json:"promotion_indicator_type,omitempty"`
+	// 任务次要指标。枚举值 1 曝光量，2 组件点击量，3 销售量，4 应用下载量，5 应用激活量，6 应用付费数，7 线索留资量，8 店铺进店量（废弃），9 互动量，10 a3人群增长，11 影视付费金额，12 看后搜，13 广告消耗金额，14 进店人数，15 销售额，16 流水金额，17 泛进店
+	SecondPromotionIndicatorType *int32 `json:"second_promotion_indicator_type,omitempty"`
 	// 星智投预审开关
 	XingzhitouPreAudit *int64 `json:"xingzhitou_pre_audit,omitempty"`
 	// 云图行业ID

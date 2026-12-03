@@ -18,6 +18,8 @@ type StarDemandCreateChallengeV2RequestDemandInfoChallengeRequirement struct {
 	BroadcastDemand *string `json:"broadcast_demand,omitempty"`
 	// 口播次数
 	BroadcastNum *int64 `json:"broadcast_num,omitempty"`
+	// 非空时替代旧要求字段，保留顺序和同名分类
+	ContentRequirements []*StarDemandCreateChallengeV2RequestDemandInfoChallengeRequirementContentRequirementsInner `json:"content_requirements,omitempty"`
 	// 补充要求
 	ExtraDemand *string `json:"extra_demand,omitempty"`
 	// 直播画面

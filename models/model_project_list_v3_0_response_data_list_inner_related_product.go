@@ -15,8 +15,10 @@ type ProjectListV30ResponseDataListInnerRelatedProduct struct {
 	//
 	ProductId *string `json:"product_id,omitempty"`
 	//
-	ProductPlatformId *int64                                              `json:"product_platform_id,omitempty"`
-	ProductSetting    *ProjectListV30DataListRelatedProductProductSetting `json:"product_setting,omitempty"`
+	ProductPlatformId *int64 `json:"product_platform_id,omitempty"`
+	//
+	ProductQualId  *string                                             `json:"product_qual_id,omitempty"`
+	ProductSetting *ProjectListV30DataListRelatedProductProductSetting `json:"product_setting,omitempty"`
 	//
 	Products []*ProjectListV30ResponseDataListInnerRelatedProductProductsInner `json:"products,omitempty"`
 	//

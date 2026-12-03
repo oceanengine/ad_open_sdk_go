@@ -13,5 +13,7 @@ package models
 // ProjectUpdateV30RequestRelatedProduct
 type ProjectUpdateV30RequestRelatedProduct struct {
 	//
+	ProductQualId *string `json:"product_qual_id,omitempty"`
+	//
 	Products []*ProjectUpdateV30RequestRelatedProductProductsInner `json:"products,omitempty"`
 }

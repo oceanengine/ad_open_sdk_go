@@ -18,6 +18,8 @@ type ClueCaUpdateV2Request struct {
 	InstanceId int64 `json:"instance_id"`
 	// 获客助手组件名称
 	Name string `json:"name"`
+	// 优先分配参数
+	UsePriorityOption *bool `json:"use_priority_option,omitempty"`
 	// 客服user_id列表
 	UserIds []string `json:"user_ids"`
 }

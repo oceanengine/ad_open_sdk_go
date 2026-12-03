@@ -10,13 +10,14 @@ Oceanengine Open Api
 
 package models
 
-// EventManagerAssetsCreateV2AppAssetAppType 应用类型，允许值：IOS、Android
+// EventManagerAssetsCreateV2AppAssetAppType 应用类型，允许值：IOS、Android、Harmony
 type EventManagerAssetsCreateV2AppAssetAppType string
 
 // List of event_manager_assets_create_v2_app_asset_app_type
 const (
 	ANDROID_EventManagerAssetsCreateV2AppAssetAppType EventManagerAssetsCreateV2AppAssetAppType = "Android"
 	IOS_EventManagerAssetsCreateV2AppAssetAppType     EventManagerAssetsCreateV2AppAssetAppType = "IOS"
+	HARMONY_EventManagerAssetsCreateV2AppAssetAppType EventManagerAssetsCreateV2AppAssetAppType = "Harmony"
 )
 
 // Ptr returns reference to event_manager_assets_create_v2_app_asset_app_type value

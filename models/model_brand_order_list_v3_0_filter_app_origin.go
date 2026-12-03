@@ -17,6 +17,10 @@ type BrandOrderListV30FilterAppOrigin string
 const (
 	AWEME_BrandOrderListV30FilterAppOrigin          BrandOrderListV30FilterAppOrigin = "AWEME"
 	AWEME_AND_LITE_BrandOrderListV30FilterAppOrigin BrandOrderListV30FilterAppOrigin = "AWEME_AND_LITE"
+	AWEME_JINGXUAN_BrandOrderListV30FilterAppOrigin BrandOrderListV30FilterAppOrigin = "AWEME_JINGXUAN"
+	CROSS_APPS_BrandOrderListV30FilterAppOrigin     BrandOrderListV30FilterAppOrigin = "CrossApps"
+	NOVEL_BrandOrderListV30FilterAppOrigin          BrandOrderListV30FilterAppOrigin = "Novel"
+	SHORT_DRAMA_BrandOrderListV30FilterAppOrigin    BrandOrderListV30FilterAppOrigin = "ShortDrama"
 	TOUTIAO_BrandOrderListV30FilterAppOrigin        BrandOrderListV30FilterAppOrigin = "TOUTIAO"
 	XIGUA_BrandOrderListV30FilterAppOrigin          BrandOrderListV30FilterAppOrigin = "XIGUA"
 )

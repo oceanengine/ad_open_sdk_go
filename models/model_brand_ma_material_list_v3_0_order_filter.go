@@ -29,7 +29,8 @@ type BrandMaMaterialListV30OrderFilter struct {
 	// 预定单ID
 	OrderId *string `json:"order_id,omitempty"`
 	// 预订单名称
-	OrderName *string `json:"order_name,omitempty"`
+	OrderName      *string                                          `json:"order_name,omitempty"`
+	OrderNameMatch *BrandMaMaterialListV30OrderFilterOrderNameMatch `json:"order_name_match,omitempty"`
 	// 预订单投放开始时间
 	OrderStartTime *string `json:"order_start_time,omitempty"`
 	// 预订单状态

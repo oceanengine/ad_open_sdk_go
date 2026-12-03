@@ -18,10 +18,14 @@ type OcProjectMaterialGetV30ResponseDataVideoMaterialListInner struct {
 	//
 	ItemId *int64 `json:"item_id,omitempty"`
 	//
+	MaterialCreateTime *string `json:"material_create_time,omitempty"`
+	//
 	MaterialId *int64 `json:"material_id,omitempty"`
 	//
-	MaterialOptStatus   *string                                                          `json:"material_opt_status,omitempty"`
-	MaterialStatusFrist *OcProjectMaterialGetV30DataVideoMaterialListMaterialStatusFrist `json:"material_status_frist,omitempty"`
+	MaterialOptStatus *string `json:"material_opt_status,omitempty"`
+	//
+	MaterialProperties  []*OcProjectMaterialGetV30DataVideoMaterialListMaterialProperties `json:"material_properties,omitempty"`
+	MaterialStatusFrist *OcProjectMaterialGetV30DataVideoMaterialListMaterialStatusFrist  `json:"material_status_frist,omitempty"`
 	//
 	MaterialStatusSecond []*OcProjectMaterialGetV30DataVideoMaterialListMaterialStatusSecond `json:"material_status_second,omitempty"`
 	//

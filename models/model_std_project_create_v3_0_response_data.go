@@ -14,6 +14,8 @@ package models
 type StdProjectCreateV30ResponseData struct {
 	// 自定义关键词上传失败的关键词list，关键词添加失败不会影响项目创建结果
 	ErrorKeywordsList []*StdProjectCreateV30ResponseDataErrorKeywordsListInner `json:"error_keywords_list,omitempty"`
+	// 部分成功时的逐项失败明细；全部成功或下游整体失败时为空
+	ErrorList []*StdProjectCreateV30ResponseDataErrorListInner `json:"error_list,omitempty"`
 	// 创编消息提示
 	Notice []*StdProjectCreateV30ResponseDataNoticeInner `json:"notice,omitempty"`
 	// 项目ID

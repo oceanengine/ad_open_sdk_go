@@ -18,6 +18,6 @@ type OcProjectToolsAudienceListV30ResponseDataListInnerDistrictAudience struct {
 	// 地域定向设置详情
 	Geolocation  []*OcProjectToolsAudienceListV30ResponseDataListInnerDistrictAudienceGeolocationInner `json:"geolocation,omitempty"`
 	LocationType *OcProjectToolsAudienceListV30DataListDistrictAudienceLocationType                    `json:"location_type,omitempty"`
-	//
+	// 地域版本
 	RegionVersion *string `json:"region_version,omitempty"`
 }

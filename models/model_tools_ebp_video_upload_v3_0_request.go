@@ -15,13 +15,15 @@ type ToolsEbpVideoUploadV30Request struct {
 	//
 	AccountId   int64                              `json:"account_id"`
 	AccountType *ToolsEbpVideoUploadV30AccountType `json:"account_type,omitempty"`
+	// 自定义标签
+	CustomTagNames []string `json:"custom_tag_names,omitempty"`
 	// 素材的文件名，可自定义素材名，不传择默认取文件名，最长255个字符 注：若同一素材已进行上传，重新上传不会改名
 	FileName *string `json:"file_name,omitempty"`
 	// 视频素材是否为AIGC生成
 	IsAigc *bool `json:"is_aigc,omitempty"`
-	//
-	Labels     []string                          `json:"labels,omitempty"`
-	UploadType *ToolsEbpVideoUploadV30UploadType `json:"upload_type,omitempty"`
+	// 系统标签
+	SystemTagNames []*ToolsEbpVideoUploadV30SystemTagNames `json:"system_tag_names,omitempty"`
+	UploadType     *ToolsEbpVideoUploadV30UploadType       `json:"upload_type,omitempty"`
 	// 视频文件 允许格式：mp4、mpeg、3gp、avi（10s超时限制） upload_type为UPLOAD_BY_File必填
 	VideoFile **FormFileInfo `json:"video_file,omitempty"`
 	// 视频的md5值(用于服务端校验) upload_type为UPLOAD_BY_File必填

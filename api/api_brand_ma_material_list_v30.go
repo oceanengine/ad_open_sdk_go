@@ -23,19 +23,20 @@ import (
 type BrandMaMaterialListV30ApiService service
 
 type ApiOpenApiV30BrandMaMaterialListGetRequest struct {
-	ctx             context.Context
-	ApiService      *BrandMaMaterialListV30ApiService
-	advertiserIds   *[]int64
-	materialIds     *[]int64
-	materialStatus  *[]int64
-	startTime       *string
-	endTime         *string
-	page            *BrandMaMaterialListV30Page
-	materialName    *string
-	createStartTime *string
-	createEndTime   *string
-	iesCoreUserId   *string
-	orderFilter     *BrandMaMaterialListV30OrderFilter
+	ctx               context.Context
+	ApiService        *BrandMaMaterialListV30ApiService
+	advertiserIds     *[]int64
+	materialIds       *[]int64
+	materialStatus    *[]int64
+	startTime         *string
+	endTime           *string
+	page              *BrandMaMaterialListV30Page
+	materialName      *string
+	createStartTime   *string
+	createEndTime     *string
+	iesCoreUserId     *string
+	orderFilter       *BrandMaMaterialListV30OrderFilter
+	materialNameMatch *BrandMaMaterialListV30MaterialNameMatch
 }
 
 // 广告主ID
@@ -100,6 +101,12 @@ func (r *ApiOpenApiV30BrandMaMaterialListGetRequest) IesCoreUserId(iesCoreUserId
 
 func (r *ApiOpenApiV30BrandMaMaterialListGetRequest) OrderFilter(orderFilter BrandMaMaterialListV30OrderFilter) *ApiOpenApiV30BrandMaMaterialListGetRequest {
 	r.orderFilter = &orderFilter
+	return r
+}
+
+// 创意名称查询
+func (r *ApiOpenApiV30BrandMaMaterialListGetRequest) MaterialNameMatch(materialNameMatch BrandMaMaterialListV30MaterialNameMatch) *ApiOpenApiV30BrandMaMaterialListGetRequest {
+	r.materialNameMatch = &materialNameMatch
 	return r
 }
 
@@ -189,6 +196,9 @@ func (a *BrandMaMaterialListV30ApiService) getExecute(r *ApiOpenApiV30BrandMaMat
 	}
 	if r.orderFilter != nil {
 		parameterAddToHeaderOrQuery(localVarQueryParams, "order_filter", r.orderFilter)
+	}
+	if r.materialNameMatch != nil {
+		parameterAddToHeaderOrQuery(localVarQueryParams, "material_name_match", r.materialNameMatch)
 	}
 	// to determine the Content-Type header
 	localVarHTTPContentTypes := []string{}

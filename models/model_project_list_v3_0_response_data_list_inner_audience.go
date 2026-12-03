@@ -80,7 +80,8 @@ type ProjectListV30ResponseDataListInnerAudience struct {
 	LaunchPrice  []int64                                     `json:"launch_price,omitempty"`
 	LocationType *ProjectListV30DataListAudienceLocationType `json:"location_type,omitempty"`
 	//
-	Platform []*ProjectListV30DataListAudiencePlatform `json:"platform,omitempty"`
+	Platform           []*ProjectListV30DataListAudiencePlatform         `json:"platform,omitempty"`
+	ReactivationSwitch *ProjectListV30DataListAudienceReactivationSwitch `json:"reactivation_switch,omitempty"`
 	//
 	RegionRecommend *string `json:"region_recommend,omitempty"`
 	//

@@ -12,6 +12,6 @@ package models
 
 // LocalPromotionRejectReasonGetV30ResponseData
 type LocalPromotionRejectReasonGetV30ResponseData struct {
-	//
+	// 广告审核建议列表
 	List []*LocalPromotionRejectReasonGetV30ResponseDataListInner `json:"list,omitempty"`
 }

@@ -10,7 +10,7 @@ Oceanengine Open Api
 
 package models
 
-// OcProjectToolsAudienceListV30DataListDistrictAudienceDistrict
+// OcProjectToolsAudienceListV30DataListDistrictAudienceDistrict 地域定向类型
 type OcProjectToolsAudienceListV30DataListDistrictAudienceDistrict string
 
 // List of oc_project_tools_audience_list_v3.0_data_list_district_audience_district

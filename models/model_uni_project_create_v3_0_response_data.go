@@ -12,6 +12,8 @@ package models
 
 // UniProjectCreateV30ResponseData
 type UniProjectCreateV30ResponseData struct {
+	// 部分成功时的逐项失败明细；全部成功或下游整体失败时为空
+	ErrorList []*UniProjectCreateV30ResponseDataErrorListInner `json:"error_list,omitempty"`
 	//
 	ProjectId *int64 `json:"project_id,omitempty"`
 }

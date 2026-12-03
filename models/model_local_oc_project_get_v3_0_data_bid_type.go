@@ -15,7 +15,10 @@ type LocalOcProjectGetV30DataBidType string
 
 // List of local_oc_project_get_v3.0_data_bid_type
 const (
+	ALL_LocalOcProjectGetV30DataBidType             LocalOcProjectGetV30DataBidType = "ALL"
+	MANUAL_LocalOcProjectGetV30DataBidType          LocalOcProjectGetV30DataBidType = "MANUAL"
 	MAX_CONVERSION_LocalOcProjectGetV30DataBidType  LocalOcProjectGetV30DataBidType = "MAX_CONVERSION"
+	SMART_LocalOcProjectGetV30DataBidType           LocalOcProjectGetV30DataBidType = "SMART"
 	STABILIZE_COSTS_LocalOcProjectGetV30DataBidType LocalOcProjectGetV30DataBidType = "STABILIZE_COSTS"
 )
 

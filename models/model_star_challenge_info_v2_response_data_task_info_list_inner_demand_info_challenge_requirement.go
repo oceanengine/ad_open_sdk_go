@@ -12,6 +12,8 @@ package models
 
 // StarChallengeInfoV2ResponseDataTaskInfoListInnerDemandInfoChallengeRequirement
 type StarChallengeInfoV2ResponseDataTaskInfoListInnerDemandInfoChallengeRequirement struct {
+	// 按原顺序返回每条要求，保留同类要求和各自的硬性状态
+	ContentRequirements []*StarChallengeInfoV2ResponseDataTaskInfoListInnerDemandInfoChallengeRequirementContentRequirementsInner `json:"content_requirements,omitempty"`
 	//
 	OralDemand *string `json:"oral_demand,omitempty"`
 	//

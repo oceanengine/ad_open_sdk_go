@@ -12,15 +12,17 @@ package models
 
 // LocalPromotionCostProtectStatusGetV30ResponseDataCompensateStatusInfoListInner struct for LocalPromotionCostProtectStatusGetV30ResponseDataCompensateStatusInfoListInner
 type LocalPromotionCostProtectStatusGetV30ResponseDataCompensateStatusInfoListInner struct {
-	//
+	// 成本保障金额
 	CompensateAmount *float64 `json:"compensate_amount,omitempty"`
 	// 成本保障结束原因
 	CompensateEndReasons []*LocalPromotionCostProtectStatusGetV30DataCompensateStatusInfoListCompensateEndReasons `json:"compensate_end_reasons,omitempty"`
 	// 成本保障失效原因
 	CompensateInvalidReasons []*LocalPromotionCostProtectStatusGetV30DataCompensateStatusInfoListCompensateInvalidReasons `json:"compensate_invalid_reasons,omitempty"`
 	CompensateStatus         *LocalPromotionCostProtectStatusGetV30DataCompensateStatusInfoListCompensateStatus           `json:"compensate_status,omitempty"`
-	//
+	// 成本保障详情链接
 	CompensateUrl *string `json:"compensate_url,omitempty"`
+	// OC项目id，仅使用project_ids查询时返回
+	ProjectId *int64 `json:"project_id,omitempty"`
 	// 单元id
 	Promotion *int64 `json:"promotion,omitempty"`
 }

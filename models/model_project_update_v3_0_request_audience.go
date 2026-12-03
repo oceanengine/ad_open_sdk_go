@@ -74,8 +74,9 @@ type ProjectUpdateV30RequestAudience struct {
 	LaunchPrice  []int64                               `json:"launch_price,omitempty"`
 	LocationType *ProjectUpdateV30AudienceLocationType `json:"location_type,omitempty"`
 	//
-	Platform        []*ProjectUpdateV30AudiencePlatform      `json:"platform,omitempty"`
-	RegionRecommend *ProjectUpdateV30AudienceRegionRecommend `json:"region_recommend,omitempty"`
+	Platform           []*ProjectUpdateV30AudiencePlatform         `json:"platform,omitempty"`
+	ReactivationSwitch *ProjectUpdateV30AudienceReactivationSwitch `json:"reactivation_switch,omitempty"`
+	RegionRecommend    *ProjectUpdateV30AudienceRegionRecommend    `json:"region_recommend,omitempty"`
 	//
 	RegionVersion *string `json:"region_version,omitempty"`
 	//

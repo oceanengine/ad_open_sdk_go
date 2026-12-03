@@ -33,6 +33,8 @@ type BrandOrderListV30Filter struct {
 	// 预订单状态
 	OrderStatus []*BrandOrderListV30FilterOrderStatus `json:"order_status,omitempty"`
 	ProType     *BrandOrderListV30FilterProType       `json:"pro_type,omitempty"`
+	// 短剧分类名称
+	ShortdramaCategories *string `json:"shortdrama_categories,omitempty"`
 	// 投放起始时间，格式：2024-01-01
 	StartTime *string `json:"start_time,omitempty"`
 }

@@ -35,9 +35,9 @@ type ToolsCommentGetV30ResponseDataCommentListInner struct {
 	LevelType *ToolsCommentGetV30DataCommentListLevelType `json:"level_type,omitempty"`
 	// 点赞数
 	LikeCount *int64 `json:"like_count,omitempty"`
-	//
+	// 素材 ID
 	MaterialId *int64 `json:"material_id,omitempty"`
-	//
+	// 项目 ID
 	ProjectId *int64 `json:"project_id,omitempty"`
 	// 广告id，仅2.0平台适用，仅引流流量返回
 	PromotionId *int64 `json:"promotion_id,omitempty"`

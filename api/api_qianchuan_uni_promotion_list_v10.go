@@ -26,9 +26,9 @@ type ApiOpenApiV10QianchuanUniPromotionListGetRequest struct {
 	ctx                context.Context
 	ApiService         *QianchuanUniPromotionListV10ApiService
 	advertiserId       *int64
+	marketingGoal      *QianchuanUniPromotionListV10MarketingGoal
 	startTime          *string
 	endTime            *string
-	marketingGoal      *QianchuanUniPromotionListV10MarketingGoal
 	filtering          *QianchuanUniPromotionListV10Filtering
 	needCompensateInfo *bool
 	fields             *[]*QianchuanUniPromotionListV10Fields
@@ -45,6 +45,11 @@ func (r *ApiOpenApiV10QianchuanUniPromotionListGetRequest) AdvertiserId(advertis
 	return r
 }
 
+func (r *ApiOpenApiV10QianchuanUniPromotionListGetRequest) MarketingGoal(marketingGoal QianchuanUniPromotionListV10MarketingGoal) *ApiOpenApiV10QianchuanUniPromotionListGetRequest {
+	r.marketingGoal = &marketingGoal
+	return r
+}
+
 func (r *ApiOpenApiV10QianchuanUniPromotionListGetRequest) StartTime(startTime string) *ApiOpenApiV10QianchuanUniPromotionListGetRequest {
 	r.startTime = &startTime
 	return r
@@ -52,11 +57,6 @@ func (r *ApiOpenApiV10QianchuanUniPromotionListGetRequest) StartTime(startTime s
 
 func (r *ApiOpenApiV10QianchuanUniPromotionListGetRequest) EndTime(endTime string) *ApiOpenApiV10QianchuanUniPromotionListGetRequest {
 	r.endTime = &endTime
-	return r
-}
-
-func (r *ApiOpenApiV10QianchuanUniPromotionListGetRequest) MarketingGoal(marketingGoal QianchuanUniPromotionListV10MarketingGoal) *ApiOpenApiV10QianchuanUniPromotionListGetRequest {
-	r.marketingGoal = &marketingGoal
 	return r
 }
 
@@ -163,19 +163,17 @@ func (a *QianchuanUniPromotionListV10ApiService) getExecute(r *ApiOpenApiV10Qian
 	if r.advertiserId == nil {
 		return localVarReturnValue, nil, ReportError("advertiserId is required and must be specified")
 	}
-	if r.startTime == nil {
-		return localVarReturnValue, nil, ReportError("startTime is required and must be specified")
-	}
-	if r.endTime == nil {
-		return localVarReturnValue, nil, ReportError("endTime is required and must be specified")
-	}
 	if r.marketingGoal == nil {
 		return localVarReturnValue, nil, ReportError("marketingGoal is required and must be specified")
 	}
 
 	parameterAddToHeaderOrQuery(localVarQueryParams, "advertiser_id", r.advertiserId)
-	parameterAddToHeaderOrQuery(localVarQueryParams, "start_time", r.startTime)
-	parameterAddToHeaderOrQuery(localVarQueryParams, "end_time", r.endTime)
+	if r.startTime != nil {
+		parameterAddToHeaderOrQuery(localVarQueryParams, "start_time", r.startTime)
+	}
+	if r.endTime != nil {
+		parameterAddToHeaderOrQuery(localVarQueryParams, "end_time", r.endTime)
+	}
 	parameterAddToHeaderOrQuery(localVarQueryParams, "marketing_goal", r.marketingGoal)
 	if r.filtering != nil {
 		parameterAddToHeaderOrQuery(localVarQueryParams, "filtering", r.filtering)

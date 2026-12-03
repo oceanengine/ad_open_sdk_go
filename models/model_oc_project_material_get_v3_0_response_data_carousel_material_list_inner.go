@@ -17,7 +17,9 @@ type OcProjectMaterialGetV30ResponseDataCarouselMaterialListInner struct {
 	// 图文作品描述
 	Description *string `json:"description,omitempty"`
 	//
-	ItemId              *int64                                                              `json:"item_id,omitempty"`
+	ItemId *int64 `json:"item_id,omitempty"`
+	//
+	MaterialCreateTime  *string                                                             `json:"material_create_time,omitempty"`
 	MaterialStatusFrist *OcProjectMaterialGetV30DataCarouselMaterialListMaterialStatusFrist `json:"material_status_frist,omitempty"`
 	//
 	MaterialStatusSecond []*OcProjectMaterialGetV30DataCarouselMaterialListMaterialStatusSecond `json:"material_status_second,omitempty"`

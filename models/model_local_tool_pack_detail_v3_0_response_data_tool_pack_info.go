@@ -15,8 +15,6 @@ type LocalToolPackDetailV30ResponseDataToolPackInfo struct {
 	//
 	Enable *bool `json:"enable,omitempty"`
 	//
-	EnableIntelligentSelection *bool `json:"enable_intelligent_selection,omitempty"`
-	//
 	ToolPackId *int64 `json:"tool_pack_id,omitempty"`
 	//
 	ToolPackName *string `json:"tool_pack_name,omitempty"`

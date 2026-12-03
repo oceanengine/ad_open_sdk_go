@@ -23,15 +23,16 @@ import (
 )
 
 type ApiOpenApiV30ToolsEbpVideoUploadPostRequestExample struct {
-	AccountId      int64                             `json:"account_id"`
-	AccountType    ToolsEbpVideoUploadV30AccountType `json:"account_type,omitempty"`
-	FileName       string                            `json:"file_name,omitempty"`
-	IsAigc         bool                              `json:"is_aigc,omitempty"`
-	Labels         []string                          `json:"labels,omitempty"`
-	UploadType     ToolsEbpVideoUploadV30UploadType  `json:"upload_type,omitempty"`
-	VideoFile      *FormFileInfo                     `json:"video_file,omitempty"`
-	VideoSignature string                            `json:"video_signature,omitempty"`
-	VideoUrl       string                            `json:"video_url,omitempty"`
+	AccountId      int64                                   `json:"account_id"`
+	AccountType    ToolsEbpVideoUploadV30AccountType       `json:"account_type,omitempty"`
+	CustomTagNames []string                                `json:"custom_tag_names,omitempty"`
+	FileName       string                                  `json:"file_name,omitempty"`
+	IsAigc         bool                                    `json:"is_aigc,omitempty"`
+	SystemTagNames []*ToolsEbpVideoUploadV30SystemTagNames `json:"system_tag_names,omitempty"`
+	UploadType     ToolsEbpVideoUploadV30UploadType        `json:"upload_type,omitempty"`
+	VideoFile      *FormFileInfo                           `json:"video_file,omitempty"`
+	VideoSignature string                                  `json:"video_signature,omitempty"`
+	VideoUrl       string                                  `json:"video_url,omitempty"`
 }
 
 // url: https://api.oceanengine.com/open_api/v3.0/tools/ebp/video/upload/ Post
@@ -53,7 +54,7 @@ func main() {
 	resp, httpRes, err := apiClient.ToolsEbpVideoUploadV30Api().
 		Post(ctx).
 		AccessToken(accessToken).
-		AccountId(request.AccountId).AccountType(request.AccountType).FileName(request.FileName).IsAigc(request.IsAigc).Labels(request.Labels).UploadType(request.UploadType).VideoFile(request.VideoFile).VideoSignature(request.VideoSignature).VideoUrl(request.VideoUrl).
+		AccountId(request.AccountId).AccountType(request.AccountType).CustomTagNames(request.CustomTagNames).FileName(request.FileName).IsAigc(request.IsAigc).SystemTagNames(request.SystemTagNames).UploadType(request.UploadType).VideoFile(request.VideoFile).VideoSignature(request.VideoSignature).VideoUrl(request.VideoUrl).
 		Execute()
 	fmt.Println(ToJsonString(resp))
 	resBytes, _ := io.ReadAll(httpRes.Body)

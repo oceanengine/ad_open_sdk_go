@@ -19,19 +19,19 @@ type LocalOcProjectGetV30ResponseData struct {
 	// 用于投放的抖音号id
 	AwemeId *int64 `json:"aweme_id,omitempty"`
 	// 出价
-	Bid     *int64                           `json:"bid,omitempty"`
+	Bid     *string                          `json:"bid,omitempty"`
 	BidType *LocalOcProjectGetV30DataBidType `json:"bid_type,omitempty"`
 	// 项目预算
-	Budget     *int64                              `json:"budget,omitempty"`
+	Budget     *string                             `json:"budget,omitempty"`
 	BudgetMode *LocalOcProjectGetV30DataBudgetMode `json:"budget_mode,omitempty"`
 	// 私信接待抖音号
 	ConsultAwemeUid *int64 `json:"consult_aweme_uid,omitempty"`
 	// 每日投放时长
-	DailyDeliverySeconds *int32                                   `json:"daily_delivery_seconds,omitempty"`
+	DailyDeliverySeconds *int64                                   `json:"daily_delivery_seconds,omitempty"`
 	DeliveryGoal         *LocalOcProjectGetV30DataDeliveryGoal    `json:"delivery_goal,omitempty"`
 	DeliveryPoiMode      *LocalOcProjectGetV30DataDeliveryPoiMode `json:"delivery_poi_mode,omitempty"`
-	// 结束投放时间
-	EndTime        *int64                                  `json:"end_time,omitempty"`
+	// 结束投放时间，格式yyyy-MM-dd
+	EndTime        *string                                 `json:"end_time,omitempty"`
 	ExternalAction *LocalOcProjectGetV30DataExternalAction `json:"external_action,omitempty"`
 	// 营销跳转页
 	LocalAssetType     []*LocalOcProjectGetV30DataLocalAssetType   `json:"local_asset_type,omitempty"`
@@ -39,8 +39,8 @@ type LocalOcProjectGetV30ResponseData struct {
 	// 营销页id
 	MarketPageIds []int64                                `json:"market_page_ids,omitempty"`
 	MarketingGoal *LocalOcProjectGetV30DataMarketingGoal `json:"marketing_goal,omitempty"`
-	// 推门店ID列表,需通过【根据多门店id查门店列表】接口查询门店列表。 delivery_poi_mode=Part时传入
-	MultiPoiIds *int64 `json:"multi_poi_ids,omitempty"`
+	// 多门店id；当投放多门店时返回，可通过【根据多门店id查门店列表】接口查询门店列表
+	MultiPoiId *int64 `json:"multi_poi_id,omitempty"`
 	// 项目名
 	Name string `json:"name"`
 	// 单门店id
@@ -51,9 +51,9 @@ type LocalOcProjectGetV30ResponseData struct {
 	// 投放时段
 	ScheduleTime *string                               `json:"schedule_time,omitempty"`
 	ScheduleType *LocalOcProjectGetV30DataScheduleType `json:"schedule_type,omitempty"`
-	// 开始投放时间
-	StartTime *int64 `json:"start_time,omitempty"`
+	// 开始投放时间，格式yyyy-MM-dd
+	StartTime *string `json:"start_time,omitempty"`
 	// 留资组件ID
-	ToolPackId        int64                                      `json:"tool_pack_id"`
+	ToolPackId        *int64                                     `json:"tool_pack_id,omitempty"`
 	ToolSelectionMode *LocalOcProjectGetV30DataToolSelectionMode `json:"tool_selection_mode,omitempty"`
 }

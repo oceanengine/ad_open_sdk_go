@@ -29,6 +29,8 @@ type StdProjectListV30ResponseDataListInner struct {
 	BidType *StdProjectListV30DataListBidType `json:"bid_type,omitempty"`
 	//
 	BlueFlowKeywordName []string `json:"blue_flow_keyword_name,omitempty"`
+	// 小说类书籍id
+	BookId *string `json:"book_id,omitempty"`
 	//
 	BrandId   *int64                                           `json:"brand_id,omitempty"`
 	BrandInfo *StdProjectListV30ResponseDataListInnerBrandInfo `json:"brand_info,omitempty"`
@@ -91,9 +93,13 @@ type StdProjectListV30ResponseDataListInner struct {
 	// 商品库ID
 	ProductPlatformId *int64 `json:"product_platform_id,omitempty"`
 	//
+	ProductQualId *string `json:"product_qual_id,omitempty"`
+	//
 	ProjectCreateTime *string `json:"project_create_time,omitempty"`
 	// 项目id
 	ProjectId *int64 `json:"project_id,omitempty"`
+	//
+	ProjectMaterialSource []*StdProjectListV30DataListProjectMaterialSource `json:"project_material_source,omitempty"`
 	//
 	ProjectModifyTime *string `json:"project_modify_time,omitempty"`
 	// ROI系数

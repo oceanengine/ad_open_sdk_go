@@ -30,6 +30,7 @@ const (
 	POIZON_StdProjectListV30DataListShopPlatform      StdProjectListV30DataListShopPlatform = "POIZON"
 	SUNING_StdProjectListV30DataListShopPlatform      StdProjectListV30DataListShopPlatform = "SUNING"
 	TB_StdProjectListV30DataListShopPlatform          StdProjectListV30DataListShopPlatform = "TB"
+	TBELE_StdProjectListV30DataListShopPlatform       StdProjectListV30DataListShopPlatform = "TBELE"
 	VIP_SHOP_StdProjectListV30DataListShopPlatform    StdProjectListV30DataListShopPlatform = "VIP_SHOP"
 	YIPINTEMIAN_StdProjectListV30DataListShopPlatform StdProjectListV30DataListShopPlatform = "YIPINTEMIAN"
 	ZHENCHU_StdProjectListV30DataListShopPlatform     StdProjectListV30DataListShopPlatform = "ZHENCHU"

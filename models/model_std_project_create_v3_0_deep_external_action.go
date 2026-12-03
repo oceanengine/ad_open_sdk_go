@@ -116,6 +116,7 @@ const (
 	AD_CONVERT_TYPE_LTV_ROI_SEVEN_StdProjectCreateV30DeepExternalAction               StdProjectCreateV30DeepExternalAction = "AD_CONVERT_TYPE_LTV_ROI_SEVEN"
 	AD_CONVERT_TYPE_LTV_ROI_THIRTY_StdProjectCreateV30DeepExternalAction              StdProjectCreateV30DeepExternalAction = "AD_CONVERT_TYPE_LTV_ROI_THIRTY"
 	AD_CONVERT_TYPE_LT_ROI_StdProjectCreateV30DeepExternalAction                      StdProjectCreateV30DeepExternalAction = "AD_CONVERT_TYPE_LT_ROI"
+	AD_CONVERT_TYPE_LT_ROI_14_D_StdProjectCreateV30DeepExternalAction                 StdProjectCreateV30DeepExternalAction = "AD_CONVERT_TYPE_LT_ROI_14D"
 	AD_CONVERT_TYPE_M2_SURRENDER_StdProjectCreateV30DeepExternalAction                StdProjectCreateV30DeepExternalAction = "AD_CONVERT_TYPE_M2SURRENDER"
 	AD_CONVERT_TYPE_MAP_SEARCH_StdProjectCreateV30DeepExternalAction                  StdProjectCreateV30DeepExternalAction = "AD_CONVERT_TYPE_MAP_SEARCH"
 	AD_CONVERT_TYPE_MESSAGE_StdProjectCreateV30DeepExternalAction                     StdProjectCreateV30DeepExternalAction = "AD_CONVERT_TYPE_MESSAGE"

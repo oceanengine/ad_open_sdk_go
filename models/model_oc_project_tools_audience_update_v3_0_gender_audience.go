@@ -10,7 +10,7 @@ Oceanengine Open Api
 
 package models
 
-// OcProjectToolsAudienceUpdateV30GenderAudience
+// OcProjectToolsAudienceUpdateV30GenderAudience 性别定向
 type OcProjectToolsAudienceUpdateV30GenderAudience string
 
 // List of oc_project_tools_audience_update_v3.0_gender_audience

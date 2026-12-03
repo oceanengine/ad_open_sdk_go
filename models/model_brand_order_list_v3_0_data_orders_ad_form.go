@@ -24,6 +24,7 @@ const (
 	FEEDSLIVE_BrandOrderListV30DataOrdersAdForm                 BrandOrderListV30DataOrdersAdForm = "FEEDSLIVE"
 	FEEDSLIVE_AD_BrandOrderListV30DataOrdersAdForm              BrandOrderListV30DataOrdersAdForm = "FEEDSLIVE_AD"
 	FEEDSLIVE_SERVICE_BrandOrderListV30DataOrdersAdForm         BrandOrderListV30DataOrdersAdForm = "FEEDSLIVE_SERVICE"
+	MINI_DRAMA_MID_ROLL_BrandOrderListV30DataOrdersAdForm       BrandOrderListV30DataOrdersAdForm = "MINI_DRAMA_MID_ROLL"
 	NEW_PLANT_GRASS_BrandOrderListV30DataOrdersAdForm           BrandOrderListV30DataOrdersAdForm = "NEW_PLANT_GRASS"
 	SEARCH_BrandOrderListV30DataOrdersAdForm                    BrandOrderListV30DataOrdersAdForm = "SEARCH"
 	SPLASH_BrandOrderListV30DataOrdersAdForm                    BrandOrderListV30DataOrdersAdForm = "SPLASH"

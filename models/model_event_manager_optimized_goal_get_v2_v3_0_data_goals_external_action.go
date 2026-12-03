@@ -74,6 +74,7 @@ const (
 	AD_CONVERT_TYPE_IDCARD_INFORMATION_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction          EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = "AD_CONVERT_TYPE_IDCARD_INFORMATION"
 	AD_CONVERT_TYPE_INAPP_NEXT_DAY_OPEN_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction         EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = "AD_CONVERT_TYPE_INAPP_NEXT_DAY_OPEN"
 	AD_CONVERT_TYPE_INSTALL_FINISH_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction              EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = "AD_CONVERT_TYPE_INSTALL_FINISH"
+	AD_CONVERT_TYPE_INSURANCE_PAY_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction               EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = "AD_CONVERT_TYPE_INSURANCE_PAY"
 	AD_CONVERT_TYPE_INTELLIGENT_SERVICE_OPEN_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction    EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = "AD_CONVERT_TYPE_INTELLIGENT_SERVICE_OPEN"
 	AD_CONVERT_TYPE_INTENTION_CLUE_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction              EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = "AD_CONVERT_TYPE_INTENTION_CLUE"
 	AD_CONVERT_TYPE_INTENTION_FORM_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction              EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = "AD_CONVERT_TYPE_INTENTION_FORM"
@@ -171,7 +172,6 @@ const (
 	AD_CONVERT_TYPE_WECHAT_REGISTER_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction             EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = "AD_CONVERT_TYPE_WECHAT_REGISTER"
 	AD_CONVERT_TYPE_WECHAT_WECOM_ADD_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction            EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = "AD_CONVERT_TYPE_WECHAT_WECOM_ADD"
 	AD_CONVERT_TYPE_XPATH_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction                       EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = "AD_CONVERT_TYPE_XPATH"
-	AD_CONVERT_TYPE_INSURANCE_PAY_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction               EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = "AD_CONVERT_TYPE_INSURANCE_PAY"
 )
 
 // Ptr returns reference to event_manager_optimized_goal_get_v2_v3.0_data_goals_external_action value

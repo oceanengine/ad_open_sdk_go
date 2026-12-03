@@ -82,6 +82,7 @@ const (
 	AD_CONVERT_TYPE_INAPP_NEXT_DAY_OPEN_StdProjectListV30DataListDeepExternalAction         StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_INAPP_NEXT_DAY_OPEN"
 	AD_CONVERT_TYPE_INAPP_ROI_StdProjectListV30DataListDeepExternalAction                   StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_INAPP_ROI"
 	AD_CONVERT_TYPE_INSTALL_FINISH_StdProjectListV30DataListDeepExternalAction              StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_INSTALL_FINISH"
+	AD_CONVERT_TYPE_INSURANCE_PAY_StdProjectListV30DataListDeepExternalAction               StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_INSURANCE_PAY"
 	AD_CONVERT_TYPE_INTELLIGENT_SERVICE_OPEN_StdProjectListV30DataListDeepExternalAction    StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_INTELLIGENT_SERVICE_OPEN"
 	AD_CONVERT_TYPE_INTENTION_CLUE_StdProjectListV30DataListDeepExternalAction              StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_INTENTION_CLUE"
 	AD_CONVERT_TYPE_INTENTION_FORM_StdProjectListV30DataListDeepExternalAction              StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_INTENTION_FORM"
@@ -116,6 +117,7 @@ const (
 	AD_CONVERT_TYPE_LTV_ROI_SEVEN_StdProjectListV30DataListDeepExternalAction               StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_LTV_ROI_SEVEN"
 	AD_CONVERT_TYPE_LTV_ROI_THIRTY_StdProjectListV30DataListDeepExternalAction              StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_LTV_ROI_THIRTY"
 	AD_CONVERT_TYPE_LT_ROI_StdProjectListV30DataListDeepExternalAction                      StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_LT_ROI"
+	AD_CONVERT_TYPE_LT_ROI_14_D_StdProjectListV30DataListDeepExternalAction                 StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_LT_ROI_14D"
 	AD_CONVERT_TYPE_M2_SURRENDER_StdProjectListV30DataListDeepExternalAction                StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_M2SURRENDER"
 	AD_CONVERT_TYPE_MAP_SEARCH_StdProjectListV30DataListDeepExternalAction                  StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_MAP_SEARCH"
 	AD_CONVERT_TYPE_MESSAGE_StdProjectListV30DataListDeepExternalAction                     StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_MESSAGE"
@@ -188,7 +190,6 @@ const (
 	AD_CONVERT_TYPE_WECHAT_REGISTER_StdProjectListV30DataListDeepExternalAction             StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_WECHAT_REGISTER"
 	AD_CONVERT_TYPE_WECHAT_WECOM_ADD_StdProjectListV30DataListDeepExternalAction            StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_WECHAT_WECOM_ADD"
 	AD_CONVERT_TYPE_XPATH_StdProjectListV30DataListDeepExternalAction                       StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_XPATH"
-	AD_CONVERT_TYPE_INSURANCE_PAY_StdProjectListV30DataListDeepExternalAction               StdProjectListV30DataListDeepExternalAction = "AD_CONVERT_TYPE_INSURANCE_PAY"
 )
 
 // Ptr returns reference to std_project_list_v3.0_data_list_deep_external_action value

@@ -23,12 +23,13 @@ import (
 type SharedWalletWalletEbpRelationGetV30ApiService service
 
 type ApiOpenApiV30SharedWalletWalletEbpRelationGetGetRequest struct {
-	ctx         context.Context
-	ApiService  *SharedWalletWalletEbpRelationGetV30ApiService
-	accountId   *int64
-	accountType *SharedWalletWalletEbpRelationGetV30AccountType
-	ebpIds      *[]int64
-	walletTypes *[]*SharedWalletWalletEbpRelationGetV30WalletTypes
+	ctx                  context.Context
+	ApiService           *SharedWalletWalletEbpRelationGetV30ApiService
+	accountId            *int64
+	accountType          *SharedWalletWalletEbpRelationGetV30AccountType
+	ebpIds               *[]int64
+	walletTypes          *[]*SharedWalletWalletEbpRelationGetV30WalletTypes
+	filterDeletedWallets *bool
 }
 
 // 鉴权的组织id
@@ -52,6 +53,12 @@ func (r *ApiOpenApiV30SharedWalletWalletEbpRelationGetGetRequest) EbpIds(ebpIds 
 // 查询的钱包类型集合
 func (r *ApiOpenApiV30SharedWalletWalletEbpRelationGetGetRequest) WalletTypes(walletTypes []*SharedWalletWalletEbpRelationGetV30WalletTypes) *ApiOpenApiV30SharedWalletWalletEbpRelationGetGetRequest {
 	r.walletTypes = &walletTypes
+	return r
+}
+
+// 是否过滤掉被删除的钱包
+func (r *ApiOpenApiV30SharedWalletWalletEbpRelationGetGetRequest) FilterDeletedWallets(filterDeletedWallets bool) *ApiOpenApiV30SharedWalletWalletEbpRelationGetGetRequest {
+	r.filterDeletedWallets = &filterDeletedWallets
 	return r
 }
 
@@ -124,6 +131,9 @@ func (a *SharedWalletWalletEbpRelationGetV30ApiService) getExecute(r *ApiOpenApi
 	parameterAddToHeaderOrQuery(localVarQueryParams, "account_type", r.accountType)
 	parameterAddToHeaderOrQuery(localVarQueryParams, "ebp_ids", r.ebpIds)
 	parameterAddToHeaderOrQuery(localVarQueryParams, "wallet_types", r.walletTypes)
+	if r.filterDeletedWallets != nil {
+		parameterAddToHeaderOrQuery(localVarQueryParams, "filter_deleted_wallets", r.filterDeletedWallets)
+	}
 	// to determine the Content-Type header
 	localVarHTTPContentTypes := []string{}
 

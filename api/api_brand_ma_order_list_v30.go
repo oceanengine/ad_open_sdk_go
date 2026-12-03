@@ -36,6 +36,7 @@ type ApiOpenApiV30BrandMaOrderListGetRequest struct {
 	appOrigin      *int64
 	gdSendType     *int64
 	advancedOption *int64
+	orderNameMatch *BrandMaOrderListV30OrderNameMatch
 }
 
 // 目标广告主ID
@@ -101,6 +102,12 @@ func (r *ApiOpenApiV30BrandMaOrderListGetRequest) GdSendType(gdSendType int64) *
 // 进阶选项
 func (r *ApiOpenApiV30BrandMaOrderListGetRequest) AdvancedOption(advancedOption int64) *ApiOpenApiV30BrandMaOrderListGetRequest {
 	r.advancedOption = &advancedOption
+	return r
+}
+
+// 预定单名称
+func (r *ApiOpenApiV30BrandMaOrderListGetRequest) OrderNameMatch(orderNameMatch BrandMaOrderListV30OrderNameMatch) *ApiOpenApiV30BrandMaOrderListGetRequest {
+	r.orderNameMatch = &orderNameMatch
 	return r
 }
 
@@ -190,6 +197,9 @@ func (a *BrandMaOrderListV30ApiService) getExecute(r *ApiOpenApiV30BrandMaOrderL
 	}
 	if r.advancedOption != nil {
 		parameterAddToHeaderOrQuery(localVarQueryParams, "advanced_option", r.advancedOption)
+	}
+	if r.orderNameMatch != nil {
+		parameterAddToHeaderOrQuery(localVarQueryParams, "order_name_match", r.orderNameMatch)
 	}
 	// to determine the Content-Type header
 	localVarHTTPContentTypes := []string{}

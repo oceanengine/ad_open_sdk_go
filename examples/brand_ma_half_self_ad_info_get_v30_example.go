@@ -30,6 +30,7 @@ type ApiOpenApiV30BrandMaHalfSelfAdInfoGetGetRequestExample struct {
 	AdTimeRange     BrandMaHalfSelfAdInfoGetV30AdTimeRange `json:"ad_time_range,omitempty"`
 	SourceTypeList  []int64                                `json:"source_type_list,omitempty"`
 	AuditStatusList []int64                                `json:"audit_status_list,omitempty"`
+	AdName          string                                 `json:"ad_name,omitempty"`
 }
 
 // url: https://api.oceanengine.com/open_api/v3.0/brand/ma/half_self_ad_info/get/ Get
@@ -51,7 +52,7 @@ func main() {
 	resp, httpRes, err := apiClient.BrandMaHalfSelfAdInfoGetV30Api().
 		Get(ctx).
 		AccessToken(accessToken).
-		AdvertiserIds(request.AdvertiserIds).Page(request.Page).AdIds(request.AdIds).CampaignId(request.CampaignId).AdTimeRange(request.AdTimeRange).SourceTypeList(request.SourceTypeList).AuditStatusList(request.AuditStatusList).
+		AdvertiserIds(request.AdvertiserIds).Page(request.Page).AdIds(request.AdIds).CampaignId(request.CampaignId).AdTimeRange(request.AdTimeRange).SourceTypeList(request.SourceTypeList).AuditStatusList(request.AuditStatusList).AdName(request.AdName).
 		Execute()
 	fmt.Println(ToJsonString(resp))
 	resBytes, _ := io.ReadAll(httpRes.Body)

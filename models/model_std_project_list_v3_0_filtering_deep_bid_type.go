@@ -24,8 +24,10 @@ const (
 	DEEP_BID_TYPE_RETENTION_DAYS_StdProjectListV30FilteringDeepBidType StdProjectListV30FilteringDeepBidType = "DEEP_BID_TYPE_RETENTION_DAYS"
 	FIRST_AND_SEVEN_PAY_ROI_StdProjectListV30FilteringDeepBidType      StdProjectListV30FilteringDeepBidType = "FIRST_AND_SEVEN_PAY_ROI"
 	FORM_BID_StdProjectListV30FilteringDeepBidType                     StdProjectListV30FilteringDeepBidType = "FORM_BID"
+	FOURTEEN_ROI_StdProjectListV30FilteringDeepBidType                 StdProjectListV30FilteringDeepBidType = "FOURTEEN_ROI"
 	IAAP_ROI_24_H_AND_7_D_StdProjectListV30FilteringDeepBidType        StdProjectListV30FilteringDeepBidType = "IAAP_ROI_24H_AND_7D"
 	IAAP_SEVEN_ROI_COEFFICIENT_StdProjectListV30FilteringDeepBidType   StdProjectListV30FilteringDeepBidType = "IAAP_SEVEN_ROI_COEFFICIENT"
+	INSURANCE_PAY_ROI_StdProjectListV30FilteringDeepBidType            StdProjectListV30FilteringDeepBidType = "INSURANCE_PAY_ROI"
 	LOAN_ROI_StdProjectListV30FilteringDeepBidType                     StdProjectListV30FilteringDeepBidType = "LOAN_ROI"
 	MIN_SECOND_STAGE_StdProjectListV30FilteringDeepBidType             StdProjectListV30FilteringDeepBidType = "MIN_SECOND_STAGE"
 	NET_ORDER_StdProjectListV30FilteringDeepBidType                    StdProjectListV30FilteringDeepBidType = "NET_ORDER"
@@ -42,7 +44,6 @@ const (
 	SMARTBID_StdProjectListV30FilteringDeepBidType                     StdProjectListV30FilteringDeepBidType = "SMARTBID"
 	SOCIAL_ROI_StdProjectListV30FilteringDeepBidType                   StdProjectListV30FilteringDeepBidType = "SOCIAL_ROI"
 	THIRTY_ROI_COEFFICIENT_StdProjectListV30FilteringDeepBidType       StdProjectListV30FilteringDeepBidType = "THIRTY_ROI_COEFFICIENT"
-	INSURANCE_PAY_ROI_StdProjectListV30FilteringDeepBidType            StdProjectListV30FilteringDeepBidType = "INSURANCE_PAY_ROI"
 )
 
 // Ptr returns reference to std_project_list_v3.0_filtering_deep_bid_type value

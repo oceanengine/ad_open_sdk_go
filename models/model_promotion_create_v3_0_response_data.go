@@ -15,5 +15,7 @@ type PromotionCreateV30ResponseData struct {
 	//
 	ErrorKeywordsList []*PromotionCreateV30ResponseDataErrorKeywordsListInner `json:"error_keywords_list,omitempty"`
 	//
+	ErrorList []*PromotionCreateV30ResponseDataErrorListInner `json:"error_list,omitempty"`
+	//
 	PromotionId *int64 `json:"promotion_id,omitempty"`
 }

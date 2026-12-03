@@ -24,6 +24,7 @@ const (
 	DEEP_BID_TYPE_RETENTION_DAYS_StdProjectCreateV30DeepBidType StdProjectCreateV30DeepBidType = "DEEP_BID_TYPE_RETENTION_DAYS"
 	FIRST_AND_SEVEN_PAY_ROI_StdProjectCreateV30DeepBidType      StdProjectCreateV30DeepBidType = "FIRST_AND_SEVEN_PAY_ROI"
 	FORM_BID_StdProjectCreateV30DeepBidType                     StdProjectCreateV30DeepBidType = "FORM_BID"
+	FOURTEEN_ROI_StdProjectCreateV30DeepBidType                 StdProjectCreateV30DeepBidType = "FOURTEEN_ROI"
 	IAAP_ROI_24_H_AND_7_D_StdProjectCreateV30DeepBidType        StdProjectCreateV30DeepBidType = "IAAP_ROI_24H_AND_7D"
 	IAAP_SEVEN_ROI_COEFFICIENT_StdProjectCreateV30DeepBidType   StdProjectCreateV30DeepBidType = "IAAP_SEVEN_ROI_COEFFICIENT"
 	LOAN_ROI_StdProjectCreateV30DeepBidType                     StdProjectCreateV30DeepBidType = "LOAN_ROI"

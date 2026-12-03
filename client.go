@@ -1,5 +1,5 @@
 /*
-API version: 1.1.98
+API version: 1.1.99
 */
 package ad_open_sdk_go
 
@@ -47,16 +47,8 @@ func (c *Client) AdConvertSignalV2Api() *api.AdConvertSignalV2ApiService {
 	return c.ApiClient.AdConvertSignalV2Api
 }
 
-func (c *Client) AdCostProtectStatusGetV2Api() *api.AdCostProtectStatusGetV2ApiService {
-	return c.ApiClient.AdCostProtectStatusGetV2Api
-}
-
 func (c *Client) AdGetV2Api() *api.AdGetV2ApiService {
 	return c.ApiClient.AdGetV2Api
-}
-
-func (c *Client) AdRejectReasonV2Api() *api.AdRejectReasonV2ApiService {
-	return c.ApiClient.AdRejectReasonV2Api
 }
 
 func (c *Client) AdShopInfoUpdateV30Api() *api.AdShopInfoUpdateV30ApiService {
@@ -67,16 +59,12 @@ func (c *Client) AdUdUpdateV2Api() *api.AdUdUpdateV2ApiService {
 	return c.ApiClient.AdUdUpdateV2Api
 }
 
-func (c *Client) AdUpdateBidV2Api() *api.AdUpdateBidV2ApiService {
-	return c.ApiClient.AdUpdateBidV2Api
-}
-
-func (c *Client) AdUpdateBudgetV2Api() *api.AdUpdateBudgetV2ApiService {
-	return c.ApiClient.AdUpdateBudgetV2Api
-}
-
 func (c *Client) AdvConvertOleConvertV2Api() *api.AdvConvertOleConvertV2ApiService {
 	return c.ApiClient.AdvConvertOleConvertV2Api
+}
+
+func (c *Client) AdvertiserAdvInfoListV2Api() *api.AdvertiserAdvInfoListV2ApiService {
+	return c.ApiClient.AdvertiserAdvInfoListV2Api
 }
 
 func (c *Client) AdvertiserAttachmentUploadV30Api() *api.AdvertiserAttachmentUploadV30ApiService {
@@ -97,10 +85,6 @@ func (c *Client) AdvertiserAvatarUploadV2Api() *api.AdvertiserAvatarUploadV2ApiS
 
 func (c *Client) AdvertiserBudgetGetV2Api() *api.AdvertiserBudgetGetV2ApiService {
 	return c.ApiClient.AdvertiserBudgetGetV2Api
-}
-
-func (c *Client) AdvertiserCancelableGetV2Api() *api.AdvertiserCancelableGetV2ApiService {
-	return c.ApiClient.AdvertiserCancelableGetV2Api
 }
 
 func (c *Client) AdvertiserDeliveryPkgConfigV30Api() *api.AdvertiserDeliveryPkgConfigV30ApiService {
@@ -291,44 +275,8 @@ func (c *Client) AgentTransferTransactionRecordV2Api() *api.AgentTransferTransac
 	return c.ApiClient.AgentTransferTransactionRecordV2Api
 }
 
-func (c *Client) AicElementDeleteV30Api() *api.AicElementDeleteV30ApiService {
-	return c.ApiClient.AicElementDeleteV30Api
-}
-
 func (c *Client) AicElementGetV30Api() *api.AicElementGetV30ApiService {
 	return c.ApiClient.AicElementGetV30Api
-}
-
-func (c *Client) AicElementUpdateV30Api() *api.AicElementUpdateV30ApiService {
-	return c.ApiClient.AicElementUpdateV30Api
-}
-
-func (c *Client) AicElementUploadV30Api() *api.AicElementUploadV30ApiService {
-	return c.ApiClient.AicElementUploadV30Api
-}
-
-func (c *Client) AicImageMixcutCreateV30Api() *api.AicImageMixcutCreateV30ApiService {
-	return c.ApiClient.AicImageMixcutCreateV30Api
-}
-
-func (c *Client) AicMaterialGetV30Api() *api.AicMaterialGetV30ApiService {
-	return c.ApiClient.AicMaterialGetV30Api
-}
-
-func (c *Client) AicMaterialPushV30Api() *api.AicMaterialPushV30ApiService {
-	return c.ApiClient.AicMaterialPushV30Api
-}
-
-func (c *Client) AicMixcutTaskResultGetV30Api() *api.AicMixcutTaskResultGetV30ApiService {
-	return c.ApiClient.AicMixcutTaskResultGetV30Api
-}
-
-func (c *Client) AicMixcutTaskSaveV30Api() *api.AicMixcutTaskSaveV30ApiService {
-	return c.ApiClient.AicMixcutTaskSaveV30Api
-}
-
-func (c *Client) AicVideoMixcutCreateV30Api() *api.AicVideoMixcutCreateV30ApiService {
-	return c.ApiClient.AicVideoMixcutCreateV30Api
 }
 
 func (c *Client) AnalyticsAttributionV30Api() *api.AnalyticsAttributionV30ApiService {
@@ -487,10 +435,6 @@ func (c *Client) BrandFileVideoUploadV30Api() *api.BrandFileVideoUploadV30ApiSer
 	return c.ApiClient.BrandFileVideoUploadV30Api
 }
 
-func (c *Client) BrandKnowledgeQaGetV30Api() *api.BrandKnowledgeQaGetV30ApiService {
-	return c.ApiClient.BrandKnowledgeQaGetV30Api
-}
-
 func (c *Client) BrandMaAccountListV30Api() *api.BrandMaAccountListV30ApiService {
 	return c.ApiClient.BrandMaAccountListV30Api
 }
@@ -615,20 +559,8 @@ func (c *Client) BusinessPlatformPartnerOrganizationListV2Api() *api.BusinessPla
 	return c.ApiClient.BusinessPlatformPartnerOrganizationListV2Api
 }
 
-func (c *Client) CampaignCreateV2Api() *api.CampaignCreateV2ApiService {
-	return c.ApiClient.CampaignCreateV2Api
-}
-
 func (c *Client) CampaignGetV2Api() *api.CampaignGetV2ApiService {
 	return c.ApiClient.CampaignGetV2Api
-}
-
-func (c *Client) CampaignUpdateStatusV2Api() *api.CampaignUpdateStatusV2ApiService {
-	return c.ApiClient.CampaignUpdateStatusV2Api
-}
-
-func (c *Client) CampaignUpdateV2Api() *api.CampaignUpdateV2ApiService {
-	return c.ApiClient.CampaignUpdateV2Api
 }
 
 func (c *Client) CarouselAdGetV2Api() *api.CarouselAdGetV2ApiService {
@@ -749,10 +681,6 @@ func (c *Client) ChargeContractListV30Api() *api.ChargeContractListV30ApiService
 
 func (c *Client) ChargeInfoOrderNoGetV30Api() *api.ChargeInfoOrderNoGetV30ApiService {
 	return c.ApiClient.ChargeInfoOrderNoGetV30Api
-}
-
-func (c *Client) ChargeInfoPaymentVoucherGetV30Api() *api.ChargeInfoPaymentVoucherGetV30ApiService {
-	return c.ApiClient.ChargeInfoPaymentVoucherGetV30Api
 }
 
 func (c *Client) ChargeListV30Api() *api.ChargeListV30ApiService {
@@ -893,38 +821,6 @@ func (c *Client) CreateStatementInvoiceV2Api() *api.CreateStatementInvoiceV2ApiS
 
 func (c *Client) CreateStatementV2Api() *api.CreateStatementV2ApiService {
 	return c.ApiClient.CreateStatementV2Api
-}
-
-func (c *Client) CreativeCustomCreativeCreateV2Api() *api.CreativeCustomCreativeCreateV2ApiService {
-	return c.ApiClient.CreativeCustomCreativeCreateV2Api
-}
-
-func (c *Client) CreativeCustomCreativeUpdateV2Api() *api.CreativeCustomCreativeUpdateV2ApiService {
-	return c.ApiClient.CreativeCustomCreativeUpdateV2Api
-}
-
-func (c *Client) CreativeDetailGetV30Api() *api.CreativeDetailGetV30ApiService {
-	return c.ApiClient.CreativeDetailGetV30Api
-}
-
-func (c *Client) CreativeGetV2Api() *api.CreativeGetV2ApiService {
-	return c.ApiClient.CreativeGetV2Api
-}
-
-func (c *Client) CreativeProceduralCreativeCreateV2Api() *api.CreativeProceduralCreativeCreateV2ApiService {
-	return c.ApiClient.CreativeProceduralCreativeCreateV2Api
-}
-
-func (c *Client) CreativeProceduralCreativeUpdateV2Api() *api.CreativeProceduralCreativeUpdateV2ApiService {
-	return c.ApiClient.CreativeProceduralCreativeUpdateV2Api
-}
-
-func (c *Client) CreativeRejectReasonV2Api() *api.CreativeRejectReasonV2ApiService {
-	return c.ApiClient.CreativeRejectReasonV2Api
-}
-
-func (c *Client) CreativeStrategyListV2Api() *api.CreativeStrategyListV2ApiService {
-	return c.ApiClient.CreativeStrategyListV2Api
 }
 
 func (c *Client) CustomerCenterAccountListV30Api() *api.CustomerCenterAccountListV30ApiService {
@@ -1081,10 +977,6 @@ func (c *Client) DpaAlbumCreateV30Api() *api.DpaAlbumCreateV30ApiService {
 
 func (c *Client) DpaAlbumStatusGetV30Api() *api.DpaAlbumStatusGetV30ApiService {
 	return c.ApiClient.DpaAlbumStatusGetV30Api
-}
-
-func (c *Client) DpaAssetV2DetailReadV2Api() *api.DpaAssetV2DetailReadV2ApiService {
-	return c.ApiClient.DpaAssetV2DetailReadV2Api
 }
 
 func (c *Client) DpaAssetV2ListV2Api() *api.DpaAssetV2ListV2ApiService {
@@ -1307,10 +1199,6 @@ func (c *Client) EventManagerAssetsCreateV2Api() *api.EventManagerAssetsCreateV2
 	return c.ApiClient.EventManagerAssetsCreateV2Api
 }
 
-func (c *Client) EventManagerAuthAddPublicKeyV2Api() *api.EventManagerAuthAddPublicKeyV2ApiService {
-	return c.ApiClient.EventManagerAuthAddPublicKeyV2Api
-}
-
 func (c *Client) EventManagerAuthDelPublicKeyV2Api() *api.EventManagerAuthDelPublicKeyV2ApiService {
 	return c.ApiClient.EventManagerAuthDelPublicKeyV2Api
 }
@@ -1319,20 +1207,8 @@ func (c *Client) EventManagerAuthDisableV2Api() *api.EventManagerAuthDisableV2Ap
 	return c.ApiClient.EventManagerAuthDisableV2Api
 }
 
-func (c *Client) EventManagerAuthEnableV2Api() *api.EventManagerAuthEnableV2ApiService {
-	return c.ApiClient.EventManagerAuthEnableV2Api
-}
-
-func (c *Client) EventManagerAuthGetAllPublicKeysV2Api() *api.EventManagerAuthGetAllPublicKeysV2ApiService {
-	return c.ApiClient.EventManagerAuthGetAllPublicKeysV2Api
-}
-
 func (c *Client) EventManagerAuthGetAuthStatusV2Api() *api.EventManagerAuthGetAuthStatusV2ApiService {
 	return c.ApiClient.EventManagerAuthGetAuthStatusV2Api
-}
-
-func (c *Client) EventManagerAuthGetPublicKeyV2Api() *api.EventManagerAuthGetPublicKeyV2ApiService {
-	return c.ApiClient.EventManagerAuthGetPublicKeyV2Api
 }
 
 func (c *Client) EventManagerAvailableEventsGetV2Api() *api.EventManagerAvailableEventsGetV2ApiService {
@@ -1575,10 +1451,6 @@ func (c *Client) GoingGlobalUpdateV30Api() *api.GoingGlobalUpdateV30ApiService {
 	return c.ApiClient.GoingGlobalUpdateV30Api
 }
 
-func (c *Client) IdTypeGetV10Api() *api.IdTypeGetV10ApiService {
-	return c.ApiClient.IdTypeGetV10Api
-}
-
 func (c *Client) InvoiceApplyOrderCreateV30Api() *api.InvoiceApplyOrderCreateV30ApiService {
 	return c.ApiClient.InvoiceApplyOrderCreateV30Api
 }
@@ -1603,16 +1475,8 @@ func (c *Client) IosAppListV30Api() *api.IosAppListV30ApiService {
 	return c.ApiClient.IosAppListV30Api
 }
 
-func (c *Client) KeywordCreateV2V2Api() *api.KeywordCreateV2V2ApiService {
-	return c.ApiClient.KeywordCreateV2V2Api
-}
-
 func (c *Client) KeywordCreateV30Api() *api.KeywordCreateV30ApiService {
 	return c.ApiClient.KeywordCreateV30Api
-}
-
-func (c *Client) KeywordDeleteV2V2Api() *api.KeywordDeleteV2V2ApiService {
-	return c.ApiClient.KeywordDeleteV2V2Api
 }
 
 func (c *Client) KeywordDeleteV30Api() *api.KeywordDeleteV30ApiService {
@@ -1629,10 +1493,6 @@ func (c *Client) KeywordGetV2Api() *api.KeywordGetV2ApiService {
 
 func (c *Client) KeywordListV30Api() *api.KeywordListV30ApiService {
 	return c.ApiClient.KeywordListV30Api
-}
-
-func (c *Client) KeywordUpdateV2V2Api() *api.KeywordUpdateV2V2ApiService {
-	return c.ApiClient.KeywordUpdateV2V2Api
 }
 
 func (c *Client) KeywordUpdateV30Api() *api.KeywordUpdateV30ApiService {
@@ -1683,6 +1543,10 @@ func (c *Client) LocalBudgetUpdateV30Api() *api.LocalBudgetUpdateV30ApiService {
 	return c.ApiClient.LocalBudgetUpdateV30Api
 }
 
+func (c *Client) LocalCarouselUpdateV30Api() *api.LocalCarouselUpdateV30ApiService {
+	return c.ApiClient.LocalCarouselUpdateV30Api
+}
+
 func (c *Client) LocalChargeListV30Api() *api.LocalChargeListV30ApiService {
 	return c.ApiClient.LocalChargeListV30Api
 }
@@ -1695,6 +1559,14 @@ func (c *Client) LocalChargeSubmitV30Api() *api.LocalChargeSubmitV30ApiService {
 	return c.ApiClient.LocalChargeSubmitV30Api
 }
 
+func (c *Client) LocalCognaGetV30Api() *api.LocalCognaGetV30ApiService {
+	return c.ApiClient.LocalCognaGetV30Api
+}
+
+func (c *Client) LocalCommonAbilityGetV30Api() *api.LocalCommonAbilityGetV30ApiService {
+	return c.ApiClient.LocalCommonAbilityGetV30Api
+}
+
 func (c *Client) LocalConsultAwameListGetV30Api() *api.LocalConsultAwameListGetV30ApiService {
 	return c.ApiClient.LocalConsultAwameListGetV30Api
 }
@@ -1705,10 +1577,6 @@ func (c *Client) LocalCustomAudienceGetV30Api() *api.LocalCustomAudienceGetV30Ap
 
 func (c *Client) LocalDeliveryQualificationListV30Api() *api.LocalDeliveryQualificationListV30ApiService {
 	return c.ApiClient.LocalDeliveryQualificationListV30Api
-}
-
-func (c *Client) LocalDiagnosisResultGetV30Api() *api.LocalDiagnosisResultGetV30ApiService {
-	return c.ApiClient.LocalDiagnosisResultGetV30Api
 }
 
 func (c *Client) LocalFileCarouselListV30Api() *api.LocalFileCarouselListV30ApiService {
@@ -1763,6 +1631,10 @@ func (c *Client) LocalImUploadImageV30Api() *api.LocalImUploadImageV30ApiService
 	return c.ApiClient.LocalImUploadImageV30Api
 }
 
+func (c *Client) LocalImageGetV30Api() *api.LocalImageGetV30ApiService {
+	return c.ApiClient.LocalImageGetV30Api
+}
+
 func (c *Client) LocalImageUploadV30Api() *api.LocalImageUploadV30ApiService {
 	return c.ApiClient.LocalImageUploadV30Api
 }
@@ -1783,6 +1655,14 @@ func (c *Client) LocalLifeAdvertiserListV30Api() *api.LocalLifeAdvertiserListV30
 	return c.ApiClient.LocalLifeAdvertiserListV30Api
 }
 
+func (c *Client) LocalLocalCdpOperatorUpdateV30Api() *api.LocalLocalCdpOperatorUpdateV30ApiService {
+	return c.ApiClient.LocalLocalCdpOperatorUpdateV30Api
+}
+
+func (c *Client) LocalLocalCdpReaderGetV30Api() *api.LocalLocalCdpReaderGetV30ApiService {
+	return c.ApiClient.LocalLocalCdpReaderGetV30Api
+}
+
 func (c *Client) LocalMarketPageGetV30Api() *api.LocalMarketPageGetV30ApiService {
 	return c.ApiClient.LocalMarketPageGetV30Api
 }
@@ -1799,12 +1679,20 @@ func (c *Client) LocalOcMaterialGetV30Api() *api.LocalOcMaterialGetV30ApiService
 	return c.ApiClient.LocalOcMaterialGetV30Api
 }
 
+func (c *Client) LocalOcProjectCreateV30Api() *api.LocalOcProjectCreateV30ApiService {
+	return c.ApiClient.LocalOcProjectCreateV30Api
+}
+
 func (c *Client) LocalOcProjectGetV30Api() *api.LocalOcProjectGetV30ApiService {
 	return c.ApiClient.LocalOcProjectGetV30Api
 }
 
 func (c *Client) LocalOcProjectListV30Api() *api.LocalOcProjectListV30ApiService {
 	return c.ApiClient.LocalOcProjectListV30Api
+}
+
+func (c *Client) LocalOcProjectUpdateV30Api() *api.LocalOcProjectUpdateV30ApiService {
+	return c.ApiClient.LocalOcProjectUpdateV30Api
 }
 
 func (c *Client) LocalPoiGetV30Api() *api.LocalPoiGetV30ApiService {
@@ -1883,6 +1771,10 @@ func (c *Client) LocalQualificationGetV30Api() *api.LocalQualificationGetV30ApiS
 	return c.ApiClient.LocalQualificationGetV30Api
 }
 
+func (c *Client) LocalRenderMcpAppGetV30Api() *api.LocalRenderMcpAppGetV30ApiService {
+	return c.ApiClient.LocalRenderMcpAppGetV30Api
+}
+
 func (c *Client) LocalReportAccountGetV30Api() *api.LocalReportAccountGetV30ApiService {
 	return c.ApiClient.LocalReportAccountGetV30Api
 }
@@ -1915,8 +1807,20 @@ func (c *Client) MajordomoAdvertiserSelectV2Api() *api.MajordomoAdvertiserSelect
 	return c.ApiClient.MajordomoAdvertiserSelectV2Api
 }
 
+func (c *Client) MaterialDuplicateRiskGetV30Api() *api.MaterialDuplicateRiskGetV30ApiService {
+	return c.ApiClient.MaterialDuplicateRiskGetV30Api
+}
+
+func (c *Client) MaterialPackageGetV10Api() *api.MaterialPackageGetV10ApiService {
+	return c.ApiClient.MaterialPackageGetV10Api
+}
+
 func (c *Client) MaterialStatusUpdateV30Api() *api.MaterialStatusUpdateV30ApiService {
 	return c.ApiClient.MaterialStatusUpdateV30Api
+}
+
+func (c *Client) MaterialSubjectCanUseGetV30Api() *api.MaterialSubjectCanUseGetV30ApiService {
+	return c.ApiClient.MaterialSubjectCanUseGetV30Api
 }
 
 func (c *Client) NativeAnchorCreateV30Api() *api.NativeAnchorCreateV30ApiService {
@@ -1961,6 +1865,10 @@ func (c *Client) Oauth2AppAccessTokenApi() *api.Oauth2AppAccessTokenApiService {
 
 func (c *Client) Oauth2RefreshTokenApi() *api.Oauth2RefreshTokenApiService {
 	return c.ApiClient.Oauth2RefreshTokenApi
+}
+
+func (c *Client) Oauth2RefreshTokenForPublicClientUpdateApi() *api.Oauth2RefreshTokenForPublicClientUpdateApiService {
+	return c.ApiClient.Oauth2RefreshTokenForPublicClientUpdateApi
 }
 
 func (c *Client) Oauth2RenewTokenApi() *api.Oauth2RenewTokenApiService {
@@ -2063,14 +1971,6 @@ func (c *Client) OpenMaterialAuditProSubmitV30Api() *api.OpenMaterialAuditProSub
 	return c.ApiClient.OpenMaterialAuditProSubmitV30Api
 }
 
-func (c *Client) Paycnt7rStopDecisionGetV10Api() *api.Paycnt7rStopDecisionGetV10ApiService {
-	return c.ApiClient.Paycnt7rStopDecisionGetV10Api
-}
-
-func (c *Client) PaycntStopDecisionGetV10Api() *api.PaycntStopDecisionGetV10ApiService {
-	return c.ApiClient.PaycntStopDecisionGetV10Api
-}
-
 func (c *Client) PenaltyTaskGetV30Api() *api.PenaltyTaskGetV30ApiService {
 	return c.ApiClient.PenaltyTaskGetV30Api
 }
@@ -2083,16 +1983,8 @@ func (c *Client) PrepayChargeGenerateRemittanceCodeCreateV30Api() *api.PrepayCha
 	return c.ApiClient.PrepayChargeGenerateRemittanceCodeCreateV30Api
 }
 
-func (c *Client) ProjectAdsListV10Api() *api.ProjectAdsListV10ApiService {
-	return c.ApiClient.ProjectAdsListV10Api
-}
-
 func (c *Client) ProjectBudgetUpdateV30Api() *api.ProjectBudgetUpdateV30ApiService {
 	return c.ApiClient.ProjectBudgetUpdateV30Api
-}
-
-func (c *Client) ProjectColdStartDecisionGetV10Api() *api.ProjectColdStartDecisionGetV10ApiService {
-	return c.ApiClient.ProjectColdStartDecisionGetV10Api
 }
 
 func (c *Client) ProjectCostIssueDiagnosisGetV10Api() *api.ProjectCostIssueDiagnosisGetV10ApiService {
@@ -2117,10 +2009,6 @@ func (c *Client) ProjectDeepCpaBidUpdateV30Api() *api.ProjectDeepCpaBidUpdateV30
 
 func (c *Client) ProjectDeleteV30Api() *api.ProjectDeleteV30ApiService {
 	return c.ApiClient.ProjectDeleteV30Api
-}
-
-func (c *Client) ProjectDeliveryUpdateV10Api() *api.ProjectDeliveryUpdateV10ApiService {
-	return c.ApiClient.ProjectDeliveryUpdateV10Api
 }
 
 func (c *Client) ProjectListV30Api() *api.ProjectListV30ApiService {
@@ -2153,18 +2041,6 @@ func (c *Client) ProjectVolumeDropDiagnosisGetV10Api() *api.ProjectVolumeDropDia
 
 func (c *Client) ProjectWeekScheduleUpdateV30Api() *api.ProjectWeekScheduleUpdateV30ApiService {
 	return c.ApiClient.ProjectWeekScheduleUpdateV30Api
-}
-
-func (c *Client) PromotionAidGetV30Api() *api.PromotionAidGetV30ApiService {
-	return c.ApiClient.PromotionAidGetV30Api
-}
-
-func (c *Client) PromotionAutoGenerateConfigCreateV30Api() *api.PromotionAutoGenerateConfigCreateV30ApiService {
-	return c.ApiClient.PromotionAutoGenerateConfigCreateV30Api
-}
-
-func (c *Client) PromotionAutoGenerateConfigGetV30Api() *api.PromotionAutoGenerateConfigGetV30ApiService {
-	return c.ApiClient.PromotionAutoGenerateConfigGetV30Api
 }
 
 func (c *Client) PromotionBidUpdateV30Api() *api.PromotionBidUpdateV30ApiService {
@@ -2345,6 +2221,10 @@ func (c *Client) QianchuanAudienceCreateByFileV10Api() *api.QianchuanAudienceCre
 
 func (c *Client) QianchuanAudienceDeleteV10Api() *api.QianchuanAudienceDeleteV10ApiService {
 	return c.ApiClient.QianchuanAudienceDeleteV10Api
+}
+
+func (c *Client) QianchuanAudienceDiagnosisGetV10Api() *api.QianchuanAudienceDiagnosisGetV10ApiService {
+	return c.ApiClient.QianchuanAudienceDiagnosisGetV10Api
 }
 
 func (c *Client) QianchuanAudienceFilePartUploadV10Api() *api.QianchuanAudienceFilePartUploadV10ApiService {
@@ -2707,6 +2587,22 @@ func (c *Client) QianchuanRoiGoalUpdateV10Api() *api.QianchuanRoiGoalUpdateV10Ap
 	return c.ApiClient.QianchuanRoiGoalUpdateV10Api
 }
 
+func (c *Client) QianchuanScenarioCreateV10Api() *api.QianchuanScenarioCreateV10ApiService {
+	return c.ApiClient.QianchuanScenarioCreateV10Api
+}
+
+func (c *Client) QianchuanScenarioExecuteCreateV10Api() *api.QianchuanScenarioExecuteCreateV10ApiService {
+	return c.ApiClient.QianchuanScenarioExecuteCreateV10Api
+}
+
+func (c *Client) QianchuanScenarioInputSchemaCreateV10Api() *api.QianchuanScenarioInputSchemaCreateV10ApiService {
+	return c.ApiClient.QianchuanScenarioInputSchemaCreateV10Api
+}
+
+func (c *Client) QianchuanScenarioKnowledgeCreateV10Api() *api.QianchuanScenarioKnowledgeCreateV10ApiService {
+	return c.ApiClient.QianchuanScenarioKnowledgeCreateV10Api
+}
+
 func (c *Client) QianchuanShopAdvertiserListV10Api() *api.QianchuanShopAdvertiserListV10ApiService {
 	return c.ApiClient.QianchuanShopAdvertiserListV10Api
 }
@@ -3023,40 +2919,12 @@ func (c *Client) RemittanceCodeListV30Api() *api.RemittanceCodeListV30ApiService
 	return c.ApiClient.RemittanceCodeListV30Api
 }
 
-func (c *Client) ReportAdGetV2Api() *api.ReportAdGetV2ApiService {
-	return c.ApiClient.ReportAdGetV2Api
-}
-
 func (c *Client) ReportAdvertiserGetV2Api() *api.ReportAdvertiserGetV2ApiService {
 	return c.ApiClient.ReportAdvertiserGetV2Api
 }
 
 func (c *Client) ReportAgentGetV2V2Api() *api.ReportAgentGetV2V2ApiService {
 	return c.ApiClient.ReportAgentGetV2V2Api
-}
-
-func (c *Client) ReportAudienceAgeV2Api() *api.ReportAudienceAgeV2ApiService {
-	return c.ApiClient.ReportAudienceAgeV2Api
-}
-
-func (c *Client) ReportAudienceAwemeListV2Api() *api.ReportAudienceAwemeListV2ApiService {
-	return c.ApiClient.ReportAudienceAwemeListV2Api
-}
-
-func (c *Client) ReportAudienceCityV2Api() *api.ReportAudienceCityV2ApiService {
-	return c.ApiClient.ReportAudienceCityV2Api
-}
-
-func (c *Client) ReportAudienceGenderV2Api() *api.ReportAudienceGenderV2ApiService {
-	return c.ApiClient.ReportAudienceGenderV2Api
-}
-
-func (c *Client) ReportAudienceInterestActionListV2Api() *api.ReportAudienceInterestActionListV2ApiService {
-	return c.ApiClient.ReportAudienceInterestActionListV2Api
-}
-
-func (c *Client) ReportAudienceProvinceV2Api() *api.ReportAudienceProvinceV2ApiService {
-	return c.ApiClient.ReportAudienceProvinceV2Api
 }
 
 func (c *Client) ReportBrandAdGetV30Api() *api.ReportBrandAdGetV30ApiService {
@@ -3085,14 +2953,6 @@ func (c *Client) ReportBrandDataV30Api() *api.ReportBrandDataV30ApiService {
 
 func (c *Client) ReportBusinessPlatformStardeliveryTaskVideoDataGetV30Api() *api.ReportBusinessPlatformStardeliveryTaskVideoDataGetV30ApiService {
 	return c.ApiClient.ReportBusinessPlatformStardeliveryTaskVideoDataGetV30Api
-}
-
-func (c *Client) ReportCampaignGetV2Api() *api.ReportCampaignGetV2ApiService {
-	return c.ApiClient.ReportCampaignGetV2Api
-}
-
-func (c *Client) ReportCreativeGetV2Api() *api.ReportCreativeGetV2ApiService {
-	return c.ApiClient.ReportCreativeGetV2Api
 }
 
 func (c *Client) ReportCustomAsyncTaskCreateV30Api() *api.ReportCustomAsyncTaskCreateV30ApiService {
@@ -3171,24 +3031,12 @@ func (c *Client) ReportRtaGetV2Api() *api.ReportRtaGetV2ApiService {
 	return c.ApiClient.ReportRtaGetV2Api
 }
 
-func (c *Client) ReportRubeexGetV2Api() *api.ReportRubeexGetV2ApiService {
-	return c.ApiClient.ReportRubeexGetV2Api
-}
-
-func (c *Client) ReportSitePageV2Api() *api.ReportSitePageV2ApiService {
-	return c.ApiClient.ReportSitePageV2Api
-}
-
 func (c *Client) ReportStardeliveryTaskDataGetV30Api() *api.ReportStardeliveryTaskDataGetV30ApiService {
 	return c.ApiClient.ReportStardeliveryTaskDataGetV30Api
 }
 
 func (c *Client) ReportStardeliveryTaskVideoDataGetV30Api() *api.ReportStardeliveryTaskVideoDataGetV30ApiService {
 	return c.ApiClient.ReportStardeliveryTaskVideoDataGetV30Api
-}
-
-func (c *Client) ReportVideoFrameGetV2Api() *api.ReportVideoFrameGetV2ApiService {
-	return c.ApiClient.ReportVideoFrameGetV2Api
 }
 
 func (c *Client) ScheduleResultGetV30Api() *api.ScheduleResultGetV30ApiService {
@@ -3333,14 +3181,6 @@ func (c *Client) StarAttributeUserEventFeedbackV2Api() *api.StarAttributeUserEve
 
 func (c *Client) StarAttributeUserInfoFeedbackV2Api() *api.StarAttributeUserInfoFeedbackV2ApiService {
 	return c.ApiClient.StarAttributeUserInfoFeedbackV2Api
-}
-
-func (c *Client) StarBillGetPendingV2Api() *api.StarBillGetPendingV2ApiService {
-	return c.ApiClient.StarBillGetPendingV2Api
-}
-
-func (c *Client) StarBillPayV2Api() *api.StarBillPayV2ApiService {
-	return c.ApiClient.StarBillPayV2Api
 }
 
 func (c *Client) StarBrandCategoryListV2Api() *api.StarBrandCategoryListV2ApiService {
@@ -3631,24 +3471,12 @@ func (c *Client) StarMcnRecuritProviderGetTaskOrderListGetV2Api() *api.StarMcnRe
 	return c.ApiClient.StarMcnRecuritProviderGetTaskOrderListGetV2Api
 }
 
-func (c *Client) StarOrderApproveResourceV2Api() *api.StarOrderApproveResourceV2ApiService {
-	return c.ApiClient.StarOrderApproveResourceV2Api
-}
-
-func (c *Client) StarOrderDemanderCancelV2Api() *api.StarOrderDemanderCancelV2ApiService {
-	return c.ApiClient.StarOrderDemanderCancelV2Api
-}
-
 func (c *Client) StarOrderDetailV2Api() *api.StarOrderDetailV2ApiService {
 	return c.ApiClient.StarOrderDetailV2Api
 }
 
 func (c *Client) StarOrderFinishV2Api() *api.StarOrderFinishV2ApiService {
 	return c.ApiClient.StarOrderFinishV2Api
-}
-
-func (c *Client) StarOrderGetCancelAmountV2Api() *api.StarOrderGetCancelAmountV2ApiService {
-	return c.ApiClient.StarOrderGetCancelAmountV2Api
 }
 
 func (c *Client) StarOrderGetComponentV2Api() *api.StarOrderGetComponentV2ApiService {
@@ -3675,20 +3503,16 @@ func (c *Client) StarOrderListByCampaignV2Api() *api.StarOrderListByCampaignV2Ap
 	return c.ApiClient.StarOrderListByCampaignV2Api
 }
 
+func (c *Client) StarOrderPicGetV2Api() *api.StarOrderPicGetV2ApiService {
+	return c.ApiClient.StarOrderPicGetV2Api
+}
+
 func (c *Client) StarOrderPublishResourceV2Api() *api.StarOrderPublishResourceV2ApiService {
 	return c.ApiClient.StarOrderPublishResourceV2Api
 }
 
 func (c *Client) StarOrderPushResourceV2Api() *api.StarOrderPushResourceV2ApiService {
 	return c.ApiClient.StarOrderPushResourceV2Api
-}
-
-func (c *Client) StarOrderRejectResourceV2Api() *api.StarOrderRejectResourceV2ApiService {
-	return c.ApiClient.StarOrderRejectResourceV2Api
-}
-
-func (c *Client) StarOrderReplyAuthorCancelV2Api() *api.StarOrderReplyAuthorCancelV2ApiService {
-	return c.ApiClient.StarOrderReplyAuthorCancelV2Api
 }
 
 func (c *Client) StarOrderUpdateV2Api() *api.StarOrderUpdateV2ApiService {
@@ -3767,10 +3591,6 @@ func (c *Client) StarVasAppendOrderToBoostItemGroupV2Api() *api.StarVasAppendOrd
 	return c.ApiClient.StarVasAppendOrderToBoostItemGroupV2Api
 }
 
-func (c *Client) StarVasCancelBoostItemGroupV2Api() *api.StarVasCancelBoostItemGroupV2ApiService {
-	return c.ApiClient.StarVasCancelBoostItemGroupV2Api
-}
-
 func (c *Client) StarVasCreateBoostItemGroupV2Api() *api.StarVasCreateBoostItemGroupV2ApiService {
 	return c.ApiClient.StarVasCreateBoostItemGroupV2Api
 }
@@ -3787,18 +3607,6 @@ func (c *Client) StarVasGetBoostItemGroupDetailV2Api() *api.StarVasGetBoostItemG
 	return c.ApiClient.StarVasGetBoostItemGroupDetailV2Api
 }
 
-func (c *Client) StarVasGetCommonAuthorPackageListV2Api() *api.StarVasGetCommonAuthorPackageListV2ApiService {
-	return c.ApiClient.StarVasGetCommonAuthorPackageListV2Api
-}
-
-func (c *Client) StarVasGetExportBoostItemGroupResultV2Api() *api.StarVasGetExportBoostItemGroupResultV2ApiService {
-	return c.ApiClient.StarVasGetExportBoostItemGroupResultV2Api
-}
-
-func (c *Client) StarVasSubmitExportBoostItemGroupDataV2Api() *api.StarVasSubmitExportBoostItemGroupDataV2ApiService {
-	return c.ApiClient.StarVasSubmitExportBoostItemGroupDataV2Api
-}
-
 func (c *Client) StardeliveryTaskAuthorDetailV30Api() *api.StardeliveryTaskAuthorDetailV30ApiService {
 	return c.ApiClient.StardeliveryTaskAuthorDetailV30Api
 }
@@ -3811,24 +3619,12 @@ func (c *Client) StardeliveryTaskAuthorVideoDetailV30Api() *api.StardeliveryTask
 	return c.ApiClient.StardeliveryTaskAuthorVideoDetailV30Api
 }
 
-func (c *Client) StardeliveryTaskBudgetUpdateV30Api() *api.StardeliveryTaskBudgetUpdateV30ApiService {
-	return c.ApiClient.StardeliveryTaskBudgetUpdateV30Api
-}
-
-func (c *Client) StardeliveryTaskCancelV30Api() *api.StardeliveryTaskCancelV30ApiService {
-	return c.ApiClient.StardeliveryTaskCancelV30Api
-}
-
 func (c *Client) StardeliveryTaskDetailV30Api() *api.StardeliveryTaskDetailV30ApiService {
 	return c.ApiClient.StardeliveryTaskDetailV30Api
 }
 
 func (c *Client) StardeliveryTaskListV30Api() *api.StardeliveryTaskListV30ApiService {
 	return c.ApiClient.StardeliveryTaskListV30Api
-}
-
-func (c *Client) StardeliveryTaskPostEndTimeUpdateV30Api() *api.StardeliveryTaskPostEndTimeUpdateV30ApiService {
-	return c.ApiClient.StardeliveryTaskPostEndTimeUpdateV30Api
 }
 
 func (c *Client) StardeliveryTaskShareV30Api() *api.StardeliveryTaskShareV30ApiService {
@@ -3853,6 +3649,14 @@ func (c *Client) StdProjectCreateV30Api() *api.StdProjectCreateV30ApiService {
 
 func (c *Client) StdProjectListV30Api() *api.StdProjectListV30ApiService {
 	return c.ApiClient.StdProjectListV30Api
+}
+
+func (c *Client) StdProjectPrecheckCreateV30Api() *api.StdProjectPrecheckCreateV30ApiService {
+	return c.ApiClient.StdProjectPrecheckCreateV30Api
+}
+
+func (c *Client) StdProjectPrecheckDiagnosisGetV30Api() *api.StdProjectPrecheckDiagnosisGetV30ApiService {
+	return c.ApiClient.StdProjectPrecheckDiagnosisGetV30Api
 }
 
 func (c *Client) StdProjectUpdateV30Api() *api.StdProjectUpdateV30ApiService {
@@ -3921,18 +3725,6 @@ func (c *Client) ToolsAgreementListV30Api() *api.ToolsAgreementListV30ApiService
 
 func (c *Client) ToolsAigcMaterialGetV2Api() *api.ToolsAigcMaterialGetV2ApiService {
 	return c.ApiClient.ToolsAigcMaterialGetV2Api
-}
-
-func (c *Client) ToolsAipThirdSiteCreateV2Api() *api.ToolsAipThirdSiteCreateV2ApiService {
-	return c.ApiClient.ToolsAipThirdSiteCreateV2Api
-}
-
-func (c *Client) ToolsAipThirdSiteGetV2Api() *api.ToolsAipThirdSiteGetV2ApiService {
-	return c.ApiClient.ToolsAipThirdSiteGetV2Api
-}
-
-func (c *Client) ToolsAipThirdSiteUpdateV2Api() *api.ToolsAipThirdSiteUpdateV2ApiService {
-	return c.ApiClient.ToolsAipThirdSiteUpdateV2Api
 }
 
 func (c *Client) ToolsAppIosListV2Api() *api.ToolsAppIosListV2ApiService {
@@ -4255,10 +4047,6 @@ func (c *Client) ToolsCommentReplyV30Api() *api.ToolsCommentReplyV30ApiService {
 	return c.ApiClient.ToolsCommentReplyV30Api
 }
 
-func (c *Client) ToolsCommentStickOnTopV30Api() *api.ToolsCommentStickOnTopV30ApiService {
-	return c.ApiClient.ToolsCommentStickOnTopV30Api
-}
-
 func (c *Client) ToolsCommentTermsBannedAddV30Api() *api.ToolsCommentTermsBannedAddV30ApiService {
 	return c.ApiClient.ToolsCommentTermsBannedAddV30Api
 }
@@ -4293,6 +4081,18 @@ func (c *Client) ToolsDownloadPackageGetV2Api() *api.ToolsDownloadPackageGetV2Ap
 
 func (c *Client) ToolsDownloadPackageParseV2Api() *api.ToolsDownloadPackageParseV2ApiService {
 	return c.ApiClient.ToolsDownloadPackageParseV2Api
+}
+
+func (c *Client) ToolsEbpAiInteractiveDeleteV30Api() *api.ToolsEbpAiInteractiveDeleteV30ApiService {
+	return c.ApiClient.ToolsEbpAiInteractiveDeleteV30Api
+}
+
+func (c *Client) ToolsEbpAiInteractiveListV30Api() *api.ToolsEbpAiInteractiveListV30ApiService {
+	return c.ApiClient.ToolsEbpAiInteractiveListV30Api
+}
+
+func (c *Client) ToolsEbpAiInteractiveUploadV30Api() *api.ToolsEbpAiInteractiveUploadV30ApiService {
+	return c.ApiClient.ToolsEbpAiInteractiveUploadV30Api
 }
 
 func (c *Client) ToolsEbpAppDetailV30Api() *api.ToolsEbpAppDetailV30ApiService {
@@ -4429,6 +4229,14 @@ func (c *Client) ToolsEbpVideoAttributesListV30Api() *api.ToolsEbpVideoAttribute
 
 func (c *Client) ToolsEbpVideoDeleteV30Api() *api.ToolsEbpVideoDeleteV30ApiService {
 	return c.ApiClient.ToolsEbpVideoDeleteV30Api
+}
+
+func (c *Client) ToolsEbpVideoTagsListV30Api() *api.ToolsEbpVideoTagsListV30ApiService {
+	return c.ApiClient.ToolsEbpVideoTagsListV30Api
+}
+
+func (c *Client) ToolsEbpVideoTagsUpdateV30Api() *api.ToolsEbpVideoTagsUpdateV30ApiService {
+	return c.ApiClient.ToolsEbpVideoTagsUpdateV30Api
 }
 
 func (c *Client) ToolsEbpVideoUpdateV30Api() *api.ToolsEbpVideoUpdateV30ApiService {
@@ -4671,10 +4479,6 @@ func (c *Client) ToolsPioneerProgramAttachmentUploadV2Api() *api.ToolsPioneerPro
 	return c.ApiClient.ToolsPioneerProgramAttachmentUploadV2Api
 }
 
-func (c *Client) ToolsPlayableCloudGameListV2Api() *api.ToolsPlayableCloudGameListV2ApiService {
-	return c.ApiClient.ToolsPlayableCloudGameListV2Api
-}
-
 func (c *Client) ToolsPlayableCreateV2Api() *api.ToolsPlayableCreateV2ApiService {
 	return c.ApiClient.ToolsPlayableCreateV2Api
 }
@@ -4875,26 +4679,6 @@ func (c *Client) ToolsSiteReadV2Api() *api.ToolsSiteReadV2ApiService {
 	return c.ApiClient.ToolsSiteReadV2Api
 }
 
-func (c *Client) ToolsSiteTemplateCreateV2Api() *api.ToolsSiteTemplateCreateV2ApiService {
-	return c.ApiClient.ToolsSiteTemplateCreateV2Api
-}
-
-func (c *Client) ToolsSiteTemplateGetV2Api() *api.ToolsSiteTemplateGetV2ApiService {
-	return c.ApiClient.ToolsSiteTemplateGetV2Api
-}
-
-func (c *Client) ToolsSiteTemplatePicUrlGetV2Api() *api.ToolsSiteTemplatePicUrlGetV2ApiService {
-	return c.ApiClient.ToolsSiteTemplatePicUrlGetV2Api
-}
-
-func (c *Client) ToolsSiteTemplatePreviewV2Api() *api.ToolsSiteTemplatePreviewV2ApiService {
-	return c.ApiClient.ToolsSiteTemplatePreviewV2Api
-}
-
-func (c *Client) ToolsSiteTemplateSiteCreateV2Api() *api.ToolsSiteTemplateSiteCreateV2ApiService {
-	return c.ApiClient.ToolsSiteTemplateSiteCreateV2Api
-}
-
 func (c *Client) ToolsSiteUpdateStatusV2Api() *api.ToolsSiteUpdateStatusV2ApiService {
 	return c.ApiClient.ToolsSiteUpdateStatusV2Api
 }
@@ -4903,12 +4687,8 @@ func (c *Client) ToolsSiteUpdateV2Api() *api.ToolsSiteUpdateV2ApiService {
 	return c.ApiClient.ToolsSiteUpdateV2Api
 }
 
-func (c *Client) ToolsStarTaskSettlementConfigV2Api() *api.ToolsStarTaskSettlementConfigV2ApiService {
-	return c.ApiClient.ToolsStarTaskSettlementConfigV2Api
-}
-
-func (c *Client) ToolsStarTaskTitleTopicGetV2Api() *api.ToolsStarTaskTitleTopicGetV2ApiService {
-	return c.ApiClient.ToolsStarTaskTitleTopicGetV2Api
+func (c *Client) ToolsStdSettingTemplateGetV30Api() *api.ToolsStdSettingTemplateGetV30ApiService {
+	return c.ApiClient.ToolsStdSettingTemplateGetV30Api
 }
 
 func (c *Client) ToolsSuggestBudgetGetV30Api() *api.ToolsSuggestBudgetGetV30ApiService {
@@ -5009,26 +4789,6 @@ func (c *Client) ToolsWechatGameCreateV30Api() *api.ToolsWechatGameCreateV30ApiS
 
 func (c *Client) ToolsWechatGameListV30Api() *api.ToolsWechatGameListV30ApiService {
 	return c.ApiClient.ToolsWechatGameListV30Api
-}
-
-func (c *Client) UbaToolAdCreateCreateV10Api() *api.UbaToolAdCreateCreateV10ApiService {
-	return c.ApiClient.UbaToolAdCreateCreateV10Api
-}
-
-func (c *Client) UbaToolMidAdListV10Api() *api.UbaToolMidAdListV10ApiService {
-	return c.ApiClient.UbaToolMidAdListV10Api
-}
-
-func (c *Client) UbaToolPredUpdateV10Api() *api.UbaToolPredUpdateV10ApiService {
-	return c.ApiClient.UbaToolPredUpdateV10Api
-}
-
-func (c *Client) UbaToolRitUpdateV10Api() *api.UbaToolRitUpdateV10ApiService {
-	return c.ApiClient.UbaToolRitUpdateV10Api
-}
-
-func (c *Client) UbaToolStopUpdateV10Api() *api.UbaToolStopUpdateV10ApiService {
-	return c.ApiClient.UbaToolStopUpdateV10Api
 }
 
 func (c *Client) UniProjectAwemeAuthorizedGetV30Api() *api.UniProjectAwemeAuthorizedGetV30ApiService {

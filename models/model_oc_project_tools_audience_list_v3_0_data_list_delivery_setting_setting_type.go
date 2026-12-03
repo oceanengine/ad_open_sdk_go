@@ -10,7 +10,7 @@ Oceanengine Open Api
 
 package models
 
-// OcProjectToolsAudienceListV30DataListDeliverySettingSettingType
+// OcProjectToolsAudienceListV30DataListDeliverySettingSettingType 调控出价设置类型
 type OcProjectToolsAudienceListV30DataListDeliverySettingSettingType string
 
 // List of oc_project_tools_audience_list_v3.0_data_list_delivery_setting_setting_type

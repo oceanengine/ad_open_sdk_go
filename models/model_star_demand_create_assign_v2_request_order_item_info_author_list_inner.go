@@ -19,6 +19,6 @@ type StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInner struct {
 	MktApiAuthorOrderCustomizedItem *StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInnerMktApiAuthorOrderCustomizedItem `json:"mkt_api_author_order_customized_item,omitempty"`
 	// 任务时长，直播任务使用
 	OrderTimeSpan *int64 `json:"order_time_span,omitempty"`
-	// 任务类型枚举  [video_type]仅限以下 (1)：1-20s视频； (2)：21-60s视频； (71)：60s+视频
+	// 任务类型枚举：1=1-20s视频；2=21-60s视频；71=60s以上视频；130=抖音图文
 	VideoType int64 `json:"video_type"`
 }

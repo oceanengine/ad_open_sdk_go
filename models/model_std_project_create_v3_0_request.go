@@ -79,8 +79,10 @@ type StdProjectCreateV30Request struct {
 	//
 	ProductId *int64 `json:"product_id,omitempty"`
 	//
-	ProductPlatformId *int64                                      `json:"product_platform_id,omitempty"`
-	ProjectMaterials  *StdProjectCreateV30RequestProjectMaterials `json:"project_materials,omitempty"`
+	ProductPlatformId *int64 `json:"product_platform_id,omitempty"`
+	//
+	ProductQualId    *string                                     `json:"product_qual_id,omitempty"`
+	ProjectMaterials *StdProjectCreateV30RequestProjectMaterials `json:"project_materials,omitempty"`
 	//
 	QuickAppId *int64 `json:"quick_app_id,omitempty"`
 	//

@@ -42,7 +42,7 @@ var (
 	queryDescape    = strings.NewReplacer("%5B", "[", "%5D", "]")
 )
 
-// APIClient manages communication with the Oceanengine Open Api API v1.1.98
+// APIClient manages communication with the Oceanengine Open Api API v1.1.99
 // In most cases there should be only one, shared, APIClient.
 type APIClient struct {
 	Cfg    *config.Configuration
@@ -61,21 +61,15 @@ type APIClient struct {
 
 	AdConvertSignalV2Api *AdConvertSignalV2ApiService
 
-	AdCostProtectStatusGetV2Api *AdCostProtectStatusGetV2ApiService
-
 	AdGetV2Api *AdGetV2ApiService
-
-	AdRejectReasonV2Api *AdRejectReasonV2ApiService
 
 	AdShopInfoUpdateV30Api *AdShopInfoUpdateV30ApiService
 
 	AdUdUpdateV2Api *AdUdUpdateV2ApiService
 
-	AdUpdateBidV2Api *AdUpdateBidV2ApiService
-
-	AdUpdateBudgetV2Api *AdUpdateBudgetV2ApiService
-
 	AdvConvertOleConvertV2Api *AdvConvertOleConvertV2ApiService
+
+	AdvertiserAdvInfoListV2Api *AdvertiserAdvInfoListV2ApiService
 
 	AdvertiserAttachmentUploadV30Api *AdvertiserAttachmentUploadV30ApiService
 
@@ -86,8 +80,6 @@ type APIClient struct {
 	AdvertiserAvatarUploadV2Api *AdvertiserAvatarUploadV2ApiService
 
 	AdvertiserBudgetGetV2Api *AdvertiserBudgetGetV2ApiService
-
-	AdvertiserCancelableGetV2Api *AdvertiserCancelableGetV2ApiService
 
 	AdvertiserDeliveryPkgConfigV30Api *AdvertiserDeliveryPkgConfigV30ApiService
 
@@ -183,25 +175,7 @@ type APIClient struct {
 
 	AgentTransferTransactionRecordV2Api *AgentTransferTransactionRecordV2ApiService
 
-	AicElementDeleteV30Api *AicElementDeleteV30ApiService
-
 	AicElementGetV30Api *AicElementGetV30ApiService
-
-	AicElementUpdateV30Api *AicElementUpdateV30ApiService
-
-	AicElementUploadV30Api *AicElementUploadV30ApiService
-
-	AicImageMixcutCreateV30Api *AicImageMixcutCreateV30ApiService
-
-	AicMaterialGetV30Api *AicMaterialGetV30ApiService
-
-	AicMaterialPushV30Api *AicMaterialPushV30ApiService
-
-	AicMixcutTaskResultGetV30Api *AicMixcutTaskResultGetV30ApiService
-
-	AicMixcutTaskSaveV30Api *AicMixcutTaskSaveV30ApiService
-
-	AicVideoMixcutCreateV30Api *AicVideoMixcutCreateV30ApiService
 
 	AnalyticsAttributionV30Api *AnalyticsAttributionV30ApiService
 
@@ -281,8 +255,6 @@ type APIClient struct {
 
 	BrandFileVideoUploadV30Api *BrandFileVideoUploadV30ApiService
 
-	BrandKnowledgeQaGetV30Api *BrandKnowledgeQaGetV30ApiService
-
 	BrandMaAccountListV30Api *BrandMaAccountListV30ApiService
 
 	BrandMaHalfSelfAdInfoGetV30Api *BrandMaHalfSelfAdInfoGetV30ApiService
@@ -345,13 +317,7 @@ type APIClient struct {
 
 	BusinessPlatformPartnerOrganizationListV2Api *BusinessPlatformPartnerOrganizationListV2ApiService
 
-	CampaignCreateV2Api *CampaignCreateV2ApiService
-
 	CampaignGetV2Api *CampaignGetV2ApiService
-
-	CampaignUpdateStatusV2Api *CampaignUpdateStatusV2ApiService
-
-	CampaignUpdateV2Api *CampaignUpdateV2ApiService
 
 	CarouselAdGetV2Api *CarouselAdGetV2ApiService
 
@@ -412,8 +378,6 @@ type APIClient struct {
 	ChargeContractListV30Api *ChargeContractListV30ApiService
 
 	ChargeInfoOrderNoGetV30Api *ChargeInfoOrderNoGetV30ApiService
-
-	ChargeInfoPaymentVoucherGetV30Api *ChargeInfoPaymentVoucherGetV30ApiService
 
 	ChargeListV30Api *ChargeListV30ApiService
 
@@ -484,22 +448,6 @@ type APIClient struct {
 	CreateStatementInvoiceV2Api *CreateStatementInvoiceV2ApiService
 
 	CreateStatementV2Api *CreateStatementV2ApiService
-
-	CreativeCustomCreativeCreateV2Api *CreativeCustomCreativeCreateV2ApiService
-
-	CreativeCustomCreativeUpdateV2Api *CreativeCustomCreativeUpdateV2ApiService
-
-	CreativeDetailGetV30Api *CreativeDetailGetV30ApiService
-
-	CreativeGetV2Api *CreativeGetV2ApiService
-
-	CreativeProceduralCreativeCreateV2Api *CreativeProceduralCreativeCreateV2ApiService
-
-	CreativeProceduralCreativeUpdateV2Api *CreativeProceduralCreativeUpdateV2ApiService
-
-	CreativeRejectReasonV2Api *CreativeRejectReasonV2ApiService
-
-	CreativeStrategyListV2Api *CreativeStrategyListV2ApiService
 
 	CustomerCenterAccountListV30Api *CustomerCenterAccountListV30ApiService
 
@@ -578,8 +526,6 @@ type APIClient struct {
 	DpaAlbumCreateV30Api *DpaAlbumCreateV30ApiService
 
 	DpaAlbumStatusGetV30Api *DpaAlbumStatusGetV30ApiService
-
-	DpaAssetV2DetailReadV2Api *DpaAssetV2DetailReadV2ApiService
 
 	DpaAssetV2ListV2Api *DpaAssetV2ListV2ApiService
 
@@ -691,19 +637,11 @@ type APIClient struct {
 
 	EventManagerAssetsCreateV2Api *EventManagerAssetsCreateV2ApiService
 
-	EventManagerAuthAddPublicKeyV2Api *EventManagerAuthAddPublicKeyV2ApiService
-
 	EventManagerAuthDelPublicKeyV2Api *EventManagerAuthDelPublicKeyV2ApiService
 
 	EventManagerAuthDisableV2Api *EventManagerAuthDisableV2ApiService
 
-	EventManagerAuthEnableV2Api *EventManagerAuthEnableV2ApiService
-
-	EventManagerAuthGetAllPublicKeysV2Api *EventManagerAuthGetAllPublicKeysV2ApiService
-
 	EventManagerAuthGetAuthStatusV2Api *EventManagerAuthGetAuthStatusV2ApiService
-
-	EventManagerAuthGetPublicKeyV2Api *EventManagerAuthGetPublicKeyV2ApiService
 
 	EventManagerAvailableEventsGetV2Api *EventManagerAvailableEventsGetV2ApiService
 
@@ -825,8 +763,6 @@ type APIClient struct {
 
 	GoingGlobalUpdateV30Api *GoingGlobalUpdateV30ApiService
 
-	IdTypeGetV10Api *IdTypeGetV10ApiService
-
 	InvoiceApplyOrderCreateV30Api *InvoiceApplyOrderCreateV30ApiService
 
 	InvoiceApplyOrderListV30Api *InvoiceApplyOrderListV30ApiService
@@ -839,11 +775,7 @@ type APIClient struct {
 
 	IosAppListV30Api *IosAppListV30ApiService
 
-	KeywordCreateV2V2Api *KeywordCreateV2V2ApiService
-
 	KeywordCreateV30Api *KeywordCreateV30ApiService
-
-	KeywordDeleteV2V2Api *KeywordDeleteV2V2ApiService
 
 	KeywordDeleteV30Api *KeywordDeleteV30ApiService
 
@@ -852,8 +784,6 @@ type APIClient struct {
 	KeywordGetV2Api *KeywordGetV2ApiService
 
 	KeywordListV30Api *KeywordListV30ApiService
-
-	KeywordUpdateV2V2Api *KeywordUpdateV2V2ApiService
 
 	KeywordUpdateV30Api *KeywordUpdateV30ApiService
 
@@ -879,19 +809,23 @@ type APIClient struct {
 
 	LocalBudgetUpdateV30Api *LocalBudgetUpdateV30ApiService
 
+	LocalCarouselUpdateV30Api *LocalCarouselUpdateV30ApiService
+
 	LocalChargeListV30Api *LocalChargeListV30ApiService
 
 	LocalChargeResultV30Api *LocalChargeResultV30ApiService
 
 	LocalChargeSubmitV30Api *LocalChargeSubmitV30ApiService
 
+	LocalCognaGetV30Api *LocalCognaGetV30ApiService
+
+	LocalCommonAbilityGetV30Api *LocalCommonAbilityGetV30ApiService
+
 	LocalConsultAwameListGetV30Api *LocalConsultAwameListGetV30ApiService
 
 	LocalCustomAudienceGetV30Api *LocalCustomAudienceGetV30ApiService
 
 	LocalDeliveryQualificationListV30Api *LocalDeliveryQualificationListV30ApiService
-
-	LocalDiagnosisResultGetV30Api *LocalDiagnosisResultGetV30ApiService
 
 	LocalFileCarouselListV30Api *LocalFileCarouselListV30ApiService
 
@@ -919,6 +853,8 @@ type APIClient struct {
 
 	LocalImUploadImageV30Api *LocalImUploadImageV30ApiService
 
+	LocalImageGetV30Api *LocalImageGetV30ApiService
+
 	LocalImageUploadV30Api *LocalImageUploadV30ApiService
 
 	LocalInterestCategoryV30Api *LocalInterestCategoryV30ApiService
@@ -929,6 +865,10 @@ type APIClient struct {
 
 	LocalLifeAdvertiserListV30Api *LocalLifeAdvertiserListV30ApiService
 
+	LocalLocalCdpOperatorUpdateV30Api *LocalLocalCdpOperatorUpdateV30ApiService
+
+	LocalLocalCdpReaderGetV30Api *LocalLocalCdpReaderGetV30ApiService
+
 	LocalMarketPageGetV30Api *LocalMarketPageGetV30ApiService
 
 	LocalMarketPageListGetV30Api *LocalMarketPageListGetV30ApiService
@@ -937,9 +877,13 @@ type APIClient struct {
 
 	LocalOcMaterialGetV30Api *LocalOcMaterialGetV30ApiService
 
+	LocalOcProjectCreateV30Api *LocalOcProjectCreateV30ApiService
+
 	LocalOcProjectGetV30Api *LocalOcProjectGetV30ApiService
 
 	LocalOcProjectListV30Api *LocalOcProjectListV30ApiService
+
+	LocalOcProjectUpdateV30Api *LocalOcProjectUpdateV30ApiService
 
 	LocalPoiGetV30Api *LocalPoiGetV30ApiService
 
@@ -979,6 +923,8 @@ type APIClient struct {
 
 	LocalQualificationGetV30Api *LocalQualificationGetV30ApiService
 
+	LocalRenderMcpAppGetV30Api *LocalRenderMcpAppGetV30ApiService
+
 	LocalReportAccountGetV30Api *LocalReportAccountGetV30ApiService
 
 	LocalReportAudienceGetV30Api *LocalReportAudienceGetV30ApiService
@@ -995,7 +941,13 @@ type APIClient struct {
 
 	MajordomoAdvertiserSelectV2Api *MajordomoAdvertiserSelectV2ApiService
 
+	MaterialDuplicateRiskGetV30Api *MaterialDuplicateRiskGetV30ApiService
+
+	MaterialPackageGetV10Api *MaterialPackageGetV10ApiService
+
 	MaterialStatusUpdateV30Api *MaterialStatusUpdateV30ApiService
+
+	MaterialSubjectCanUseGetV30Api *MaterialSubjectCanUseGetV30ApiService
 
 	NativeAnchorCreateV30Api *NativeAnchorCreateV30ApiService
 
@@ -1018,6 +970,8 @@ type APIClient struct {
 	Oauth2AppAccessTokenApi *Oauth2AppAccessTokenApiService
 
 	Oauth2RefreshTokenApi *Oauth2RefreshTokenApiService
+
+	Oauth2RefreshTokenForPublicClientUpdateApi *Oauth2RefreshTokenForPublicClientUpdateApiService
 
 	Oauth2RenewTokenApi *Oauth2RenewTokenApiService
 
@@ -1069,21 +1023,13 @@ type APIClient struct {
 
 	OpenMaterialAuditProSubmitV30Api *OpenMaterialAuditProSubmitV30ApiService
 
-	Paycnt7rStopDecisionGetV10Api *Paycnt7rStopDecisionGetV10ApiService
-
-	PaycntStopDecisionGetV10Api *PaycntStopDecisionGetV10ApiService
-
 	PenaltyTaskGetV30Api *PenaltyTaskGetV30ApiService
 
 	PrepayChargeGenerateFixRemiattanceCodeCreateV30Api *PrepayChargeGenerateFixRemiattanceCodeCreateV30ApiService
 
 	PrepayChargeGenerateRemittanceCodeCreateV30Api *PrepayChargeGenerateRemittanceCodeCreateV30ApiService
 
-	ProjectAdsListV10Api *ProjectAdsListV10ApiService
-
 	ProjectBudgetUpdateV30Api *ProjectBudgetUpdateV30ApiService
-
-	ProjectColdStartDecisionGetV10Api *ProjectColdStartDecisionGetV10ApiService
 
 	ProjectCostIssueDiagnosisGetV10Api *ProjectCostIssueDiagnosisGetV10ApiService
 
@@ -1096,8 +1042,6 @@ type APIClient struct {
 	ProjectDeepCpaBidUpdateV30Api *ProjectDeepCpaBidUpdateV30ApiService
 
 	ProjectDeleteV30Api *ProjectDeleteV30ApiService
-
-	ProjectDeliveryUpdateV10Api *ProjectDeliveryUpdateV10ApiService
 
 	ProjectListV30Api *ProjectListV30ApiService
 
@@ -1114,12 +1058,6 @@ type APIClient struct {
 	ProjectVolumeDropDiagnosisGetV10Api *ProjectVolumeDropDiagnosisGetV10ApiService
 
 	ProjectWeekScheduleUpdateV30Api *ProjectWeekScheduleUpdateV30ApiService
-
-	PromotionAidGetV30Api *PromotionAidGetV30ApiService
-
-	PromotionAutoGenerateConfigCreateV30Api *PromotionAutoGenerateConfigCreateV30ApiService
-
-	PromotionAutoGenerateConfigGetV30Api *PromotionAutoGenerateConfigGetV30ApiService
 
 	PromotionBidUpdateV30Api *PromotionBidUpdateV30ApiService
 
@@ -1210,6 +1148,8 @@ type APIClient struct {
 	QianchuanAudienceCreateByFileV10Api *QianchuanAudienceCreateByFileV10ApiService
 
 	QianchuanAudienceDeleteV10Api *QianchuanAudienceDeleteV10ApiService
+
+	QianchuanAudienceDiagnosisGetV10Api *QianchuanAudienceDiagnosisGetV10ApiService
 
 	QianchuanAudienceFilePartUploadV10Api *QianchuanAudienceFilePartUploadV10ApiService
 
@@ -1391,6 +1331,14 @@ type APIClient struct {
 
 	QianchuanRoiGoalUpdateV10Api *QianchuanRoiGoalUpdateV10ApiService
 
+	QianchuanScenarioCreateV10Api *QianchuanScenarioCreateV10ApiService
+
+	QianchuanScenarioExecuteCreateV10Api *QianchuanScenarioExecuteCreateV10ApiService
+
+	QianchuanScenarioInputSchemaCreateV10Api *QianchuanScenarioInputSchemaCreateV10ApiService
+
+	QianchuanScenarioKnowledgeCreateV10Api *QianchuanScenarioKnowledgeCreateV10ApiService
+
 	QianchuanShopAdvertiserListV10Api *QianchuanShopAdvertiserListV10ApiService
 
 	QianchuanShopAuthorizedGetV10Api *QianchuanShopAuthorizedGetV10ApiService
@@ -1549,23 +1497,9 @@ type APIClient struct {
 
 	RemittanceCodeListV30Api *RemittanceCodeListV30ApiService
 
-	ReportAdGetV2Api *ReportAdGetV2ApiService
-
 	ReportAdvertiserGetV2Api *ReportAdvertiserGetV2ApiService
 
 	ReportAgentGetV2V2Api *ReportAgentGetV2V2ApiService
-
-	ReportAudienceAgeV2Api *ReportAudienceAgeV2ApiService
-
-	ReportAudienceAwemeListV2Api *ReportAudienceAwemeListV2ApiService
-
-	ReportAudienceCityV2Api *ReportAudienceCityV2ApiService
-
-	ReportAudienceGenderV2Api *ReportAudienceGenderV2ApiService
-
-	ReportAudienceInterestActionListV2Api *ReportAudienceInterestActionListV2ApiService
-
-	ReportAudienceProvinceV2Api *ReportAudienceProvinceV2ApiService
 
 	ReportBrandAdGetV30Api *ReportBrandAdGetV30ApiService
 
@@ -1580,10 +1514,6 @@ type APIClient struct {
 	ReportBrandDataV30Api *ReportBrandDataV30ApiService
 
 	ReportBusinessPlatformStardeliveryTaskVideoDataGetV30Api *ReportBusinessPlatformStardeliveryTaskVideoDataGetV30ApiService
-
-	ReportCampaignGetV2Api *ReportCampaignGetV2ApiService
-
-	ReportCreativeGetV2Api *ReportCreativeGetV2ApiService
 
 	ReportCustomAsyncTaskCreateV30Api *ReportCustomAsyncTaskCreateV30ApiService
 
@@ -1623,15 +1553,9 @@ type APIClient struct {
 
 	ReportRtaGetV2Api *ReportRtaGetV2ApiService
 
-	ReportRubeexGetV2Api *ReportRubeexGetV2ApiService
-
-	ReportSitePageV2Api *ReportSitePageV2ApiService
-
 	ReportStardeliveryTaskDataGetV30Api *ReportStardeliveryTaskDataGetV30ApiService
 
 	ReportStardeliveryTaskVideoDataGetV30Api *ReportStardeliveryTaskVideoDataGetV30ApiService
-
-	ReportVideoFrameGetV2Api *ReportVideoFrameGetV2ApiService
 
 	ScheduleResultGetV30Api *ScheduleResultGetV30ApiService
 
@@ -1704,10 +1628,6 @@ type APIClient struct {
 	StarAttributeUserEventFeedbackV2Api *StarAttributeUserEventFeedbackV2ApiService
 
 	StarAttributeUserInfoFeedbackV2Api *StarAttributeUserInfoFeedbackV2ApiService
-
-	StarBillGetPendingV2Api *StarBillGetPendingV2ApiService
-
-	StarBillPayV2Api *StarBillPayV2ApiService
 
 	StarBrandCategoryListV2Api *StarBrandCategoryListV2ApiService
 
@@ -1853,15 +1773,9 @@ type APIClient struct {
 
 	StarMcnRecuritProviderGetTaskOrderListGetV2Api *StarMcnRecuritProviderGetTaskOrderListGetV2ApiService
 
-	StarOrderApproveResourceV2Api *StarOrderApproveResourceV2ApiService
-
-	StarOrderDemanderCancelV2Api *StarOrderDemanderCancelV2ApiService
-
 	StarOrderDetailV2Api *StarOrderDetailV2ApiService
 
 	StarOrderFinishV2Api *StarOrderFinishV2ApiService
-
-	StarOrderGetCancelAmountV2Api *StarOrderGetCancelAmountV2ApiService
 
 	StarOrderGetComponentV2Api *StarOrderGetComponentV2ApiService
 
@@ -1875,13 +1789,11 @@ type APIClient struct {
 
 	StarOrderListByCampaignV2Api *StarOrderListByCampaignV2ApiService
 
+	StarOrderPicGetV2Api *StarOrderPicGetV2ApiService
+
 	StarOrderPublishResourceV2Api *StarOrderPublishResourceV2ApiService
 
 	StarOrderPushResourceV2Api *StarOrderPushResourceV2ApiService
-
-	StarOrderRejectResourceV2Api *StarOrderRejectResourceV2ApiService
-
-	StarOrderReplyAuthorCancelV2Api *StarOrderReplyAuthorCancelV2ApiService
 
 	StarOrderUpdateV2Api *StarOrderUpdateV2ApiService
 
@@ -1921,8 +1833,6 @@ type APIClient struct {
 
 	StarVasAppendOrderToBoostItemGroupV2Api *StarVasAppendOrderToBoostItemGroupV2ApiService
 
-	StarVasCancelBoostItemGroupV2Api *StarVasCancelBoostItemGroupV2ApiService
-
 	StarVasCreateBoostItemGroupV2Api *StarVasCreateBoostItemGroupV2ApiService
 
 	StarVasGetBoostGroupListV2Api *StarVasGetBoostGroupListV2ApiService
@@ -1931,27 +1841,15 @@ type APIClient struct {
 
 	StarVasGetBoostItemGroupDetailV2Api *StarVasGetBoostItemGroupDetailV2ApiService
 
-	StarVasGetCommonAuthorPackageListV2Api *StarVasGetCommonAuthorPackageListV2ApiService
-
-	StarVasGetExportBoostItemGroupResultV2Api *StarVasGetExportBoostItemGroupResultV2ApiService
-
-	StarVasSubmitExportBoostItemGroupDataV2Api *StarVasSubmitExportBoostItemGroupDataV2ApiService
-
 	StardeliveryTaskAuthorDetailV30Api *StardeliveryTaskAuthorDetailV30ApiService
 
 	StardeliveryTaskAuthorVideoAuditV30Api *StardeliveryTaskAuthorVideoAuditV30ApiService
 
 	StardeliveryTaskAuthorVideoDetailV30Api *StardeliveryTaskAuthorVideoDetailV30ApiService
 
-	StardeliveryTaskBudgetUpdateV30Api *StardeliveryTaskBudgetUpdateV30ApiService
-
-	StardeliveryTaskCancelV30Api *StardeliveryTaskCancelV30ApiService
-
 	StardeliveryTaskDetailV30Api *StardeliveryTaskDetailV30ApiService
 
 	StardeliveryTaskListV30Api *StardeliveryTaskListV30ApiService
-
-	StardeliveryTaskPostEndTimeUpdateV30Api *StardeliveryTaskPostEndTimeUpdateV30ApiService
 
 	StardeliveryTaskShareV30Api *StardeliveryTaskShareV30ApiService
 
@@ -1964,6 +1862,10 @@ type APIClient struct {
 	StdProjectCreateV30Api *StdProjectCreateV30ApiService
 
 	StdProjectListV30Api *StdProjectListV30ApiService
+
+	StdProjectPrecheckCreateV30Api *StdProjectPrecheckCreateV30ApiService
+
+	StdProjectPrecheckDiagnosisGetV30Api *StdProjectPrecheckDiagnosisGetV30ApiService
 
 	StdProjectUpdateV30Api *StdProjectUpdateV30ApiService
 
@@ -1998,12 +1900,6 @@ type APIClient struct {
 	ToolsAgreementListV30Api *ToolsAgreementListV30ApiService
 
 	ToolsAigcMaterialGetV2Api *ToolsAigcMaterialGetV2ApiService
-
-	ToolsAipThirdSiteCreateV2Api *ToolsAipThirdSiteCreateV2ApiService
-
-	ToolsAipThirdSiteGetV2Api *ToolsAipThirdSiteGetV2ApiService
-
-	ToolsAipThirdSiteUpdateV2Api *ToolsAipThirdSiteUpdateV2ApiService
 
 	ToolsAppIosListV2Api *ToolsAppIosListV2ApiService
 
@@ -2165,8 +2061,6 @@ type APIClient struct {
 
 	ToolsCommentReplyV30Api *ToolsCommentReplyV30ApiService
 
-	ToolsCommentStickOnTopV30Api *ToolsCommentStickOnTopV30ApiService
-
 	ToolsCommentTermsBannedAddV30Api *ToolsCommentTermsBannedAddV30ApiService
 
 	ToolsCommentTermsBannedDeleteV30Api *ToolsCommentTermsBannedDeleteV30ApiService
@@ -2184,6 +2078,12 @@ type APIClient struct {
 	ToolsDownloadPackageGetV2Api *ToolsDownloadPackageGetV2ApiService
 
 	ToolsDownloadPackageParseV2Api *ToolsDownloadPackageParseV2ApiService
+
+	ToolsEbpAiInteractiveDeleteV30Api *ToolsEbpAiInteractiveDeleteV30ApiService
+
+	ToolsEbpAiInteractiveListV30Api *ToolsEbpAiInteractiveListV30ApiService
+
+	ToolsEbpAiInteractiveUploadV30Api *ToolsEbpAiInteractiveUploadV30ApiService
 
 	ToolsEbpAppDetailV30Api *ToolsEbpAppDetailV30ApiService
 
@@ -2252,6 +2152,10 @@ type APIClient struct {
 	ToolsEbpVideoAttributesListV30Api *ToolsEbpVideoAttributesListV30ApiService
 
 	ToolsEbpVideoDeleteV30Api *ToolsEbpVideoDeleteV30ApiService
+
+	ToolsEbpVideoTagsListV30Api *ToolsEbpVideoTagsListV30ApiService
+
+	ToolsEbpVideoTagsUpdateV30Api *ToolsEbpVideoTagsUpdateV30ApiService
 
 	ToolsEbpVideoUpdateV30Api *ToolsEbpVideoUpdateV30ApiService
 
@@ -2373,8 +2277,6 @@ type APIClient struct {
 
 	ToolsPioneerProgramAttachmentUploadV2Api *ToolsPioneerProgramAttachmentUploadV2ApiService
 
-	ToolsPlayableCloudGameListV2Api *ToolsPlayableCloudGameListV2ApiService
-
 	ToolsPlayableCreateV2Api *ToolsPlayableCreateV2ApiService
 
 	ToolsPlayableGrantResultV2Api *ToolsPlayableGrantResultV2ApiService
@@ -2475,23 +2377,11 @@ type APIClient struct {
 
 	ToolsSiteReadV2Api *ToolsSiteReadV2ApiService
 
-	ToolsSiteTemplateCreateV2Api *ToolsSiteTemplateCreateV2ApiService
-
-	ToolsSiteTemplateGetV2Api *ToolsSiteTemplateGetV2ApiService
-
-	ToolsSiteTemplatePicUrlGetV2Api *ToolsSiteTemplatePicUrlGetV2ApiService
-
-	ToolsSiteTemplatePreviewV2Api *ToolsSiteTemplatePreviewV2ApiService
-
-	ToolsSiteTemplateSiteCreateV2Api *ToolsSiteTemplateSiteCreateV2ApiService
-
 	ToolsSiteUpdateStatusV2Api *ToolsSiteUpdateStatusV2ApiService
 
 	ToolsSiteUpdateV2Api *ToolsSiteUpdateV2ApiService
 
-	ToolsStarTaskSettlementConfigV2Api *ToolsStarTaskSettlementConfigV2ApiService
-
-	ToolsStarTaskTitleTopicGetV2Api *ToolsStarTaskTitleTopicGetV2ApiService
+	ToolsStdSettingTemplateGetV30Api *ToolsStdSettingTemplateGetV30ApiService
 
 	ToolsSuggestBudgetGetV30Api *ToolsSuggestBudgetGetV30ApiService
 
@@ -2542,16 +2432,6 @@ type APIClient struct {
 	ToolsWechatGameCreateV30Api *ToolsWechatGameCreateV30ApiService
 
 	ToolsWechatGameListV30Api *ToolsWechatGameListV30ApiService
-
-	UbaToolAdCreateCreateV10Api *UbaToolAdCreateCreateV10ApiService
-
-	UbaToolMidAdListV10Api *UbaToolMidAdListV10ApiService
-
-	UbaToolPredUpdateV10Api *UbaToolPredUpdateV10ApiService
-
-	UbaToolRitUpdateV10Api *UbaToolRitUpdateV10ApiService
-
-	UbaToolStopUpdateV10Api *UbaToolStopUpdateV10ApiService
 
 	UniProjectAwemeAuthorizedGetV30Api *UniProjectAwemeAuthorizedGetV30ApiService
 
@@ -2611,20 +2491,16 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.AdBillingUniqueIdGetV30Api = (*AdBillingUniqueIdGetV30ApiService)(&c.common)
 	c.AdConvertAttributionQueryCreateV2Api = (*AdConvertAttributionQueryCreateV2ApiService)(&c.common)
 	c.AdConvertSignalV2Api = (*AdConvertSignalV2ApiService)(&c.common)
-	c.AdCostProtectStatusGetV2Api = (*AdCostProtectStatusGetV2ApiService)(&c.common)
 	c.AdGetV2Api = (*AdGetV2ApiService)(&c.common)
-	c.AdRejectReasonV2Api = (*AdRejectReasonV2ApiService)(&c.common)
 	c.AdShopInfoUpdateV30Api = (*AdShopInfoUpdateV30ApiService)(&c.common)
 	c.AdUdUpdateV2Api = (*AdUdUpdateV2ApiService)(&c.common)
-	c.AdUpdateBidV2Api = (*AdUpdateBidV2ApiService)(&c.common)
-	c.AdUpdateBudgetV2Api = (*AdUpdateBudgetV2ApiService)(&c.common)
 	c.AdvConvertOleConvertV2Api = (*AdvConvertOleConvertV2ApiService)(&c.common)
+	c.AdvertiserAdvInfoListV2Api = (*AdvertiserAdvInfoListV2ApiService)(&c.common)
 	c.AdvertiserAttachmentUploadV30Api = (*AdvertiserAttachmentUploadV30ApiService)(&c.common)
 	c.AdvertiserAvatarGetV2Api = (*AdvertiserAvatarGetV2ApiService)(&c.common)
 	c.AdvertiserAvatarSubmitV2Api = (*AdvertiserAvatarSubmitV2ApiService)(&c.common)
 	c.AdvertiserAvatarUploadV2Api = (*AdvertiserAvatarUploadV2ApiService)(&c.common)
 	c.AdvertiserBudgetGetV2Api = (*AdvertiserBudgetGetV2ApiService)(&c.common)
-	c.AdvertiserCancelableGetV2Api = (*AdvertiserCancelableGetV2ApiService)(&c.common)
 	c.AdvertiserDeliveryPkgConfigV30Api = (*AdvertiserDeliveryPkgConfigV30ApiService)(&c.common)
 	c.AdvertiserDeliveryPkgDeleteV30Api = (*AdvertiserDeliveryPkgDeleteV30ApiService)(&c.common)
 	c.AdvertiserDeliveryPkgGetV30Api = (*AdvertiserDeliveryPkgGetV30ApiService)(&c.common)
@@ -2672,16 +2548,7 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.AgentPrepayChargeGenerateRemittanceCodeV2Api = (*AgentPrepayChargeGenerateRemittanceCodeV2ApiService)(&c.common)
 	c.AgentQueryRiskPromotionListV2Api = (*AgentQueryRiskPromotionListV2ApiService)(&c.common)
 	c.AgentTransferTransactionRecordV2Api = (*AgentTransferTransactionRecordV2ApiService)(&c.common)
-	c.AicElementDeleteV30Api = (*AicElementDeleteV30ApiService)(&c.common)
 	c.AicElementGetV30Api = (*AicElementGetV30ApiService)(&c.common)
-	c.AicElementUpdateV30Api = (*AicElementUpdateV30ApiService)(&c.common)
-	c.AicElementUploadV30Api = (*AicElementUploadV30ApiService)(&c.common)
-	c.AicImageMixcutCreateV30Api = (*AicImageMixcutCreateV30ApiService)(&c.common)
-	c.AicMaterialGetV30Api = (*AicMaterialGetV30ApiService)(&c.common)
-	c.AicMaterialPushV30Api = (*AicMaterialPushV30ApiService)(&c.common)
-	c.AicMixcutTaskResultGetV30Api = (*AicMixcutTaskResultGetV30ApiService)(&c.common)
-	c.AicMixcutTaskSaveV30Api = (*AicMixcutTaskSaveV30ApiService)(&c.common)
-	c.AicVideoMixcutCreateV30Api = (*AicVideoMixcutCreateV30ApiService)(&c.common)
 	c.AnalyticsAttributionV30Api = (*AnalyticsAttributionV30ApiService)(&c.common)
 	c.AssetsCreativeComponentCreateV2Api = (*AssetsCreativeComponentCreateV2ApiService)(&c.common)
 	c.AssetsCreativeComponentGetV2Api = (*AssetsCreativeComponentGetV2ApiService)(&c.common)
@@ -2721,7 +2588,6 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.BrandCreativeUpdateV30Api = (*BrandCreativeUpdateV30ApiService)(&c.common)
 	c.BrandCustomAudienceListV30Api = (*BrandCustomAudienceListV30ApiService)(&c.common)
 	c.BrandFileVideoUploadV30Api = (*BrandFileVideoUploadV30ApiService)(&c.common)
-	c.BrandKnowledgeQaGetV30Api = (*BrandKnowledgeQaGetV30ApiService)(&c.common)
 	c.BrandMaAccountListV30Api = (*BrandMaAccountListV30ApiService)(&c.common)
 	c.BrandMaHalfSelfAdInfoGetV30Api = (*BrandMaHalfSelfAdInfoGetV30ApiService)(&c.common)
 	c.BrandMaHalfSelfCreativeInfoGetV30Api = (*BrandMaHalfSelfCreativeInfoGetV30ApiService)(&c.common)
@@ -2753,10 +2619,7 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.BusinessPlatformCompanyAccountGetV30Api = (*BusinessPlatformCompanyAccountGetV30ApiService)(&c.common)
 	c.BusinessPlatformCompanyInfoGetV30Api = (*BusinessPlatformCompanyInfoGetV30ApiService)(&c.common)
 	c.BusinessPlatformPartnerOrganizationListV2Api = (*BusinessPlatformPartnerOrganizationListV2ApiService)(&c.common)
-	c.CampaignCreateV2Api = (*CampaignCreateV2ApiService)(&c.common)
 	c.CampaignGetV2Api = (*CampaignGetV2ApiService)(&c.common)
-	c.CampaignUpdateStatusV2Api = (*CampaignUpdateStatusV2ApiService)(&c.common)
-	c.CampaignUpdateV2Api = (*CampaignUpdateV2ApiService)(&c.common)
 	c.CarouselAdGetV2Api = (*CarouselAdGetV2ApiService)(&c.common)
 	c.CarouselCreateV2Api = (*CarouselCreateV2ApiService)(&c.common)
 	c.CarouselDeleteV2Api = (*CarouselDeleteV2ApiService)(&c.common)
@@ -2787,7 +2650,6 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.CgTransferWalletTransferListV30Api = (*CgTransferWalletTransferListV30ApiService)(&c.common)
 	c.ChargeContractListV30Api = (*ChargeContractListV30ApiService)(&c.common)
 	c.ChargeInfoOrderNoGetV30Api = (*ChargeInfoOrderNoGetV30ApiService)(&c.common)
-	c.ChargeInfoPaymentVoucherGetV30Api = (*ChargeInfoPaymentVoucherGetV30ApiService)(&c.common)
 	c.ChargeListV30Api = (*ChargeListV30ApiService)(&c.common)
 	c.ChargeOrderInfoGetV30Api = (*ChargeOrderInfoGetV30ApiService)(&c.common)
 	c.ChargeResultV30Api = (*ChargeResultV30ApiService)(&c.common)
@@ -2823,14 +2685,6 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.CreateProjectInvoiceV2Api = (*CreateProjectInvoiceV2ApiService)(&c.common)
 	c.CreateStatementInvoiceV2Api = (*CreateStatementInvoiceV2ApiService)(&c.common)
 	c.CreateStatementV2Api = (*CreateStatementV2ApiService)(&c.common)
-	c.CreativeCustomCreativeCreateV2Api = (*CreativeCustomCreativeCreateV2ApiService)(&c.common)
-	c.CreativeCustomCreativeUpdateV2Api = (*CreativeCustomCreativeUpdateV2ApiService)(&c.common)
-	c.CreativeDetailGetV30Api = (*CreativeDetailGetV30ApiService)(&c.common)
-	c.CreativeGetV2Api = (*CreativeGetV2ApiService)(&c.common)
-	c.CreativeProceduralCreativeCreateV2Api = (*CreativeProceduralCreativeCreateV2ApiService)(&c.common)
-	c.CreativeProceduralCreativeUpdateV2Api = (*CreativeProceduralCreativeUpdateV2ApiService)(&c.common)
-	c.CreativeRejectReasonV2Api = (*CreativeRejectReasonV2ApiService)(&c.common)
-	c.CreativeStrategyListV2Api = (*CreativeStrategyListV2ApiService)(&c.common)
 	c.CustomerCenterAccountListV30Api = (*CustomerCenterAccountListV30ApiService)(&c.common)
 	c.CustomerCenterAccountOfflineListV30Api = (*CustomerCenterAccountOfflineListV30ApiService)(&c.common)
 	c.CustomerCenterAdvertiserCopyV2Api = (*CustomerCenterAdvertiserCopyV2ApiService)(&c.common)
@@ -2870,7 +2724,6 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.DownloadStatementV2Api = (*DownloadStatementV2ApiService)(&c.common)
 	c.DpaAlbumCreateV30Api = (*DpaAlbumCreateV30ApiService)(&c.common)
 	c.DpaAlbumStatusGetV30Api = (*DpaAlbumStatusGetV30ApiService)(&c.common)
-	c.DpaAssetV2DetailReadV2Api = (*DpaAssetV2DetailReadV2ApiService)(&c.common)
 	c.DpaAssetV2ListV2Api = (*DpaAssetV2ListV2ApiService)(&c.common)
 	c.DpaAssetsDetailReadV2Api = (*DpaAssetsDetailReadV2ApiService)(&c.common)
 	c.DpaBrandAdvAuthFuzzyGetV30Api = (*DpaBrandAdvAuthFuzzyGetV30ApiService)(&c.common)
@@ -2926,13 +2779,9 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.EbpTaskInfoGetV30Api = (*EbpTaskInfoGetV30ApiService)(&c.common)
 	c.EventManagerAbnormalAssetsGetV30Api = (*EventManagerAbnormalAssetsGetV30ApiService)(&c.common)
 	c.EventManagerAssetsCreateV2Api = (*EventManagerAssetsCreateV2ApiService)(&c.common)
-	c.EventManagerAuthAddPublicKeyV2Api = (*EventManagerAuthAddPublicKeyV2ApiService)(&c.common)
 	c.EventManagerAuthDelPublicKeyV2Api = (*EventManagerAuthDelPublicKeyV2ApiService)(&c.common)
 	c.EventManagerAuthDisableV2Api = (*EventManagerAuthDisableV2ApiService)(&c.common)
-	c.EventManagerAuthEnableV2Api = (*EventManagerAuthEnableV2ApiService)(&c.common)
-	c.EventManagerAuthGetAllPublicKeysV2Api = (*EventManagerAuthGetAllPublicKeysV2ApiService)(&c.common)
 	c.EventManagerAuthGetAuthStatusV2Api = (*EventManagerAuthGetAuthStatusV2ApiService)(&c.common)
-	c.EventManagerAuthGetPublicKeyV2Api = (*EventManagerAuthGetPublicKeyV2ApiService)(&c.common)
 	c.EventManagerAvailableEventsGetV2Api = (*EventManagerAvailableEventsGetV2ApiService)(&c.common)
 	c.EventManagerDbtGetV30Api = (*EventManagerDbtGetV30ApiService)(&c.common)
 	c.EventManagerDeepBidTypeGetV30Api = (*EventManagerDeepBidTypeGetV30ApiService)(&c.common)
@@ -2993,21 +2842,17 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.GameplayListV30Api = (*GameplayListV30ApiService)(&c.common)
 	c.GoingGlobalRoiSuggestGetV30Api = (*GoingGlobalRoiSuggestGetV30ApiService)(&c.common)
 	c.GoingGlobalUpdateV30Api = (*GoingGlobalUpdateV30ApiService)(&c.common)
-	c.IdTypeGetV10Api = (*IdTypeGetV10ApiService)(&c.common)
 	c.InvoiceApplyOrderCreateV30Api = (*InvoiceApplyOrderCreateV30ApiService)(&c.common)
 	c.InvoiceApplyOrderListV30Api = (*InvoiceApplyOrderListV30ApiService)(&c.common)
 	c.InvoiceApplyResultGetV30Api = (*InvoiceApplyResultGetV30ApiService)(&c.common)
 	c.InvoiceDownloadUrlListV30Api = (*InvoiceDownloadUrlListV30ApiService)(&c.common)
 	c.InvoiceTicketListV30Api = (*InvoiceTicketListV30ApiService)(&c.common)
 	c.IosAppListV30Api = (*IosAppListV30ApiService)(&c.common)
-	c.KeywordCreateV2V2Api = (*KeywordCreateV2V2ApiService)(&c.common)
 	c.KeywordCreateV30Api = (*KeywordCreateV30ApiService)(&c.common)
-	c.KeywordDeleteV2V2Api = (*KeywordDeleteV2V2ApiService)(&c.common)
 	c.KeywordDeleteV30Api = (*KeywordDeleteV30ApiService)(&c.common)
 	c.KeywordFeedadsSuggestV2Api = (*KeywordFeedadsSuggestV2ApiService)(&c.common)
 	c.KeywordGetV2Api = (*KeywordGetV2ApiService)(&c.common)
 	c.KeywordListV30Api = (*KeywordListV30ApiService)(&c.common)
-	c.KeywordUpdateV2V2Api = (*KeywordUpdateV2V2ApiService)(&c.common)
 	c.KeywordUpdateV30Api = (*KeywordUpdateV30ApiService)(&c.common)
 	c.LocalActionCategoryV30Api = (*LocalActionCategoryV30ApiService)(&c.common)
 	c.LocalActionKeywordV30Api = (*LocalActionKeywordV30ApiService)(&c.common)
@@ -3020,13 +2865,15 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.LocalAwemeAuthRenewCreateV30Api = (*LocalAwemeAuthRenewCreateV30ApiService)(&c.common)
 	c.LocalAwemeAuthorizedGetV30Api = (*LocalAwemeAuthorizedGetV30ApiService)(&c.common)
 	c.LocalBudgetUpdateV30Api = (*LocalBudgetUpdateV30ApiService)(&c.common)
+	c.LocalCarouselUpdateV30Api = (*LocalCarouselUpdateV30ApiService)(&c.common)
 	c.LocalChargeListV30Api = (*LocalChargeListV30ApiService)(&c.common)
 	c.LocalChargeResultV30Api = (*LocalChargeResultV30ApiService)(&c.common)
 	c.LocalChargeSubmitV30Api = (*LocalChargeSubmitV30ApiService)(&c.common)
+	c.LocalCognaGetV30Api = (*LocalCognaGetV30ApiService)(&c.common)
+	c.LocalCommonAbilityGetV30Api = (*LocalCommonAbilityGetV30ApiService)(&c.common)
 	c.LocalConsultAwameListGetV30Api = (*LocalConsultAwameListGetV30ApiService)(&c.common)
 	c.LocalCustomAudienceGetV30Api = (*LocalCustomAudienceGetV30ApiService)(&c.common)
 	c.LocalDeliveryQualificationListV30Api = (*LocalDeliveryQualificationListV30ApiService)(&c.common)
-	c.LocalDiagnosisResultGetV30Api = (*LocalDiagnosisResultGetV30ApiService)(&c.common)
 	c.LocalFileCarouselListV30Api = (*LocalFileCarouselListV30ApiService)(&c.common)
 	c.LocalFileUploadTaskCreateV30Api = (*LocalFileUploadTaskCreateV30ApiService)(&c.common)
 	c.LocalFileVideoAwemeGetV30Api = (*LocalFileVideoAwemeGetV30ApiService)(&c.common)
@@ -3040,17 +2887,22 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.LocalImQueryMsgV30Api = (*LocalImQueryMsgV30ApiService)(&c.common)
 	c.LocalImSendMsgV30Api = (*LocalImSendMsgV30ApiService)(&c.common)
 	c.LocalImUploadImageV30Api = (*LocalImUploadImageV30ApiService)(&c.common)
+	c.LocalImageGetV30Api = (*LocalImageGetV30ApiService)(&c.common)
 	c.LocalImageUploadV30Api = (*LocalImageUploadV30ApiService)(&c.common)
 	c.LocalInterestCategoryV30Api = (*LocalInterestCategoryV30ApiService)(&c.common)
 	c.LocalInterestKeywordV30Api = (*LocalInterestKeywordV30ApiService)(&c.common)
 	c.LocalLifeAdvertiserCreateV30Api = (*LocalLifeAdvertiserCreateV30ApiService)(&c.common)
 	c.LocalLifeAdvertiserListV30Api = (*LocalLifeAdvertiserListV30ApiService)(&c.common)
+	c.LocalLocalCdpOperatorUpdateV30Api = (*LocalLocalCdpOperatorUpdateV30ApiService)(&c.common)
+	c.LocalLocalCdpReaderGetV30Api = (*LocalLocalCdpReaderGetV30ApiService)(&c.common)
 	c.LocalMarketPageGetV30Api = (*LocalMarketPageGetV30ApiService)(&c.common)
 	c.LocalMarketPageListGetV30Api = (*LocalMarketPageListGetV30ApiService)(&c.common)
 	c.LocalMultiPoiIdPoiIdsGetV30Api = (*LocalMultiPoiIdPoiIdsGetV30ApiService)(&c.common)
 	c.LocalOcMaterialGetV30Api = (*LocalOcMaterialGetV30ApiService)(&c.common)
+	c.LocalOcProjectCreateV30Api = (*LocalOcProjectCreateV30ApiService)(&c.common)
 	c.LocalOcProjectGetV30Api = (*LocalOcProjectGetV30ApiService)(&c.common)
 	c.LocalOcProjectListV30Api = (*LocalOcProjectListV30ApiService)(&c.common)
+	c.LocalOcProjectUpdateV30Api = (*LocalOcProjectUpdateV30ApiService)(&c.common)
 	c.LocalPoiGetV30Api = (*LocalPoiGetV30ApiService)(&c.common)
 	c.LocalProductGetByPoiidsV30Api = (*LocalProductGetByPoiidsV30ApiService)(&c.common)
 	c.LocalProductGetV30Api = (*LocalProductGetV30ApiService)(&c.common)
@@ -3070,6 +2922,7 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.LocalPromotionStatusUpdateV30Api = (*LocalPromotionStatusUpdateV30ApiService)(&c.common)
 	c.LocalPromotionUpdateV30Api = (*LocalPromotionUpdateV30ApiService)(&c.common)
 	c.LocalQualificationGetV30Api = (*LocalQualificationGetV30ApiService)(&c.common)
+	c.LocalRenderMcpAppGetV30Api = (*LocalRenderMcpAppGetV30ApiService)(&c.common)
 	c.LocalReportAccountGetV30Api = (*LocalReportAccountGetV30ApiService)(&c.common)
 	c.LocalReportAudienceGetV30Api = (*LocalReportAudienceGetV30ApiService)(&c.common)
 	c.LocalReportMaterialGetV30Api = (*LocalReportMaterialGetV30ApiService)(&c.common)
@@ -3078,7 +2931,10 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.LocalToolPackDetailV30Api = (*LocalToolPackDetailV30ApiService)(&c.common)
 	c.LocalToolPackListGetV30Api = (*LocalToolPackListGetV30ApiService)(&c.common)
 	c.MajordomoAdvertiserSelectV2Api = (*MajordomoAdvertiserSelectV2ApiService)(&c.common)
+	c.MaterialDuplicateRiskGetV30Api = (*MaterialDuplicateRiskGetV30ApiService)(&c.common)
+	c.MaterialPackageGetV10Api = (*MaterialPackageGetV10ApiService)(&c.common)
 	c.MaterialStatusUpdateV30Api = (*MaterialStatusUpdateV30ApiService)(&c.common)
+	c.MaterialSubjectCanUseGetV30Api = (*MaterialSubjectCanUseGetV30ApiService)(&c.common)
 	c.NativeAnchorCreateV30Api = (*NativeAnchorCreateV30ApiService)(&c.common)
 	c.NativeAnchorDeleteV30Api = (*NativeAnchorDeleteV30ApiService)(&c.common)
 	c.NativeAnchorGetDetailV30Api = (*NativeAnchorGetDetailV30ApiService)(&c.common)
@@ -3090,6 +2946,7 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.Oauth2AdvertiserGetApi = (*Oauth2AdvertiserGetApiService)(&c.common)
 	c.Oauth2AppAccessTokenApi = (*Oauth2AppAccessTokenApiService)(&c.common)
 	c.Oauth2RefreshTokenApi = (*Oauth2RefreshTokenApiService)(&c.common)
+	c.Oauth2RefreshTokenForPublicClientUpdateApi = (*Oauth2RefreshTokenForPublicClientUpdateApiService)(&c.common)
 	c.Oauth2RenewTokenApi = (*Oauth2RenewTokenApiService)(&c.common)
 	c.OcProjectEcosystemRiskFailedReasonGetV30Api = (*OcProjectEcosystemRiskFailedReasonGetV30ApiService)(&c.common)
 	c.OcProjectMaterialCreateV30Api = (*OcProjectMaterialCreateV30ApiService)(&c.common)
@@ -3115,21 +2972,16 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.OcProjectToolsMaterialRaiseGetV30Api = (*OcProjectToolsMaterialRaiseGetV30ApiService)(&c.common)
 	c.OpenMaterialAuditProGetV30Api = (*OpenMaterialAuditProGetV30ApiService)(&c.common)
 	c.OpenMaterialAuditProSubmitV30Api = (*OpenMaterialAuditProSubmitV30ApiService)(&c.common)
-	c.Paycnt7rStopDecisionGetV10Api = (*Paycnt7rStopDecisionGetV10ApiService)(&c.common)
-	c.PaycntStopDecisionGetV10Api = (*PaycntStopDecisionGetV10ApiService)(&c.common)
 	c.PenaltyTaskGetV30Api = (*PenaltyTaskGetV30ApiService)(&c.common)
 	c.PrepayChargeGenerateFixRemiattanceCodeCreateV30Api = (*PrepayChargeGenerateFixRemiattanceCodeCreateV30ApiService)(&c.common)
 	c.PrepayChargeGenerateRemittanceCodeCreateV30Api = (*PrepayChargeGenerateRemittanceCodeCreateV30ApiService)(&c.common)
-	c.ProjectAdsListV10Api = (*ProjectAdsListV10ApiService)(&c.common)
 	c.ProjectBudgetUpdateV30Api = (*ProjectBudgetUpdateV30ApiService)(&c.common)
-	c.ProjectColdStartDecisionGetV10Api = (*ProjectColdStartDecisionGetV10ApiService)(&c.common)
 	c.ProjectCostIssueDiagnosisGetV10Api = (*ProjectCostIssueDiagnosisGetV10ApiService)(&c.common)
 	c.ProjectCostProtectStatusGetV30Api = (*ProjectCostProtectStatusGetV30ApiService)(&c.common)
 	c.ProjectCpaBidUpdateV30Api = (*ProjectCpaBidUpdateV30ApiService)(&c.common)
 	c.ProjectCreateV30Api = (*ProjectCreateV30ApiService)(&c.common)
 	c.ProjectDeepCpaBidUpdateV30Api = (*ProjectDeepCpaBidUpdateV30ApiService)(&c.common)
 	c.ProjectDeleteV30Api = (*ProjectDeleteV30ApiService)(&c.common)
-	c.ProjectDeliveryUpdateV10Api = (*ProjectDeliveryUpdateV10ApiService)(&c.common)
 	c.ProjectListV30Api = (*ProjectListV30ApiService)(&c.common)
 	c.ProjectNameUpdateV30Api = (*ProjectNameUpdateV30ApiService)(&c.common)
 	c.ProjectRoigoalUpdateV30Api = (*ProjectRoigoalUpdateV30ApiService)(&c.common)
@@ -3138,9 +2990,6 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.ProjectUpdateV30Api = (*ProjectUpdateV30ApiService)(&c.common)
 	c.ProjectVolumeDropDiagnosisGetV10Api = (*ProjectVolumeDropDiagnosisGetV10ApiService)(&c.common)
 	c.ProjectWeekScheduleUpdateV30Api = (*ProjectWeekScheduleUpdateV30ApiService)(&c.common)
-	c.PromotionAidGetV30Api = (*PromotionAidGetV30ApiService)(&c.common)
-	c.PromotionAutoGenerateConfigCreateV30Api = (*PromotionAutoGenerateConfigCreateV30ApiService)(&c.common)
-	c.PromotionAutoGenerateConfigGetV30Api = (*PromotionAutoGenerateConfigGetV30ApiService)(&c.common)
 	c.PromotionBidUpdateV30Api = (*PromotionBidUpdateV30ApiService)(&c.common)
 	c.PromotionBudgetUpdateV30Api = (*PromotionBudgetUpdateV30ApiService)(&c.common)
 	c.PromotionCostProtectStatusGetV30Api = (*PromotionCostProtectStatusGetV30ApiService)(&c.common)
@@ -3186,6 +3035,7 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.QianchuanAdvertiserTypeGetV10Api = (*QianchuanAdvertiserTypeGetV10ApiService)(&c.common)
 	c.QianchuanAudienceCreateByFileV10Api = (*QianchuanAudienceCreateByFileV10ApiService)(&c.common)
 	c.QianchuanAudienceDeleteV10Api = (*QianchuanAudienceDeleteV10ApiService)(&c.common)
+	c.QianchuanAudienceDiagnosisGetV10Api = (*QianchuanAudienceDiagnosisGetV10ApiService)(&c.common)
 	c.QianchuanAudienceFilePartUploadV10Api = (*QianchuanAudienceFilePartUploadV10ApiService)(&c.common)
 	c.QianchuanAudienceFileUploadV10Api = (*QianchuanAudienceFileUploadV10ApiService)(&c.common)
 	c.QianchuanAudienceGroupGetV10Api = (*QianchuanAudienceGroupGetV10ApiService)(&c.common)
@@ -3276,6 +3126,10 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.QianchuanReportUniPromotionGetV10Api = (*QianchuanReportUniPromotionGetV10ApiService)(&c.common)
 	c.QianchuanReportVideoUserLoseGetV10Api = (*QianchuanReportVideoUserLoseGetV10ApiService)(&c.common)
 	c.QianchuanRoiGoalUpdateV10Api = (*QianchuanRoiGoalUpdateV10ApiService)(&c.common)
+	c.QianchuanScenarioCreateV10Api = (*QianchuanScenarioCreateV10ApiService)(&c.common)
+	c.QianchuanScenarioExecuteCreateV10Api = (*QianchuanScenarioExecuteCreateV10ApiService)(&c.common)
+	c.QianchuanScenarioInputSchemaCreateV10Api = (*QianchuanScenarioInputSchemaCreateV10ApiService)(&c.common)
+	c.QianchuanScenarioKnowledgeCreateV10Api = (*QianchuanScenarioKnowledgeCreateV10ApiService)(&c.common)
 	c.QianchuanShopAdvertiserListV10Api = (*QianchuanShopAdvertiserListV10ApiService)(&c.common)
 	c.QianchuanShopAuthorizedGetV10Api = (*QianchuanShopAuthorizedGetV10ApiService)(&c.common)
 	c.QianchuanShopGetV10Api = (*QianchuanShopGetV10ApiService)(&c.common)
@@ -3355,15 +3209,8 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.RejectMaterialAiRepairGetV30Api = (*RejectMaterialAiRepairGetV30ApiService)(&c.common)
 	c.RemittanceCodeListGetV30Api = (*RemittanceCodeListGetV30ApiService)(&c.common)
 	c.RemittanceCodeListV30Api = (*RemittanceCodeListV30ApiService)(&c.common)
-	c.ReportAdGetV2Api = (*ReportAdGetV2ApiService)(&c.common)
 	c.ReportAdvertiserGetV2Api = (*ReportAdvertiserGetV2ApiService)(&c.common)
 	c.ReportAgentGetV2V2Api = (*ReportAgentGetV2V2ApiService)(&c.common)
-	c.ReportAudienceAgeV2Api = (*ReportAudienceAgeV2ApiService)(&c.common)
-	c.ReportAudienceAwemeListV2Api = (*ReportAudienceAwemeListV2ApiService)(&c.common)
-	c.ReportAudienceCityV2Api = (*ReportAudienceCityV2ApiService)(&c.common)
-	c.ReportAudienceGenderV2Api = (*ReportAudienceGenderV2ApiService)(&c.common)
-	c.ReportAudienceInterestActionListV2Api = (*ReportAudienceInterestActionListV2ApiService)(&c.common)
-	c.ReportAudienceProvinceV2Api = (*ReportAudienceProvinceV2ApiService)(&c.common)
 	c.ReportBrandAdGetV30Api = (*ReportBrandAdGetV30ApiService)(&c.common)
 	c.ReportBrandAdvertiserGetV30Api = (*ReportBrandAdvertiserGetV30ApiService)(&c.common)
 	c.ReportBrandAgentDataV30Api = (*ReportBrandAgentDataV30ApiService)(&c.common)
@@ -3371,8 +3218,6 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.ReportBrandCreativeGetV30Api = (*ReportBrandCreativeGetV30ApiService)(&c.common)
 	c.ReportBrandDataV30Api = (*ReportBrandDataV30ApiService)(&c.common)
 	c.ReportBusinessPlatformStardeliveryTaskVideoDataGetV30Api = (*ReportBusinessPlatformStardeliveryTaskVideoDataGetV30ApiService)(&c.common)
-	c.ReportCampaignGetV2Api = (*ReportCampaignGetV2ApiService)(&c.common)
-	c.ReportCreativeGetV2Api = (*ReportCreativeGetV2ApiService)(&c.common)
 	c.ReportCustomAsyncTaskCreateV30Api = (*ReportCustomAsyncTaskCreateV30ApiService)(&c.common)
 	c.ReportCustomAsyncTaskDownloadV30Api = (*ReportCustomAsyncTaskDownloadV30ApiService)(&c.common)
 	c.ReportCustomAsyncTaskGetV30Api = (*ReportCustomAsyncTaskGetV30ApiService)(&c.common)
@@ -3392,11 +3237,8 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.ReportRtaExpLocalDailyGetV30Api = (*ReportRtaExpLocalDailyGetV30ApiService)(&c.common)
 	c.ReportRtaExpLocalHourlyGetV30Api = (*ReportRtaExpLocalHourlyGetV30ApiService)(&c.common)
 	c.ReportRtaGetV2Api = (*ReportRtaGetV2ApiService)(&c.common)
-	c.ReportRubeexGetV2Api = (*ReportRubeexGetV2ApiService)(&c.common)
-	c.ReportSitePageV2Api = (*ReportSitePageV2ApiService)(&c.common)
 	c.ReportStardeliveryTaskDataGetV30Api = (*ReportStardeliveryTaskDataGetV30ApiService)(&c.common)
 	c.ReportStardeliveryTaskVideoDataGetV30Api = (*ReportStardeliveryTaskVideoDataGetV30ApiService)(&c.common)
-	c.ReportVideoFrameGetV2Api = (*ReportVideoFrameGetV2ApiService)(&c.common)
 	c.ScheduleResultGetV30Api = (*ScheduleResultGetV30ApiService)(&c.common)
 	c.SecurityAuditResultsV30Api = (*SecurityAuditResultsV30ApiService)(&c.common)
 	c.SecurityCreateAppealV30Api = (*SecurityCreateAppealV30ApiService)(&c.common)
@@ -3433,8 +3275,6 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.StarAttributeJdOverflowConvertV2Api = (*StarAttributeJdOverflowConvertV2ApiService)(&c.common)
 	c.StarAttributeUserEventFeedbackV2Api = (*StarAttributeUserEventFeedbackV2ApiService)(&c.common)
 	c.StarAttributeUserInfoFeedbackV2Api = (*StarAttributeUserInfoFeedbackV2ApiService)(&c.common)
-	c.StarBillGetPendingV2Api = (*StarBillGetPendingV2ApiService)(&c.common)
-	c.StarBillPayV2Api = (*StarBillPayV2ApiService)(&c.common)
 	c.StarBrandCategoryListV2Api = (*StarBrandCategoryListV2ApiService)(&c.common)
 	c.StarBrandListV2Api = (*StarBrandListV2ApiService)(&c.common)
 	c.StarCampaignListV2Api = (*StarCampaignListV2ApiService)(&c.common)
@@ -3507,21 +3347,17 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.StarMcnProviderHandleJoinedAuthorV2Api = (*StarMcnProviderHandleJoinedAuthorV2ApiService)(&c.common)
 	c.StarMcnProviderUploadSearchItemV2Api = (*StarMcnProviderUploadSearchItemV2ApiService)(&c.common)
 	c.StarMcnRecuritProviderGetTaskOrderListGetV2Api = (*StarMcnRecuritProviderGetTaskOrderListGetV2ApiService)(&c.common)
-	c.StarOrderApproveResourceV2Api = (*StarOrderApproveResourceV2ApiService)(&c.common)
-	c.StarOrderDemanderCancelV2Api = (*StarOrderDemanderCancelV2ApiService)(&c.common)
 	c.StarOrderDetailV2Api = (*StarOrderDetailV2ApiService)(&c.common)
 	c.StarOrderFinishV2Api = (*StarOrderFinishV2ApiService)(&c.common)
-	c.StarOrderGetCancelAmountV2Api = (*StarOrderGetCancelAmountV2ApiService)(&c.common)
 	c.StarOrderGetComponentV2Api = (*StarOrderGetComponentV2ApiService)(&c.common)
 	c.StarOrderGetInfoV2Api = (*StarOrderGetInfoV2ApiService)(&c.common)
 	c.StarOrderGetLiveV2Api = (*StarOrderGetLiveV2ApiService)(&c.common)
 	c.StarOrderGetScriptV2Api = (*StarOrderGetScriptV2ApiService)(&c.common)
 	c.StarOrderGetVideoV2Api = (*StarOrderGetVideoV2ApiService)(&c.common)
 	c.StarOrderListByCampaignV2Api = (*StarOrderListByCampaignV2ApiService)(&c.common)
+	c.StarOrderPicGetV2Api = (*StarOrderPicGetV2ApiService)(&c.common)
 	c.StarOrderPublishResourceV2Api = (*StarOrderPublishResourceV2ApiService)(&c.common)
 	c.StarOrderPushResourceV2Api = (*StarOrderPushResourceV2ApiService)(&c.common)
-	c.StarOrderRejectResourceV2Api = (*StarOrderRejectResourceV2ApiService)(&c.common)
-	c.StarOrderReplyAuthorCancelV2Api = (*StarOrderReplyAuthorCancelV2ApiService)(&c.common)
 	c.StarOrderUpdateV2Api = (*StarOrderUpdateV2ApiService)(&c.common)
 	c.StarProjectListV2Api = (*StarProjectListV2ApiService)(&c.common)
 	c.StarProviderTaskItemListV2Api = (*StarProviderTaskItemListV2ApiService)(&c.common)
@@ -3541,28 +3377,23 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.StarUserGetAwemeAuthorIdV2Api = (*StarUserGetAwemeAuthorIdV2ApiService)(&c.common)
 	c.StarUserGetStarIdV2Api = (*StarUserGetStarIdV2ApiService)(&c.common)
 	c.StarVasAppendOrderToBoostItemGroupV2Api = (*StarVasAppendOrderToBoostItemGroupV2ApiService)(&c.common)
-	c.StarVasCancelBoostItemGroupV2Api = (*StarVasCancelBoostItemGroupV2ApiService)(&c.common)
 	c.StarVasCreateBoostItemGroupV2Api = (*StarVasCreateBoostItemGroupV2ApiService)(&c.common)
 	c.StarVasGetBoostGroupListV2Api = (*StarVasGetBoostGroupListV2ApiService)(&c.common)
 	c.StarVasGetBoostGroupOptionsV2Api = (*StarVasGetBoostGroupOptionsV2ApiService)(&c.common)
 	c.StarVasGetBoostItemGroupDetailV2Api = (*StarVasGetBoostItemGroupDetailV2ApiService)(&c.common)
-	c.StarVasGetCommonAuthorPackageListV2Api = (*StarVasGetCommonAuthorPackageListV2ApiService)(&c.common)
-	c.StarVasGetExportBoostItemGroupResultV2Api = (*StarVasGetExportBoostItemGroupResultV2ApiService)(&c.common)
-	c.StarVasSubmitExportBoostItemGroupDataV2Api = (*StarVasSubmitExportBoostItemGroupDataV2ApiService)(&c.common)
 	c.StardeliveryTaskAuthorDetailV30Api = (*StardeliveryTaskAuthorDetailV30ApiService)(&c.common)
 	c.StardeliveryTaskAuthorVideoAuditV30Api = (*StardeliveryTaskAuthorVideoAuditV30ApiService)(&c.common)
 	c.StardeliveryTaskAuthorVideoDetailV30Api = (*StardeliveryTaskAuthorVideoDetailV30ApiService)(&c.common)
-	c.StardeliveryTaskBudgetUpdateV30Api = (*StardeliveryTaskBudgetUpdateV30ApiService)(&c.common)
-	c.StardeliveryTaskCancelV30Api = (*StardeliveryTaskCancelV30ApiService)(&c.common)
 	c.StardeliveryTaskDetailV30Api = (*StardeliveryTaskDetailV30ApiService)(&c.common)
 	c.StardeliveryTaskListV30Api = (*StardeliveryTaskListV30ApiService)(&c.common)
-	c.StardeliveryTaskPostEndTimeUpdateV30Api = (*StardeliveryTaskPostEndTimeUpdateV30ApiService)(&c.common)
 	c.StardeliveryTaskShareV30Api = (*StardeliveryTaskShareV30ApiService)(&c.common)
 	c.StardeliveryTaskShareableListV30Api = (*StardeliveryTaskShareableListV30ApiService)(&c.common)
 	c.StardeliveryTaskSharingListV30Api = (*StardeliveryTaskSharingListV30ApiService)(&c.common)
 	c.StardeliveryTaskUnshareV30Api = (*StardeliveryTaskUnshareV30ApiService)(&c.common)
 	c.StdProjectCreateV30Api = (*StdProjectCreateV30ApiService)(&c.common)
 	c.StdProjectListV30Api = (*StdProjectListV30ApiService)(&c.common)
+	c.StdProjectPrecheckCreateV30Api = (*StdProjectPrecheckCreateV30ApiService)(&c.common)
+	c.StdProjectPrecheckDiagnosisGetV30Api = (*StdProjectPrecheckDiagnosisGetV30ApiService)(&c.common)
 	c.StdProjectUpdateV30Api = (*StdProjectUpdateV30ApiService)(&c.common)
 	c.SubjectBankInfoGetV30Api = (*SubjectBankInfoGetV30ApiService)(&c.common)
 	c.SubscribeAccountsAddV30Api = (*SubscribeAccountsAddV30ApiService)(&c.common)
@@ -3580,9 +3411,6 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.ToolsAgreementCreateV30Api = (*ToolsAgreementCreateV30ApiService)(&c.common)
 	c.ToolsAgreementListV30Api = (*ToolsAgreementListV30ApiService)(&c.common)
 	c.ToolsAigcMaterialGetV2Api = (*ToolsAigcMaterialGetV2ApiService)(&c.common)
-	c.ToolsAipThirdSiteCreateV2Api = (*ToolsAipThirdSiteCreateV2ApiService)(&c.common)
-	c.ToolsAipThirdSiteGetV2Api = (*ToolsAipThirdSiteGetV2ApiService)(&c.common)
-	c.ToolsAipThirdSiteUpdateV2Api = (*ToolsAipThirdSiteUpdateV2ApiService)(&c.common)
 	c.ToolsAppIosListV2Api = (*ToolsAppIosListV2ApiService)(&c.common)
 	c.ToolsAppManagementAndroidAppListV2Api = (*ToolsAppManagementAndroidAppListV2ApiService)(&c.common)
 	c.ToolsAppManagementAndroidBasicPackageGetV2Api = (*ToolsAppManagementAndroidBasicPackageGetV2ApiService)(&c.common)
@@ -3663,7 +3491,6 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.ToolsCommentMid2itemIdV30Api = (*ToolsCommentMid2itemIdV30ApiService)(&c.common)
 	c.ToolsCommentReplyGetV30Api = (*ToolsCommentReplyGetV30ApiService)(&c.common)
 	c.ToolsCommentReplyV30Api = (*ToolsCommentReplyV30ApiService)(&c.common)
-	c.ToolsCommentStickOnTopV30Api = (*ToolsCommentStickOnTopV30ApiService)(&c.common)
 	c.ToolsCommentTermsBannedAddV30Api = (*ToolsCommentTermsBannedAddV30ApiService)(&c.common)
 	c.ToolsCommentTermsBannedDeleteV30Api = (*ToolsCommentTermsBannedDeleteV30ApiService)(&c.common)
 	c.ToolsCommentTermsBannedGetV30Api = (*ToolsCommentTermsBannedGetV30ApiService)(&c.common)
@@ -3673,6 +3500,9 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.ToolsDiagnosisSuggestionGetV30Api = (*ToolsDiagnosisSuggestionGetV30ApiService)(&c.common)
 	c.ToolsDownloadPackageGetV2Api = (*ToolsDownloadPackageGetV2ApiService)(&c.common)
 	c.ToolsDownloadPackageParseV2Api = (*ToolsDownloadPackageParseV2ApiService)(&c.common)
+	c.ToolsEbpAiInteractiveDeleteV30Api = (*ToolsEbpAiInteractiveDeleteV30ApiService)(&c.common)
+	c.ToolsEbpAiInteractiveListV30Api = (*ToolsEbpAiInteractiveListV30ApiService)(&c.common)
+	c.ToolsEbpAiInteractiveUploadV30Api = (*ToolsEbpAiInteractiveUploadV30ApiService)(&c.common)
 	c.ToolsEbpAppDetailV30Api = (*ToolsEbpAppDetailV30ApiService)(&c.common)
 	c.ToolsEbpAppExtendCreateV30Api = (*ToolsEbpAppExtendCreateV30ApiService)(&c.common)
 	c.ToolsEbpAppExtendListV30Api = (*ToolsEbpAppExtendListV30ApiService)(&c.common)
@@ -3707,6 +3537,8 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.ToolsEbpSubjectListV30Api = (*ToolsEbpSubjectListV30ApiService)(&c.common)
 	c.ToolsEbpVideoAttributesListV30Api = (*ToolsEbpVideoAttributesListV30ApiService)(&c.common)
 	c.ToolsEbpVideoDeleteV30Api = (*ToolsEbpVideoDeleteV30ApiService)(&c.common)
+	c.ToolsEbpVideoTagsListV30Api = (*ToolsEbpVideoTagsListV30ApiService)(&c.common)
+	c.ToolsEbpVideoTagsUpdateV30Api = (*ToolsEbpVideoTagsUpdateV30ApiService)(&c.common)
 	c.ToolsEbpVideoUpdateV30Api = (*ToolsEbpVideoUpdateV30ApiService)(&c.common)
 	c.ToolsEbpVideoUploadV30Api = (*ToolsEbpVideoUploadV30ApiService)(&c.common)
 	c.ToolsEbpWechatAppletCreateV30Api = (*ToolsEbpWechatAppletCreateV30ApiService)(&c.common)
@@ -3767,7 +3599,6 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.ToolsNoBidSuggestBidV2Api = (*ToolsNoBidSuggestBidV2ApiService)(&c.common)
 	c.ToolsOrangeSiteGetV30Api = (*ToolsOrangeSiteGetV30ApiService)(&c.common)
 	c.ToolsPioneerProgramAttachmentUploadV2Api = (*ToolsPioneerProgramAttachmentUploadV2ApiService)(&c.common)
-	c.ToolsPlayableCloudGameListV2Api = (*ToolsPlayableCloudGameListV2ApiService)(&c.common)
 	c.ToolsPlayableCreateV2Api = (*ToolsPlayableCreateV2ApiService)(&c.common)
 	c.ToolsPlayableGrantResultV2Api = (*ToolsPlayableGrantResultV2ApiService)(&c.common)
 	c.ToolsPlayableGrantV2Api = (*ToolsPlayableGrantV2ApiService)(&c.common)
@@ -3818,15 +3649,9 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.ToolsSiteHandselV2Api = (*ToolsSiteHandselV2ApiService)(&c.common)
 	c.ToolsSitePreviewV2Api = (*ToolsSitePreviewV2ApiService)(&c.common)
 	c.ToolsSiteReadV2Api = (*ToolsSiteReadV2ApiService)(&c.common)
-	c.ToolsSiteTemplateCreateV2Api = (*ToolsSiteTemplateCreateV2ApiService)(&c.common)
-	c.ToolsSiteTemplateGetV2Api = (*ToolsSiteTemplateGetV2ApiService)(&c.common)
-	c.ToolsSiteTemplatePicUrlGetV2Api = (*ToolsSiteTemplatePicUrlGetV2ApiService)(&c.common)
-	c.ToolsSiteTemplatePreviewV2Api = (*ToolsSiteTemplatePreviewV2ApiService)(&c.common)
-	c.ToolsSiteTemplateSiteCreateV2Api = (*ToolsSiteTemplateSiteCreateV2ApiService)(&c.common)
 	c.ToolsSiteUpdateStatusV2Api = (*ToolsSiteUpdateStatusV2ApiService)(&c.common)
 	c.ToolsSiteUpdateV2Api = (*ToolsSiteUpdateV2ApiService)(&c.common)
-	c.ToolsStarTaskSettlementConfigV2Api = (*ToolsStarTaskSettlementConfigV2ApiService)(&c.common)
-	c.ToolsStarTaskTitleTopicGetV2Api = (*ToolsStarTaskTitleTopicGetV2ApiService)(&c.common)
+	c.ToolsStdSettingTemplateGetV30Api = (*ToolsStdSettingTemplateGetV30ApiService)(&c.common)
 	c.ToolsSuggestBudgetGetV30Api = (*ToolsSuggestBudgetGetV30ApiService)(&c.common)
 	c.ToolsTaskRaiseCreateV2Api = (*ToolsTaskRaiseCreateV2ApiService)(&c.common)
 	c.ToolsTaskRaiseDataGetV2Api = (*ToolsTaskRaiseDataGetV2ApiService)(&c.common)
@@ -3852,11 +3677,6 @@ func NewAPIClient(cfg *config.Configuration) *APIClient {
 	c.ToolsWechatAppletUpdateV30Api = (*ToolsWechatAppletUpdateV30ApiService)(&c.common)
 	c.ToolsWechatGameCreateV30Api = (*ToolsWechatGameCreateV30ApiService)(&c.common)
 	c.ToolsWechatGameListV30Api = (*ToolsWechatGameListV30ApiService)(&c.common)
-	c.UbaToolAdCreateCreateV10Api = (*UbaToolAdCreateCreateV10ApiService)(&c.common)
-	c.UbaToolMidAdListV10Api = (*UbaToolMidAdListV10ApiService)(&c.common)
-	c.UbaToolPredUpdateV10Api = (*UbaToolPredUpdateV10ApiService)(&c.common)
-	c.UbaToolRitUpdateV10Api = (*UbaToolRitUpdateV10ApiService)(&c.common)
-	c.UbaToolStopUpdateV10Api = (*UbaToolStopUpdateV10ApiService)(&c.common)
 	c.UniProjectAwemeAuthorizedGetV30Api = (*UniProjectAwemeAuthorizedGetV30ApiService)(&c.common)
 	c.UniProjectCreateV30Api = (*UniProjectCreateV30ApiService)(&c.common)
 	c.UniProjectListGetV30Api = (*UniProjectListGetV30ApiService)(&c.common)

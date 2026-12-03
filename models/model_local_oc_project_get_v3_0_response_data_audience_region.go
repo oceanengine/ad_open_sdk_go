@@ -13,9 +13,9 @@ package models
 // LocalOcProjectGetV30ResponseDataAudienceRegion 行政区域信息 ，当district=REGION 行政区域划分时有效且必填
 type LocalOcProjectGetV30ResponseDataAudienceRegion struct {
 	// 地域定向省市或者区县列表
-	City        []int64                                            `json:"city,omitempty"`
-	CityDivide  *LocalOcProjectGetV30DataAudienceRegionCityDivide  `json:"city_divide,omitempty"`
-	LocationTpe *LocalOcProjectGetV30DataAudienceRegionLocationTpe `json:"location_tpe,omitempty"`
+	City         []int64                                             `json:"city,omitempty"`
+	CityDivide   *LocalOcProjectGetV30DataAudienceRegionCityDivide   `json:"city_divide,omitempty"`
+	LocationType *LocalOcProjectGetV30DataAudienceRegionLocationType `json:"location_type,omitempty"`
 	// 行政区域版本号
 	RegionVer *string `json:"region_ver,omitempty"`
 }

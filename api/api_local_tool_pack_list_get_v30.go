@@ -23,15 +23,14 @@ import (
 type LocalToolPackListGetV30ApiService service
 
 type ApiOpenApiV30LocalToolPackListGetGetRequest struct {
-	ctx                      context.Context
-	ApiService               *LocalToolPackListGetV30ApiService
-	localAccountId           *int64
-	deliveryGoal             *LocalToolPackListGetV30DeliveryGoal
-	intelligentSelectionMode *LocalToolPackListGetV30IntelligentSelectionMode
-	poiIds                   *[]int64
-	productIds               *[]int64
-	page                     *int64
-	pageSize                 *int64
+	ctx            context.Context
+	ApiService     *LocalToolPackListGetV30ApiService
+	localAccountId *int64
+	deliveryGoal   *LocalToolPackListGetV30DeliveryGoal
+	poiIds         *[]int64
+	productIds     *[]int64
+	page           *int64
+	pageSize       *int64
 }
 
 func (r *ApiOpenApiV30LocalToolPackListGetGetRequest) LocalAccountId(localAccountId int64) *ApiOpenApiV30LocalToolPackListGetGetRequest {
@@ -42,12 +41,6 @@ func (r *ApiOpenApiV30LocalToolPackListGetGetRequest) LocalAccountId(localAccoun
 // 推广内容：推商品 退门店
 func (r *ApiOpenApiV30LocalToolPackListGetGetRequest) DeliveryGoal(deliveryGoal LocalToolPackListGetV30DeliveryGoal) *ApiOpenApiV30LocalToolPackListGetGetRequest {
 	r.deliveryGoal = &deliveryGoal
-	return r
-}
-
-// 0 自定义, 1 智能优选
-func (r *ApiOpenApiV30LocalToolPackListGetGetRequest) IntelligentSelectionMode(intelligentSelectionMode LocalToolPackListGetV30IntelligentSelectionMode) *ApiOpenApiV30LocalToolPackListGetGetRequest {
-	r.intelligentSelectionMode = &intelligentSelectionMode
 	return r
 }
 
@@ -133,9 +126,6 @@ func (a *LocalToolPackListGetV30ApiService) getExecute(r *ApiOpenApiV30LocalTool
 	if r.deliveryGoal == nil {
 		return localVarReturnValue, nil, ReportError("deliveryGoal is required and must be specified")
 	}
-	if r.intelligentSelectionMode == nil {
-		return localVarReturnValue, nil, ReportError("intelligentSelectionMode is required and must be specified")
-	}
 
 	parameterAddToHeaderOrQuery(localVarQueryParams, "local_account_id", r.localAccountId)
 	parameterAddToHeaderOrQuery(localVarQueryParams, "delivery_goal", r.deliveryGoal)
@@ -145,7 +135,6 @@ func (a *LocalToolPackListGetV30ApiService) getExecute(r *ApiOpenApiV30LocalTool
 	if r.productIds != nil {
 		parameterAddToHeaderOrQuery(localVarQueryParams, "product_ids", r.productIds)
 	}
-	parameterAddToHeaderOrQuery(localVarQueryParams, "intelligent_selection_mode", r.intelligentSelectionMode)
 	if r.page != nil {
 		parameterAddToHeaderOrQuery(localVarQueryParams, "page", r.page)
 	}

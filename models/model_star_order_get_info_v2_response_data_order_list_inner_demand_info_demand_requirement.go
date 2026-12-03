@@ -18,6 +18,8 @@ type StarOrderGetInfoV2ResponseDataOrderListInnerDemandInfoDemandRequirement str
 	Music *string `json:"music,omitempty"`
 	// 其他要求
 	OtherDemand *string `json:"other_demand,omitempty"`
+	// 图文任务的图片及内容要求
+	PicImgDemand *string `json:"pic_img_demand,omitempty"`
 	// 道具要求
 	PropDemand *string `json:"prop_demand,omitempty"`
 	// 场景要求

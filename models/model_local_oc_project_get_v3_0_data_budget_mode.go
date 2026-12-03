@@ -15,9 +15,10 @@ type LocalOcProjectGetV30DataBudgetMode string
 
 // List of local_oc_project_get_v3.0_data_budget_mode
 const (
-	ALL_LocalOcProjectGetV30DataBudgetMode               LocalOcProjectGetV30DataBudgetMode = "ALL"
-	BUDGET_MODE_DAY_LocalOcProjectGetV30DataBudgetMode   LocalOcProjectGetV30DataBudgetMode = "BUDGET_MODE_DAY"
-	BUDGET_MODE_TOTAL_LocalOcProjectGetV30DataBudgetMode LocalOcProjectGetV30DataBudgetMode = "BUDGET_MODE_TOTAL"
+	ALL_LocalOcProjectGetV30DataBudgetMode                     LocalOcProjectGetV30DataBudgetMode = "ALL"
+	BUDGET_MODE_7_DAY_TOTAL_LocalOcProjectGetV30DataBudgetMode LocalOcProjectGetV30DataBudgetMode = "BUDGET_MODE_7DAY_TOTAL"
+	BUDGET_MODE_DAY_LocalOcProjectGetV30DataBudgetMode         LocalOcProjectGetV30DataBudgetMode = "BUDGET_MODE_DAY"
+	BUDGET_MODE_TOTAL_LocalOcProjectGetV30DataBudgetMode       LocalOcProjectGetV30DataBudgetMode = "BUDGET_MODE_TOTAL"
 )
 
 // Ptr returns reference to local_oc_project_get_v3.0_data_budget_mode value

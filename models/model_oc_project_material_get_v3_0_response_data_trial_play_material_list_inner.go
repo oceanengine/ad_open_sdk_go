@@ -22,6 +22,8 @@ type OcProjectMaterialGetV30ResponseDataTrialPlayMaterialListInner struct {
 	GuideVideoId *string                                                    `json:"guide_video_id,omitempty"`
 	ImageMode    *OcProjectMaterialGetV30DataTrialPlayMaterialListImageMode `json:"image_mode,omitempty"`
 	//
+	MaterialCreateTime *string `json:"material_create_time,omitempty"`
+	//
 	MaterialId          *int64                                                               `json:"material_id,omitempty"`
 	MaterialStatusFrist *OcProjectMaterialGetV30DataTrialPlayMaterialListMaterialStatusFrist `json:"material_status_frist,omitempty"`
 	//

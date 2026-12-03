@@ -27,9 +27,10 @@ type ApiOpenApiV30ToolsEbpVideoUploadPostRequest struct {
 	ApiService     *ToolsEbpVideoUploadV30ApiService
 	accountId      *int64
 	accountType    *ToolsEbpVideoUploadV30AccountType
+	customTagNames *[]string
 	fileName       *string
 	isAigc         *bool
-	labels         *[]string
+	systemTagNames *[]*ToolsEbpVideoUploadV30SystemTagNames
 	uploadType     *ToolsEbpVideoUploadV30UploadType
 	videoFile      *FormFileInfo
 	videoSignature *string
@@ -46,6 +47,12 @@ func (r *ApiOpenApiV30ToolsEbpVideoUploadPostRequest) AccountType(accountType To
 	return r
 }
 
+// 自定义标签
+func (r *ApiOpenApiV30ToolsEbpVideoUploadPostRequest) CustomTagNames(customTagNames []string) *ApiOpenApiV30ToolsEbpVideoUploadPostRequest {
+	r.customTagNames = &customTagNames
+	return r
+}
+
 // 素材的文件名，可自定义素材名，不传择默认取文件名，最长255个字符 注：若同一素材已进行上传，重新上传不会改名
 func (r *ApiOpenApiV30ToolsEbpVideoUploadPostRequest) FileName(fileName string) *ApiOpenApiV30ToolsEbpVideoUploadPostRequest {
 	r.fileName = &fileName
@@ -58,8 +65,9 @@ func (r *ApiOpenApiV30ToolsEbpVideoUploadPostRequest) IsAigc(isAigc bool) *ApiOp
 	return r
 }
 
-func (r *ApiOpenApiV30ToolsEbpVideoUploadPostRequest) Labels(labels []string) *ApiOpenApiV30ToolsEbpVideoUploadPostRequest {
-	r.labels = &labels
+// 系统标签
+func (r *ApiOpenApiV30ToolsEbpVideoUploadPostRequest) SystemTagNames(systemTagNames []*ToolsEbpVideoUploadV30SystemTagNames) *ApiOpenApiV30ToolsEbpVideoUploadPostRequest {
+	r.systemTagNames = &systemTagNames
 	return r
 }
 
@@ -155,14 +163,17 @@ func (a *ToolsEbpVideoUploadV30ApiService) postExecute(r *ApiOpenApiV30ToolsEbpV
 	if r.accountType != nil {
 		parameterAddToHeaderOrQuery(localVarFormParams, "account_type", r.accountType)
 	}
+	if r.customTagNames != nil {
+		parameterAddToHeaderOrQuery(localVarFormParams, "custom_tag_names", r.customTagNames)
+	}
 	if r.fileName != nil {
 		parameterAddToHeaderOrQuery(localVarFormParams, "file_name", r.fileName)
 	}
 	if r.isAigc != nil {
 		parameterAddToHeaderOrQuery(localVarFormParams, "is_aigc", r.isAigc)
 	}
-	if r.labels != nil {
-		parameterAddToHeaderOrQuery(localVarFormParams, "labels", r.labels)
+	if r.systemTagNames != nil {
+		parameterAddToHeaderOrQuery(localVarFormParams, "system_tag_names", r.systemTagNames)
 	}
 	if r.uploadType != nil {
 		parameterAddToHeaderOrQuery(localVarFormParams, "upload_type", r.uploadType)

@@ -12,7 +12,7 @@ package models
 
 // OcProjectToolsAudienceListV30ResponseData
 type OcProjectToolsAudienceListV30ResponseData struct {
-	//
+	// 定向调控任务列表
 	List     []*OcProjectToolsAudienceListV30ResponseDataListInner `json:"list,omitempty"`
 	PageInfo *OcProjectToolsAudienceListV30ResponseDataPageInfo    `json:"page_info,omitempty"`
 }

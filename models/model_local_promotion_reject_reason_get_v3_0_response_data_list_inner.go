@@ -12,8 +12,10 @@ package models
 
 // LocalPromotionRejectReasonGetV30ResponseDataListInner struct for LocalPromotionRejectReasonGetV30ResponseDataListInner
 type LocalPromotionRejectReasonGetV30ResponseDataListInner struct {
-	//
+	// 素材审核建议
 	MaterialReject []*LocalPromotionRejectReasonGetV30ResponseDataListInnerMaterialRejectInner `json:"material_reject,omitempty"`
+	// 项目ID，仅project_ids查询时返回
+	ProjectId *int64 `json:"project_id,omitempty"`
 	// 广告ID
 	PromotionId *int64 `json:"promotion_id,omitempty"`
 }

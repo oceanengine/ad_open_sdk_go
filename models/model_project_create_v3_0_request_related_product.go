@@ -15,8 +15,10 @@ type ProjectCreateV30RequestRelatedProduct struct {
 	//
 	ProductId *string `json:"product_id,omitempty"`
 	//
-	ProductPlatformId *int64                                        `json:"product_platform_id,omitempty"`
-	ProductSetting    *ProjectCreateV30RelatedProductProductSetting `json:"product_setting,omitempty"`
+	ProductPlatformId *int64 `json:"product_platform_id,omitempty"`
+	//
+	ProductQualId  *string                                       `json:"product_qual_id,omitempty"`
+	ProductSetting *ProjectCreateV30RelatedProductProductSetting `json:"product_setting,omitempty"`
 	//
 	Products []*ProjectCreateV30RequestRelatedProductProductsInner `json:"products,omitempty"`
 	//

@@ -10,7 +10,7 @@ Oceanengine Open Api
 
 package models
 
-// LocalPromotionRejectReasonGetV30ResponseDataListInnerMaterialRejectInnerVideoMaterial
+// LocalPromotionRejectReasonGetV30ResponseDataListInnerMaterialRejectInnerVideoMaterial 审核拒绝视频素材
 type LocalPromotionRejectReasonGetV30ResponseDataListInnerMaterialRejectInnerVideoMaterial struct {
 	// 审核拒绝视频素材id
 	VideoId *string `json:"video_id,omitempty"`

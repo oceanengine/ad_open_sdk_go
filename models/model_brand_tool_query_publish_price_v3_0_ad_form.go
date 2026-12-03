@@ -20,6 +20,7 @@ const (
 	CONTENTSERVICE_BrandToolQueryPublishPriceV30AdForm            BrandToolQueryPublishPriceV30AdForm = "CONTENTSERVICE"
 	CONTENTSERVICE_NO_GRASS_BrandToolQueryPublishPriceV30AdForm   BrandToolQueryPublishPriceV30AdForm = "CONTENTSERVICE_NO_GRASS"
 	FEED_BrandToolQueryPublishPriceV30AdForm                      BrandToolQueryPublishPriceV30AdForm = "FEED"
+	FIRSTLIVE_BrandToolQueryPublishPriceV30AdForm                 BrandToolQueryPublishPriceV30AdForm = "FIRSTLIVE"
 	NEW_PLANT_GRASS_BrandToolQueryPublishPriceV30AdForm           BrandToolQueryPublishPriceV30AdForm = "NEW_PLANT_GRASS"
 )
 

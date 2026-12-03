@@ -20,6 +20,8 @@ type OcProjectMaterialGetV30ResponseDataInstantPlayMaterialListInner struct {
 	FileName  *string                                                      `json:"file_name,omitempty"`
 	ImageMode *OcProjectMaterialGetV30DataInstantPlayMaterialListImageMode `json:"image_mode,omitempty"`
 	//
+	MaterialCreateTime *string `json:"material_create_time,omitempty"`
+	//
 	MaterialId          *int64                                                                 `json:"material_id,omitempty"`
 	MaterialStatusFrist *OcProjectMaterialGetV30DataInstantPlayMaterialListMaterialStatusFrist `json:"material_status_frist,omitempty"`
 	//

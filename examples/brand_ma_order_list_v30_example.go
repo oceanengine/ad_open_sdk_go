@@ -23,17 +23,18 @@ import (
 )
 
 type ApiOpenApiV30BrandMaOrderListGetRequestExample struct {
-	AdvertiserIds  []int64                 `json:"advertiser_ids"`
-	OrderIds       []int64                 `json:"order_ids,omitempty"`
-	AdForm         []int64                 `json:"ad_form,omitempty"`
-	ProType        int64                   `json:"pro_type,omitempty"`
-	AuditStatus    []int64                 `json:"audit_status,omitempty"`
-	StartTime      string                  `json:"start_time,omitempty"`
-	EndTime        string                  `json:"end_time,omitempty"`
-	Page           BrandMaOrderListV30Page `json:"page,omitempty"`
-	AppOrigin      int64                   `json:"app_origin,omitempty"`
-	GdSendType     int64                   `json:"gd_send_type,omitempty"`
-	AdvancedOption int64                   `json:"advanced_option,omitempty"`
+	AdvertiserIds  []int64                           `json:"advertiser_ids"`
+	OrderIds       []int64                           `json:"order_ids,omitempty"`
+	AdForm         []int64                           `json:"ad_form,omitempty"`
+	ProType        int64                             `json:"pro_type,omitempty"`
+	AuditStatus    []int64                           `json:"audit_status,omitempty"`
+	StartTime      string                            `json:"start_time,omitempty"`
+	EndTime        string                            `json:"end_time,omitempty"`
+	Page           BrandMaOrderListV30Page           `json:"page,omitempty"`
+	AppOrigin      int64                             `json:"app_origin,omitempty"`
+	GdSendType     int64                             `json:"gd_send_type,omitempty"`
+	AdvancedOption int64                             `json:"advanced_option,omitempty"`
+	OrderNameMatch BrandMaOrderListV30OrderNameMatch `json:"order_name_match,omitempty"`
 }
 
 // url: https://api.oceanengine.com/open_api/v3.0/brand/ma/order/list/ Get
@@ -55,7 +56,7 @@ func main() {
 	resp, httpRes, err := apiClient.BrandMaOrderListV30Api().
 		Get(ctx).
 		AccessToken(accessToken).
-		AdvertiserIds(request.AdvertiserIds).OrderIds(request.OrderIds).AdForm(request.AdForm).ProType(request.ProType).AuditStatus(request.AuditStatus).StartTime(request.StartTime).EndTime(request.EndTime).Page(request.Page).AppOrigin(request.AppOrigin).GdSendType(request.GdSendType).AdvancedOption(request.AdvancedOption).
+		AdvertiserIds(request.AdvertiserIds).OrderIds(request.OrderIds).AdForm(request.AdForm).ProType(request.ProType).AuditStatus(request.AuditStatus).StartTime(request.StartTime).EndTime(request.EndTime).Page(request.Page).AppOrigin(request.AppOrigin).GdSendType(request.GdSendType).AdvancedOption(request.AdvancedOption).OrderNameMatch(request.OrderNameMatch).
 		Execute()
 	fmt.Println(ToJsonString(resp))
 	resBytes, _ := io.ReadAll(httpRes.Body)

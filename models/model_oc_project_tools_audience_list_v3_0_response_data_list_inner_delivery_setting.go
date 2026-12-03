@@ -10,27 +10,27 @@ Oceanengine Open Api
 
 package models
 
-// OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting
+// OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting 调控出价配置
 type OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting struct {
-	//
+	// 调控转化出价
 	CpaBid *float64 `json:"cpa_bid,omitempty"`
-	//
+	// 转化出价调整比例
 	CpaBidRate *float64 `json:"cpa_bid_rate,omitempty"`
-	//
+	// 调控深度转化出价
 	DeepBid *float64 `json:"deep_bid,omitempty"`
-	//
+	// 深度转化出价调整比例
 	DeepBidRate *float64 `json:"deep_bid_rate,omitempty"`
-	//
+	// 调控首日ROI目标
 	FirstRoiGoal *float64 `json:"first_roi_goal,omitempty"`
-	//
+	// 首日ROI目标调整比例
 	FirstRoiGoalRate *float64 `json:"first_roi_goal_rate,omitempty"`
-	//
+	// 调控ROI目标
 	RoiGoal *float64 `json:"roi_goal,omitempty"`
-	//
+	// ROI目标调整比例
 	RoiGoalRate *float64                                                         `json:"roi_goal_rate,omitempty"`
 	SettingType *OcProjectToolsAudienceListV30DataListDeliverySettingSettingType `json:"setting_type,omitempty"`
-	//
+	// 调控7日ROI目标
 	SevenRoiGoal *float64 `json:"seven_roi_goal,omitempty"`
-	//
+	// 7日ROI目标调整比例
 	SevenRoiGoalRate *float64 `json:"seven_roi_goal_rate,omitempty"`
 }

@@ -24,7 +24,7 @@ func (c contextKey) String() string {
 	return "ck " + string(c)
 }
 
-const Version = "1.1.98"
+const Version = "1.1.99"
 
 var (
 	// ContextAccessToken takes a string access token as authentication for the request.

@@ -15,7 +15,10 @@ type DpaBrandAdvAuthFuzzyGetV30BrandDataSourceList string
 
 // List of dpa_brand_adv_auth_fuzzy_get_v3.0_brand_data_source_list
 const (
-	YUNTU_DpaBrandAdvAuthFuzzyGetV30BrandDataSourceList DpaBrandAdvAuthFuzzyGetV30BrandDataSourceList = "YUNTU"
+	DOWNLOAD_DpaBrandAdvAuthFuzzyGetV30BrandDataSourceList    DpaBrandAdvAuthFuzzyGetV30BrandDataSourceList = "DOWNLOAD"
+	ECOMMERCE_DpaBrandAdvAuthFuzzyGetV30BrandDataSourceList   DpaBrandAdvAuthFuzzyGetV30BrandDataSourceList = "ECOMMERCE"
+	LIFESERVICE_DpaBrandAdvAuthFuzzyGetV30BrandDataSourceList DpaBrandAdvAuthFuzzyGetV30BrandDataSourceList = "LIFESERVICE"
+	YUNTU_DpaBrandAdvAuthFuzzyGetV30BrandDataSourceList       DpaBrandAdvAuthFuzzyGetV30BrandDataSourceList = "YUNTU"
 )
 
 // Ptr returns reference to dpa_brand_adv_auth_fuzzy_get_v3.0_brand_data_source_list value

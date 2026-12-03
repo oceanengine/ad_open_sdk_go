@@ -12,8 +12,8 @@ package models
 
 // OcProjectToolsAudienceCreateV30ResponseData
 type OcProjectToolsAudienceCreateV30ResponseData struct {
-	//
+	// 定向调控任务名称
 	Name *string `json:"name,omitempty"`
-	//
+	// 定向调控任务ID
 	ScheduleId *int64 `json:"schedule_id,omitempty"`
 }

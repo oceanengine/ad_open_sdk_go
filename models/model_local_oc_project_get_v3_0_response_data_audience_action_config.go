@@ -13,9 +13,8 @@ package models
 // LocalOcProjectGetV30ResponseDataAudienceActionConfig 行为
 type LocalOcProjectGetV30ResponseDataAudienceActionConfig struct {
 	// 行为类目词
-	ActionCategories []int64 `json:"action_categories,omitempty"`
-	// 行为天数
-	ActionDays *string `json:"action_days,omitempty"`
+	ActionCategories []int64                                                 `json:"action_categories,omitempty"`
+	ActionDays       *LocalOcProjectGetV30DataAudienceActionConfigActionDays `json:"action_days,omitempty"`
 	// 行为关键词
 	ActionWords []int64 `json:"action_words,omitempty"`
 }

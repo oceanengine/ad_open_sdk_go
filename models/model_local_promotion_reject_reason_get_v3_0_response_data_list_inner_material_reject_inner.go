@@ -15,7 +15,7 @@ type LocalPromotionRejectReasonGetV30ResponseDataListInnerMaterialRejectInner st
 	AuditPlatform *LocalPromotionRejectReasonGetV30DataListMaterialRejectAuditPlatform `json:"audit_platform,omitempty"`
 	// 审核拒绝的具体内容
 	Content *string `json:"content,omitempty"`
-	//
+	// 审核拒绝图片素材
 	ImageMaterial []*LocalPromotionRejectReasonGetV30ResponseDataListInnerMaterialRejectInnerImageMaterialInner `json:"image_material,omitempty"`
 	// 拒绝理由
 	RejectReason []string `json:"reject_reason,omitempty"`

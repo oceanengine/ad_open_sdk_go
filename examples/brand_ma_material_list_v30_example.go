@@ -23,17 +23,18 @@ import (
 )
 
 type ApiOpenApiV30BrandMaMaterialListGetRequestExample struct {
-	AdvertiserIds   []int64                           `json:"advertiser_ids"`
-	MaterialIds     []int64                           `json:"material_ids,omitempty"`
-	MaterialStatus  []int64                           `json:"material_status,omitempty"`
-	StartTime       string                            `json:"start_time,omitempty"`
-	EndTime         string                            `json:"end_time,omitempty"`
-	Page            BrandMaMaterialListV30Page        `json:"page,omitempty"`
-	MaterialName    string                            `json:"material_name,omitempty"`
-	CreateStartTime string                            `json:"create_start_time,omitempty"`
-	CreateEndTime   string                            `json:"create_end_time,omitempty"`
-	IesCoreUserId   string                            `json:"ies_core_user_id,omitempty"`
-	OrderFilter     BrandMaMaterialListV30OrderFilter `json:"order_filter,omitempty"`
+	AdvertiserIds     []int64                                 `json:"advertiser_ids"`
+	MaterialIds       []int64                                 `json:"material_ids,omitempty"`
+	MaterialStatus    []int64                                 `json:"material_status,omitempty"`
+	StartTime         string                                  `json:"start_time,omitempty"`
+	EndTime           string                                  `json:"end_time,omitempty"`
+	Page              BrandMaMaterialListV30Page              `json:"page,omitempty"`
+	MaterialName      string                                  `json:"material_name,omitempty"`
+	CreateStartTime   string                                  `json:"create_start_time,omitempty"`
+	CreateEndTime     string                                  `json:"create_end_time,omitempty"`
+	IesCoreUserId     string                                  `json:"ies_core_user_id,omitempty"`
+	OrderFilter       BrandMaMaterialListV30OrderFilter       `json:"order_filter,omitempty"`
+	MaterialNameMatch BrandMaMaterialListV30MaterialNameMatch `json:"material_name_match,omitempty"`
 }
 
 // url: https://api.oceanengine.com/open_api/v3.0/brand/ma/material/list/ Get
@@ -55,7 +56,7 @@ func main() {
 	resp, httpRes, err := apiClient.BrandMaMaterialListV30Api().
 		Get(ctx).
 		AccessToken(accessToken).
-		AdvertiserIds(request.AdvertiserIds).MaterialIds(request.MaterialIds).MaterialStatus(request.MaterialStatus).StartTime(request.StartTime).EndTime(request.EndTime).Page(request.Page).MaterialName(request.MaterialName).CreateStartTime(request.CreateStartTime).CreateEndTime(request.CreateEndTime).IesCoreUserId(request.IesCoreUserId).OrderFilter(request.OrderFilter).
+		AdvertiserIds(request.AdvertiserIds).MaterialIds(request.MaterialIds).MaterialStatus(request.MaterialStatus).StartTime(request.StartTime).EndTime(request.EndTime).Page(request.Page).MaterialName(request.MaterialName).CreateStartTime(request.CreateStartTime).CreateEndTime(request.CreateEndTime).IesCoreUserId(request.IesCoreUserId).OrderFilter(request.OrderFilter).MaterialNameMatch(request.MaterialNameMatch).
 		Execute()
 	fmt.Println(ToJsonString(resp))
 	resBytes, _ := io.ReadAll(httpRes.Body)

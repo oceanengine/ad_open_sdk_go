@@ -17,7 +17,10 @@ type OcProjectToolsAudienceCreateV30Request struct {
 	// 具体年龄定向设置
 	AgeAudience []*OcProjectToolsAudienceCreateV30AgeAudience `json:"age_audience,omitempty"`
 	// 目标调控定向类型（支持多选）
-	AudienceType     []*OcProjectToolsAudienceCreateV30AudienceType          `json:"audience_type"`
+	AudienceType []*OcProjectToolsAudienceCreateV30AudienceType `json:"audience_type"`
+	// 调控任务预算，单位元。budget_mode=BUDGET_MODE_SET 时必填，最多两位小数，至少100元，不超过项目预算；项目/账户不限预算时上限999999元，且不低于最终调控出价及深度转化出价。不限模式忽略此金额。
+	Budget           *float64                                                `json:"budget,omitempty"`
+	BudgetMode       *OcProjectToolsAudienceCreateV30BudgetMode              `json:"budget_mode,omitempty"`
 	DeliverySetting  OcProjectToolsAudienceCreateV30RequestDeliverySetting   `json:"delivery_setting"`
 	DistrictAudience *OcProjectToolsAudienceCreateV30RequestDistrictAudience `json:"district_audience,omitempty"`
 	GenderAudience   *OcProjectToolsAudienceCreateV30GenderAudience          `json:"gender_audience,omitempty"`

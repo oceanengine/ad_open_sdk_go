@@ -30,6 +30,7 @@ const (
 	POIZON_StdProjectCreateV30ShopPlatform      StdProjectCreateV30ShopPlatform = "POIZON"
 	SUNING_StdProjectCreateV30ShopPlatform      StdProjectCreateV30ShopPlatform = "SUNING"
 	TB_StdProjectCreateV30ShopPlatform          StdProjectCreateV30ShopPlatform = "TB"
+	TBELE_StdProjectCreateV30ShopPlatform       StdProjectCreateV30ShopPlatform = "TBELE"
 	VIP_SHOP_StdProjectCreateV30ShopPlatform    StdProjectCreateV30ShopPlatform = "VIP_SHOP"
 	YIPINTEMIAN_StdProjectCreateV30ShopPlatform StdProjectCreateV30ShopPlatform = "YIPINTEMIAN"
 	ZHENCHU_StdProjectCreateV30ShopPlatform     StdProjectCreateV30ShopPlatform = "ZHENCHU"

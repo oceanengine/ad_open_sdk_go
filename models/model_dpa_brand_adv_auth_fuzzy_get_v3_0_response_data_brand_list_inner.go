@@ -12,10 +12,22 @@ package models
 
 // DpaBrandAdvAuthFuzzyGetV30ResponseDataBrandListInner struct for DpaBrandAdvAuthFuzzyGetV30ResponseDataBrandListInner
 type DpaBrandAdvAuthFuzzyGetV30ResponseDataBrandListInner struct {
-	AvailableStatus *DpaBrandAdvAuthFuzzyGetV30DataBrandListAvailableStatus `json:"available_status,omitempty"`
+	// 电商原始品牌 ID；包含多个电商品牌时返回首个非空 ID，无匹配电商品牌时为空
+	AnyEcommerceBrandId *int64                                                  `json:"any_ecommerce_brand_id,omitempty"`
+	AvailableStatus     *DpaBrandAdvAuthFuzzyGetV30DataBrandListAvailableStatus `json:"available_status,omitempty"`
+	// 归一化品牌的数据来源汇总列表；按来源筛选后，仍返回该品牌的来源汇总
+	MergeBrandDataSourceList []string `json:"merge_brand_data_source_list,omitempty"`
 	// 归一化品牌id
 	MergeBrandId *int64 `json:"merge_brand_id,omitempty"`
+	// 归一化品牌 Logo 地址
+	MergeBrandLogoUrl *string `json:"merge_brand_logo_url,omitempty"`
 	// 归一化品牌名称
-	MergeBrandName   *string                                                               `json:"merge_brand_name,omitempty"`
-	YuntuBrandDetail *DpaBrandAdvAuthFuzzyGetV30ResponseDataBrandListInnerYuntuBrandDetail `json:"yuntu_brand_detail,omitempty"`
+	MergeBrandName *string `json:"merge_brand_name,omitempty"`
+	// 归一化品牌中文名称
+	MergeBrandNameCn *string `json:"merge_brand_name_cn,omitempty"`
+	// 归一化品牌英文名称
+	MergeBrandNameEn *string `json:"merge_brand_name_en,omitempty"`
+	// 归一化品牌包含的品牌类型列表
+	MergeBrandTypeList []string                                                              `json:"merge_brand_type_list,omitempty"`
+	YuntuBrandDetail   *DpaBrandAdvAuthFuzzyGetV30ResponseDataBrandListInnerYuntuBrandDetail `json:"yuntu_brand_detail,omitempty"`
 }

@@ -17,6 +17,7 @@ type BrandOrderListV30FilterProType string
 const (
 	FEED_BrandOrderListV30FilterProType        BrandOrderListV30FilterProType = "FEED"
 	MALL_BrandOrderListV30FilterProType        BrandOrderListV30FilterProType = "MALL"
+	MID_ROLL_BrandOrderListV30FilterProType    BrandOrderListV30FilterProType = "MidRoll"
 	PLANT_GRASS_BrandOrderListV30FilterProType BrandOrderListV30FilterProType = "PLANT_GRASS"
 	SEARCH_BrandOrderListV30FilterProType      BrandOrderListV30FilterProType = "SEARCH"
 	SPLASH_BrandOrderListV30FilterProType      BrandOrderListV30FilterProType = "SPLASH"

@@ -31,6 +31,7 @@ type ApiOpenApiV30BrandMaHalfSelfCreativeInfoGetGetRequest struct {
 	campaignId    *int64
 	adTimeRange   *BrandMaHalfSelfCreativeInfoGetV30AdTimeRange
 	page          *BrandMaHalfSelfCreativeInfoGetV30Page
+	adName        *string
 }
 
 // 广告主ID列表，用于权限校验
@@ -66,6 +67,12 @@ func (r *ApiOpenApiV30BrandMaHalfSelfCreativeInfoGetGetRequest) AdTimeRange(adTi
 // 分页参数，不传默认第一页10条
 func (r *ApiOpenApiV30BrandMaHalfSelfCreativeInfoGetGetRequest) Page(page BrandMaHalfSelfCreativeInfoGetV30Page) *ApiOpenApiV30BrandMaHalfSelfCreativeInfoGetGetRequest {
 	r.page = &page
+	return r
+}
+
+// 计划名称筛选：match_phrase
+func (r *ApiOpenApiV30BrandMaHalfSelfCreativeInfoGetGetRequest) AdName(adName string) *ApiOpenApiV30BrandMaHalfSelfCreativeInfoGetGetRequest {
+	r.adName = &adName
 	return r
 }
 
@@ -140,6 +147,9 @@ func (a *BrandMaHalfSelfCreativeInfoGetV30ApiService) getExecute(r *ApiOpenApiV3
 	}
 	if r.page != nil {
 		parameterAddToHeaderOrQuery(localVarQueryParams, "page", r.page)
+	}
+	if r.adName != nil {
+		parameterAddToHeaderOrQuery(localVarQueryParams, "ad_name", r.adName)
 	}
 	// to determine the Content-Type header
 	localVarHTTPContentTypes := []string{}

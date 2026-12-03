@@ -14,8 +14,6 @@ package models
 type LocalToolPackListGetV30ResponseDataToolPackListInner struct {
 	// 是否可用，false: 不可用，前端置灰
 	Enable *bool `json:"enable,omitempty"`
-	// 是否支持智能优选
-	EnableIntelligentSelection *bool `json:"enable_intelligent_selection,omitempty"`
 	// 留资组件组id
 	ToolPackId *int64 `json:"tool_pack_id,omitempty"`
 	// 留资组件组name

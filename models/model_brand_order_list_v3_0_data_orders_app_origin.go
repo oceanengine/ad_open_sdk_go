@@ -15,9 +15,13 @@ type BrandOrderListV30DataOrdersAppOrigin string
 
 // List of brand_order_list_v3.0_data_orders_app_origin
 const (
-	AWEME_BrandOrderListV30DataOrdersAppOrigin   BrandOrderListV30DataOrdersAppOrigin = "AWEME"
-	TOUTIAO_BrandOrderListV30DataOrdersAppOrigin BrandOrderListV30DataOrdersAppOrigin = "TOUTIAO"
-	XIGUA_BrandOrderListV30DataOrdersAppOrigin   BrandOrderListV30DataOrdersAppOrigin = "XIGUA"
+	AWEME_BrandOrderListV30DataOrdersAppOrigin          BrandOrderListV30DataOrdersAppOrigin = "AWEME"
+	AWEME_JINGXUAN_BrandOrderListV30DataOrdersAppOrigin BrandOrderListV30DataOrdersAppOrigin = "AWEME_JINGXUAN"
+	CROSS_APPS_BrandOrderListV30DataOrdersAppOrigin     BrandOrderListV30DataOrdersAppOrigin = "CrossApps"
+	NOVEL_BrandOrderListV30DataOrdersAppOrigin          BrandOrderListV30DataOrdersAppOrigin = "Novel"
+	SHORT_DRAMA_BrandOrderListV30DataOrdersAppOrigin    BrandOrderListV30DataOrdersAppOrigin = "ShortDrama"
+	TOUTIAO_BrandOrderListV30DataOrdersAppOrigin        BrandOrderListV30DataOrdersAppOrigin = "TOUTIAO"
+	XIGUA_BrandOrderListV30DataOrdersAppOrigin          BrandOrderListV30DataOrdersAppOrigin = "XIGUA"
 )
 
 // Ptr returns reference to brand_order_list_v3.0_data_orders_app_origin value

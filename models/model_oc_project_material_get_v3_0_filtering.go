@@ -12,6 +12,10 @@ package models
 
 // OcProjectMaterialGetV30Filtering
 type OcProjectMaterialGetV30Filtering struct {
+	// 素材添加项目的结束时间，格式yyyy-mm-dd hh:mm:ss。时间跨度不能超过60天
+	MaterialCreateEndTime *string `json:"material_create_end_time,omitempty"`
+	// 素材添加项目的起始时间，格式yyyy-mm-dd hh:mm:ss。必须与结束时间material_create_end_time结合使用
+	MaterialCreateStartTime *string `json:"material_create_start_time,omitempty"`
 	// 素材ID精确过滤（MID），服务端去重；仅支持五类主素材(VIDEO/IMAGE/CAROUSEL/TRIAL_PLAY_MATERIAL/INSTANT_PLAY_MATERIAL)。省略表示不按MID过滤；显式传空数组报错；单次最多500个
 	MaterialIds          []string                                              `json:"material_ids,omitempty"`
 	MaterialStatusFirst  *OcProjectMaterialGetV30FilteringMaterialStatusFirst  `json:"material_status_first,omitempty"`

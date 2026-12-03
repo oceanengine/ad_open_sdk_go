@@ -20,6 +20,8 @@ type StarDemandCreateAssignV2RequestDemandInfoDemandRequirement struct {
 	Music *string `json:"music,omitempty"`
 	// 其他要求 500字内
 	OtherDemand *string `json:"other_demand,omitempty"`
+	// 图文任务的图片及内容要求，图文任务必填，最多500字
+	PicImgDemand *string `json:"pic_img_demand,omitempty"`
 	// 场景要求 20字内
 	PropDemand *string `json:"prop_demand,omitempty"`
 	// 场景要求 20字内

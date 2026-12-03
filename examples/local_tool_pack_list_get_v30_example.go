@@ -23,13 +23,12 @@ import (
 )
 
 type ApiOpenApiV30LocalToolPackListGetGetRequestExample struct {
-	LocalAccountId           int64                                           `json:"local_account_id"`
-	DeliveryGoal             LocalToolPackListGetV30DeliveryGoal             `json:"delivery_goal"`
-	IntelligentSelectionMode LocalToolPackListGetV30IntelligentSelectionMode `json:"intelligent_selection_mode"`
-	PoiIds                   []int64                                         `json:"poi_ids,omitempty"`
-	ProductIds               []int64                                         `json:"product_ids,omitempty"`
-	Page                     int64                                           `json:"page,omitempty"`
-	PageSize                 int64                                           `json:"page_size,omitempty"`
+	LocalAccountId int64                               `json:"local_account_id"`
+	DeliveryGoal   LocalToolPackListGetV30DeliveryGoal `json:"delivery_goal"`
+	PoiIds         []int64                             `json:"poi_ids,omitempty"`
+	ProductIds     []int64                             `json:"product_ids,omitempty"`
+	Page           int64                               `json:"page,omitempty"`
+	PageSize       int64                               `json:"page_size,omitempty"`
 }
 
 // url: https://api.oceanengine.com/open_api/v3.0/local/tool_pack_list/get/ Get
@@ -51,7 +50,7 @@ func main() {
 	resp, httpRes, err := apiClient.LocalToolPackListGetV30Api().
 		Get(ctx).
 		AccessToken(accessToken).
-		LocalAccountId(request.LocalAccountId).DeliveryGoal(request.DeliveryGoal).IntelligentSelectionMode(request.IntelligentSelectionMode).PoiIds(request.PoiIds).ProductIds(request.ProductIds).Page(request.Page).PageSize(request.PageSize).
+		LocalAccountId(request.LocalAccountId).DeliveryGoal(request.DeliveryGoal).PoiIds(request.PoiIds).ProductIds(request.ProductIds).Page(request.Page).PageSize(request.PageSize).
 		Execute()
 	fmt.Println(ToJsonString(resp))
 	resBytes, _ := io.ReadAll(httpRes.Body)

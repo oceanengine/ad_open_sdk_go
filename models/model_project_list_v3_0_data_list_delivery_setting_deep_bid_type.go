@@ -24,6 +24,7 @@ const (
 	DEEP_BID_TYPE_RETENTION_DAYS_ProjectListV30DataListDeliverySettingDeepBidType ProjectListV30DataListDeliverySettingDeepBidType = "DEEP_BID_TYPE_RETENTION_DAYS"
 	FIRST_AND_SEVEN_PAY_ROI_ProjectListV30DataListDeliverySettingDeepBidType      ProjectListV30DataListDeliverySettingDeepBidType = "FIRST_AND_SEVEN_PAY_ROI"
 	FORM_BID_ProjectListV30DataListDeliverySettingDeepBidType                     ProjectListV30DataListDeliverySettingDeepBidType = "FORM_BID"
+	FOURTEEN_ROI_ProjectListV30DataListDeliverySettingDeepBidType                 ProjectListV30DataListDeliverySettingDeepBidType = "FOURTEEN_ROI"
 	IAAP_ROI_24_H_AND_7_D_ProjectListV30DataListDeliverySettingDeepBidType        ProjectListV30DataListDeliverySettingDeepBidType = "IAAP_ROI_24H_AND_7D"
 	IAAP_SEVEN_ROI_COEFFICIENT_ProjectListV30DataListDeliverySettingDeepBidType   ProjectListV30DataListDeliverySettingDeepBidType = "IAAP_SEVEN_ROI_COEFFICIENT"
 	LOAN_ROI_ProjectListV30DataListDeliverySettingDeepBidType                     ProjectListV30DataListDeliverySettingDeepBidType = "LOAN_ROI"

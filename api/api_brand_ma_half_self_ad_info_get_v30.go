@@ -32,6 +32,7 @@ type ApiOpenApiV30BrandMaHalfSelfAdInfoGetGetRequest struct {
 	adTimeRange     *BrandMaHalfSelfAdInfoGetV30AdTimeRange
 	sourceTypeList  *[]int64
 	auditStatusList *[]int64
+	adName          *string
 }
 
 // 广告主ID列表，用于权限校验
@@ -72,6 +73,12 @@ func (r *ApiOpenApiV30BrandMaHalfSelfAdInfoGetGetRequest) SourceTypeList(sourceT
 // 计划审核状态列表
 func (r *ApiOpenApiV30BrandMaHalfSelfAdInfoGetGetRequest) AuditStatusList(auditStatusList []int64) *ApiOpenApiV30BrandMaHalfSelfAdInfoGetGetRequest {
 	r.auditStatusList = &auditStatusList
+	return r
+}
+
+// 计划名称筛选：match_phrase
+func (r *ApiOpenApiV30BrandMaHalfSelfAdInfoGetGetRequest) AdName(adName string) *ApiOpenApiV30BrandMaHalfSelfAdInfoGetGetRequest {
+	r.adName = &adName
 	return r
 }
 
@@ -149,6 +156,9 @@ func (a *BrandMaHalfSelfAdInfoGetV30ApiService) getExecute(r *ApiOpenApiV30Brand
 	}
 	if r.auditStatusList != nil {
 		parameterAddToHeaderOrQuery(localVarQueryParams, "audit_status_list", r.auditStatusList)
+	}
+	if r.adName != nil {
+		parameterAddToHeaderOrQuery(localVarQueryParams, "ad_name", r.adName)
 	}
 	// to determine the Content-Type header
 	localVarHTTPContentTypes := []string{}

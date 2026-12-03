@@ -27,15 +27,24 @@ type ApiOpenApiV30LocalPromotionRejectReasonGetGetRequest struct {
 	ApiService     *LocalPromotionRejectReasonGetV30ApiService
 	localAccountId *int64
 	promotionIds   *[]int64
+	projectIds     *[]int64
 }
 
+// 本地推投放账户ID
 func (r *ApiOpenApiV30LocalPromotionRejectReasonGetGetRequest) LocalAccountId(localAccountId int64) *ApiOpenApiV30LocalPromotionRejectReasonGetGetRequest {
 	r.localAccountId = &localAccountId
 	return r
 }
 
+// 单元id列表，与project_ids有且只能传入一组
 func (r *ApiOpenApiV30LocalPromotionRejectReasonGetGetRequest) PromotionIds(promotionIds []int64) *ApiOpenApiV30LocalPromotionRejectReasonGetGetRequest {
 	r.promotionIds = &promotionIds
+	return r
+}
+
+// OC项目id列表，与promotion_ids有且只能传入一组
+func (r *ApiOpenApiV30LocalPromotionRejectReasonGetGetRequest) ProjectIds(projectIds []int64) *ApiOpenApiV30LocalPromotionRejectReasonGetGetRequest {
+	r.projectIds = &projectIds
 	return r
 }
 
@@ -94,18 +103,14 @@ func (a *LocalPromotionRejectReasonGetV30ApiService) getExecute(r *ApiOpenApiV30
 	if r.localAccountId == nil {
 		return localVarReturnValue, nil, ReportError("localAccountId is required and must be specified")
 	}
-	if r.promotionIds == nil {
-		return localVarReturnValue, nil, ReportError("promotionIds is required and must be specified")
-	}
-	if len(*r.promotionIds) < 1 {
-		return localVarReturnValue, nil, ReportError("promotionIds must have at least 1 elements")
-	}
-	if len(*r.promotionIds) > 10 {
-		return localVarReturnValue, nil, ReportError("promotionIds must have less than 10 elements")
-	}
 
 	parameterAddToHeaderOrQuery(localVarQueryParams, "local_account_id", r.localAccountId)
-	parameterAddToHeaderOrQuery(localVarQueryParams, "promotion_ids", r.promotionIds)
+	if r.promotionIds != nil {
+		parameterAddToHeaderOrQuery(localVarQueryParams, "promotion_ids", r.promotionIds)
+	}
+	if r.projectIds != nil {
+		parameterAddToHeaderOrQuery(localVarQueryParams, "project_ids", r.projectIds)
+	}
 	// to determine the Content-Type header
 	localVarHTTPContentTypes := []string{}
 

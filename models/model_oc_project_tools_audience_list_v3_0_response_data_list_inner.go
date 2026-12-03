@@ -15,6 +15,9 @@ type OcProjectToolsAudienceListV30ResponseDataListInner struct {
 	// 具体年龄定向设置
 	AgeAudience  []*OcProjectToolsAudienceListV30DataListAgeAudience `json:"age_audience,omitempty"`
 	AudienceType *OcProjectToolsAudienceListV30DataListAudienceType  `json:"audience_type,omitempty"`
+	// 调控任务预算金额，单位元；不限或存量无任务预算时为空，不使用项目预算填充。
+	Budget     *float64                                         `json:"budget,omitempty"`
+	BudgetMode *OcProjectToolsAudienceListV30DataListBudgetMode `json:"budget_mode,omitempty"`
 	// 创建时间
 	CreateTime       *string                                                             `json:"create_time,omitempty"`
 	DeliverySetting  *OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting  `json:"delivery_setting,omitempty"`

@@ -18,6 +18,8 @@ type ClueCaCreateV2Request struct {
 	CorpId *string `json:"corp_id,omitempty"`
 	// 获客助手组件名称
 	Name string `json:"name"`
+	// 是否启用企微好友内优先分配
+	UsePriorityOption *bool `json:"use_priority_option,omitempty"`
 	// 客服user_id列表
 	UserIds []string `json:"user_ids"`
 }

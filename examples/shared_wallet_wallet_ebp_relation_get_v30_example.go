@@ -23,10 +23,11 @@ import (
 )
 
 type ApiOpenApiV30SharedWalletWalletEbpRelationGetGetRequestExample struct {
-	AccountId   int64                                             `json:"account_id"`
-	AccountType SharedWalletWalletEbpRelationGetV30AccountType    `json:"account_type"`
-	EbpIds      []int64                                           `json:"ebp_ids"`
-	WalletTypes []*SharedWalletWalletEbpRelationGetV30WalletTypes `json:"wallet_types"`
+	AccountId            int64                                             `json:"account_id"`
+	AccountType          SharedWalletWalletEbpRelationGetV30AccountType    `json:"account_type"`
+	EbpIds               []int64                                           `json:"ebp_ids"`
+	WalletTypes          []*SharedWalletWalletEbpRelationGetV30WalletTypes `json:"wallet_types"`
+	FilterDeletedWallets bool                                              `json:"filter_deleted_wallets,omitempty"`
 }
 
 // url: https://api.oceanengine.com/open_api/v3.0/shared_wallet/wallet_ebp_relation/get/ Get
@@ -48,7 +49,7 @@ func main() {
 	resp, httpRes, err := apiClient.SharedWalletWalletEbpRelationGetV30Api().
 		Get(ctx).
 		AccessToken(accessToken).
-		AccountId(request.AccountId).AccountType(request.AccountType).EbpIds(request.EbpIds).WalletTypes(request.WalletTypes).
+		AccountId(request.AccountId).AccountType(request.AccountType).EbpIds(request.EbpIds).WalletTypes(request.WalletTypes).FilterDeletedWallets(request.FilterDeletedWallets).
 		Execute()
 	fmt.Println(ToJsonString(resp))
 	resBytes, _ := io.ReadAll(httpRes.Body)

@@ -10,7 +10,7 @@ Oceanengine Open Api
 
 package models
 
-// ProjectCreateV30DeliverySettingDeepBidType
+// ProjectCreateV30DeliverySettingDeepBidType 深度出价类型
 type ProjectCreateV30DeliverySettingDeepBidType string
 
 // List of project_create_v3.0_delivery_setting_deep_bid_type
@@ -42,6 +42,7 @@ const (
 	SOCIAL_ROI_ProjectCreateV30DeliverySettingDeepBidType                   ProjectCreateV30DeliverySettingDeepBidType = "SOCIAL_ROI"
 	THIRTY_ROI_COEFFICIENT_ProjectCreateV30DeliverySettingDeepBidType       ProjectCreateV30DeliverySettingDeepBidType = "THIRTY_ROI_COEFFICIENT"
 	INSURANCE_PAY_ROI_ProjectCreateV30DeliverySettingDeepBidType            ProjectCreateV30DeliverySettingDeepBidType = "INSURANCE_PAY_ROI"
+	FOURTEEN_ROI_ProjectCreateV30DeliverySettingDeepBidType                 ProjectCreateV30DeliverySettingDeepBidType = "FOURTEEN_ROI"
 )
 
 // Ptr returns reference to project_create_v3.0_delivery_setting_deep_bid_type value

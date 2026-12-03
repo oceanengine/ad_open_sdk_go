@@ -24,9 +24,10 @@ const (
 	DEEP_BID_TYPE_RETENTION_DAYS_EventManagerDbtGetV30DataDeepBidType EventManagerDbtGetV30DataDeepBidType = "DEEP_BID_TYPE_RETENTION_DAYS"
 	FIRST_AND_SEVEN_PAY_ROI_EventManagerDbtGetV30DataDeepBidType      EventManagerDbtGetV30DataDeepBidType = "FIRST_AND_SEVEN_PAY_ROI"
 	FORM_BID_EventManagerDbtGetV30DataDeepBidType                     EventManagerDbtGetV30DataDeepBidType = "FORM_BID"
+	FOURTEEN_ROI_EventManagerDbtGetV30DataDeepBidType                 EventManagerDbtGetV30DataDeepBidType = "FOURTEEN_ROI"
 	IAAP_ROI_24_H_AND_7_D_EventManagerDbtGetV30DataDeepBidType        EventManagerDbtGetV30DataDeepBidType = "IAAP_ROI_24H_AND_7D"
 	IAAP_SEVEN_ROI_COEFFICIENT_EventManagerDbtGetV30DataDeepBidType   EventManagerDbtGetV30DataDeepBidType = "IAAP_SEVEN_ROI_COEFFICIENT"
-	LAYER_ROI_EventManagerDbtGetV30DataDeepBidType                    EventManagerDbtGetV30DataDeepBidType = "LAYER_ROI"
+	INSURANCE_PAY_ROI_EventManagerDbtGetV30DataDeepBidType            EventManagerDbtGetV30DataDeepBidType = "INSURANCE_PAY_ROI"
 	LOAN_ROI_EventManagerDbtGetV30DataDeepBidType                     EventManagerDbtGetV30DataDeepBidType = "LOAN_ROI"
 	MIN_SECOND_STAGE_EventManagerDbtGetV30DataDeepBidType             EventManagerDbtGetV30DataDeepBidType = "MIN_SECOND_STAGE"
 	NET_ORDER_EventManagerDbtGetV30DataDeepBidType                    EventManagerDbtGetV30DataDeepBidType = "NET_ORDER"
@@ -43,7 +44,6 @@ const (
 	SMARTBID_EventManagerDbtGetV30DataDeepBidType                     EventManagerDbtGetV30DataDeepBidType = "SMARTBID"
 	SOCIAL_ROI_EventManagerDbtGetV30DataDeepBidType                   EventManagerDbtGetV30DataDeepBidType = "SOCIAL_ROI"
 	THIRTY_ROI_COEFFICIENT_EventManagerDbtGetV30DataDeepBidType       EventManagerDbtGetV30DataDeepBidType = "THIRTY_ROI_COEFFICIENT"
-	INSURANCE_PAY_ROI_EventManagerDbtGetV30DataDeepBidType            EventManagerDbtGetV30DataDeepBidType = "INSURANCE_PAY_ROI"
 )
 
 // Ptr returns reference to event_manager_dbt_get_v3.0_data_deep_bid_type value

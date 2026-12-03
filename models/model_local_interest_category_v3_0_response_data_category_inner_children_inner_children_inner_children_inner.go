@@ -12,8 +12,8 @@ package models
 
 // LocalInterestCategoryV30ResponseDataCategoryInnerChildrenInnerChildrenInnerChildrenInner struct for LocalInterestCategoryV30ResponseDataCategoryInnerChildrenInnerChildrenInnerChildrenInner
 type LocalInterestCategoryV30ResponseDataCategoryInnerChildrenInnerChildrenInnerChildrenInner struct {
-	//
+	// 兴趣类目ID
 	Id *int64 `json:"id,omitempty"`
-	//
+	// 兴趣类目名称
 	Value *string `json:"value,omitempty"`
 }
