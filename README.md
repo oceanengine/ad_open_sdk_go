@@ -97,6 +97,27 @@ func main() {
 }
 ```
 
+#### 自定义 HTTP 客户端仅使用 HTTP/1.1（Go 1.24+）
+
+默认客户端无需额外配置。如果业务需要为 `configuration.HTTPClient` 使用仅支持 HTTP/1.1 的传输，请同时设置 `Transport.Protocols` 和 TLS 的 ALPN 列表。克隆 `http.DefaultTransport` 时，TLS 配置可能保留 `h2`。如果服务端协商了 HTTP/2，而客户端按 HTTP/1.1 读取，调用会报 `malformed HTTP response`。详见 [Go issue #79418](https://github.com/golang/go/issues/79418)。
+
+```go
+import (
+    "crypto/tls"
+    "net/http"
+)
+
+// 在初始化 SDK 时配置。若已有 TLS 配置，克隆后只修改 ALPN 列表。
+transport := http.DefaultTransport.(*http.Transport).Clone()
+transport.Protocols = new(http.Protocols)
+transport.Protocols.SetHTTP1(true)
+if transport.TLSClientConfig == nil {
+    transport.TLSClientConfig = &tls.Config{}
+}
+transport.TLSClientConfig.NextProtos = []string{"http/1.1"}
+configuration.HTTPClient = &http.Client{Transport: transport}
+```
+
 ### 自定义中间件
 
 需要实现如下函数
